@@ -15,25 +15,27 @@ The previous world (Atlas of the Silence, for the novel *111*) is archived in `a
 - **Tone: dark but hopeful.** Real cost and cruelty; the heroes can still win something. Epic scope.
 - **Voice: neutral reference.** Encyclopedia register, past tense for history, present for standing facts. Main text says only what is known *in-world*; mark uncertainty plainly (*unconfirmed*, *disputed*, *unknown*).
 - **Two layers of truth.** What really happened (the ship, the AI, the DNA edits, the shield) goes only in a `<div class="truth">` box. Main text never states it as fact. Not every page needs one.
-- **Calendar:** years counted **AL — After the Landing** (year 0 = the Lantern comes down at the Mere). Write `4998 AL`, `c. 287 AL`. Present: **4998 AL** (provisional); the Reckonings point at 5000 AL. The Vharen and Siavar keep their own counts; the wiki converts.
+- **Calendar:** years counted **AL — After the Landing** (year 0 = the Lantern comes down at the Mere). Write `4998 AL`, `c. 287 AL`. Present: **4998 AL** (provisional); the Reckonings point at 5000 AL (the Wringing won't fall exactly then). The Vharen and Siavar keep their own counts; the wiki converts.
 - **Technology:** medieval. Ship technology survives only as rare relics nobody understands.
 - **Origin:** humans arrived on a colony ship (in-world: *the Lantern*) 5000 years ago. Humans know it only as myth and religion, which differs by nation. Over the centuries humans forgot their origin and became the dominant species.
-- **The Steward:** the ship's AI, still running, cold. Directive: preserve the human line, whatever it costs the natives or the planet. Its predictions became the prophecies (*the Reckonings*). It edited human DNA so ~0.1% can draw the Source (*the Kindled*). It is building a planet-wide shield that harvests the Source and needs a conduit: **one Vharen + one Siav + one human**.
-- **The Source:** the planet's energy. Natives draw it by nature; human Kindled draw it through their flesh and *grey* (hair, skin, bone).
-- **The Wringing:** the world core soaks up Source like a sponge and, roughly every 5000 years, wrings it all out at once. Native life survives it; humans would not. The last came shortly before the Landing (the Vharen remember it as the Great Exhale); the next is due near 5000 AL. It is what "the deep will rise" foretells and what the Steward's shield is meant to catch. Unknown in-world: only `.truth` boxes state it.
+- **The Steward:** the ship's AI, still running, cold. Directive: preserve the human line, whatever it costs the natives or the planet. Its predictions became the prophecies (*the Reckonings*). It edited human DNA so ~0.1% can draw the Source (*the Kindled*). Long ago, **before its tools ran out of power**, it built a device: a planet-wide shield that harvests the Source and needs a conduit: **one Vharen + one Siav + one human**. Its tools are dead; it still thinks but can't act alone. It **secretly spread the prophecy of the three** to bring the conduit together. Saving the world serves its directive, so it helps; it stays cold.
+- **The Source:** the planet's energy. Natives draw it by nature; human Kindled draw it through their flesh and *grey* (hair, skin, bone). Kindled are **far rarer but far stronger** than natives: true mages, one can turn a battle single-handed.
+- **The Wringing:** the world core soaks up Source like a sponge and, roughly every **10,000 years**, wrings it all out at once. It affects **everyone**: the planet is thrown into instability and every civilization, native or human, is knocked back to the stone age. The last came about 5000 years before the Landing. The Steward **didn't know** of the cycle when it landed; it found out afterwards (early enough to pass on the Reckonings). The next is near the story's present but **not exactly 5000 AL** (the Steward gave a window; humans fixed it to the 5000th year). **Barely any myth of it survives** among the natives (a stray Vharen song-line; the Siavar Archive simply starts). It is what "the deep will rise" foretells; the Steward's shield is its answer to it. Unknown in-world: only `.truth` boxes state it.
+- **Story goal and ending:** the three MCs (one of each people), with the Steward's help, **find a solution to the Wringing** and save the world using the device the Steward prepared.
+- **Scope:** the wiki spans Haveth from the Landing to the saving of the world: events, cities, customs, empires.
 - **Species:** humans; **Vharen** (demon-like, horned, heat-born, volcanic south, empire Khaurath); **Siavar** (elf-like, ~700-year lives, northern woods, empire Elunmir). Each native species has its own empire, as large as the biggest human one.
 - **The First Seven:** the first seven human Kindled (c. 287–330 AL). All died: *time is unforgiving*.
 - **Mud volcanoes** (the Boils) exist and are growing.
 - **Geography:** one huge continent (Haveth) in the Girdling Sea. Siavar north, Vharen south beyond the Cinderwall, humans in the middle: empires Ostrenn (centre, theocracy) and Varre (east, merchants), smaller countries in the western Marchlands (Brel, Ascoth, Mournay, Teln).
-- **The main characters are the author's.** Book 1: human MC (male); book 2: Vharen MC (girl); book 3: Siavar MC (boy); they meet at the end of their books, then 1–2 more books. **Don't invent, name or place them** until the author does.
+- **The main characters are the author's.** Book 1: human MC (young male); book 2: Vharen MC (female); book 3: Siavar MC (young male); they meet at the end of their books, then 1–2 more books. **Don't invent, name or place them** until the author does.
 
 ## Themes
 
 Every page's `<body>` takes a species theme by subject:
-- `theme-human` (blue-white): human realms, people, faiths.
+- `theme-human` (blue-white): human realms, people, faiths, and everything from the ship (the Lantern, the Steward, relics).
 - `theme-siavar` (green-yellow): Siavar and Elunmir.
 - `theme-vharen` (red-purple): Vharen and Khaurath.
-- no class (neutral parchment): world-level topics (the Source, the Steward, the Reckonings, wars between species).
+- no class (neutral, greyscale only): world-level topics that belong to no one species (the Source, the Reckonings, wars between species).
 
 On the map, realm labels and capital markers take their species' colour from `realms[].species` in `world.json`.
 

@@ -1,15 +1,16 @@
 @import url("https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=IM+Fell+English+SC&display=swap");
 
+/* neutral (no theme class): greyscale only */
 :root {
-  --bg: #13110e;
-  --bg-2: #1c1914;
-  --ink: #e6dcc6;
-  --muted: #9a8f7a;
-  --rule: #3a332a;
-  --accent: #9b2f22;
-  --accent-soft: #c4573f;
-  --heading: #b8995a;
-  --parchment: #e4d6b4;
+  --bg: #121212;
+  --bg-2: #1c1c1c;
+  --ink: #e6e6e6;
+  --muted: #8e8e8e;
+  --rule: #353535;
+  --accent: #7d7d7d;
+  --accent-soft: #c8c8c8;
+  --heading: #b4b4b4;
+  --parchment: #e6e6e6;
   --parchment-ink: #2b2219;
   --serif: "EB Garamond", Garamond, "Iowan Old Style", Georgia, serif;
   --sigil: "⟐";
@@ -75,7 +76,7 @@ body.atlas-page {
 .map-wrap {
   position: relative;
   overflow: hidden;
-  background: #0d0c0a;
+  background: #0d0d0d;
   border-right: 1px solid var(--rule);
   min-height: 60vh;
 }
@@ -102,7 +103,7 @@ body.atlas-page {
   width: 34px;
   height: 34px;
   font: 600 18px/1 var(--serif);
-  background: rgba(19, 17, 14, 0.85);
+  background: rgba(19, 19, 19, 0.85);
   color: var(--ink);
   border: 1px solid var(--rule);
   border-radius: 3px;
@@ -118,7 +119,7 @@ body.atlas-page {
   gap: 0.9rem;
   flex-wrap: wrap;
   padding: 0.4rem 0.8rem;
-  background: rgba(19, 17, 14, 0.85);
+  background: rgba(19, 19, 19, 0.85);
   border: 1px solid var(--rule);
   border-radius: 3px;
   font-size: 0.85rem;
