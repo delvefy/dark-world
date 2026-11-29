@@ -6,12 +6,13 @@
   --ink: #e6dcc6;
   --muted: #9a8f7a;
   --rule: #3a332a;
-  --blood: #9b2f22;
-  --blood-soft: #c4573f;
-  --gold: #b8995a;
+  --accent: #9b2f22;
+  --accent-soft: #c4573f;
+  --heading: #b8995a;
   --parchment: #e4d6b4;
   --parchment-ink: #2b2219;
   --serif: "EB Garamond", Garamond, "Iowan Old Style", Georgia, serif;
+  --sigil: "⟐";
   --display: "IM Fell English SC", "EB Garamond", Georgia, serif;
 }
 
@@ -26,8 +27,8 @@ html, body {
   line-height: 1.6;
 }
 
-a { color: var(--blood-soft); text-decoration-thickness: 1px; text-underline-offset: 3px; }
-a:hover { color: var(--gold); }
+a { color: var(--accent-soft); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--heading); }
 
 /* ---------- top bar ---------- */
 .top {
@@ -46,7 +47,7 @@ a:hover { color: var(--gold); }
   text-decoration: none;
   letter-spacing: 0.04em;
 }
-.top .home::before { content: "✠ "; color: var(--blood); }
+.top .home::before { content: var(--sigil) " "; color: var(--accent); }
 .top nav { display: flex; gap: 1rem; font-size: 0.9rem; flex-wrap: wrap; }
 .top nav a { color: var(--muted); text-decoration: none; }
 .top nav a:hover { color: var(--ink); }
@@ -107,7 +108,7 @@ body.atlas-page {
   border-radius: 3px;
   cursor: pointer;
 }
-.map-controls button:hover { border-color: var(--gold); }
+.map-controls button:hover { border-color: var(--heading); }
 
 .layers {
   position: absolute;
@@ -124,7 +125,7 @@ body.atlas-page {
   color: var(--muted);
 }
 .layers label { cursor: pointer; }
-.layers input { accent-color: var(--blood); }
+.layers input { accent-color: var(--accent); }
 
 .codex {
   padding: 1.2rem 1.4rem 2rem;
@@ -136,7 +137,7 @@ body.atlas-page {
   font-weight: normal;
   font-size: 1.05rem;
   letter-spacing: 0.06em;
-  color: var(--gold);
+  color: var(--heading);
   margin: 1.4rem 0 0.4rem;
   border-bottom: 1px solid var(--rule);
 }
@@ -144,7 +145,7 @@ body.atlas-page {
 .codex ul { list-style: none; margin: 0; padding: 0; }
 .codex li { margin: 0.2rem 0; }
 .codex li a { color: var(--ink); text-decoration: none; }
-.codex li a:hover { color: var(--blood-soft); }
+.codex li a:hover { color: var(--accent-soft); }
 .codex .yr { color: var(--muted); font-size: 0.85em; margin-right: 0.35em; }
 .codex .intro { color: var(--muted); font-style: italic; margin: 0 0 1rem; }
 
@@ -153,7 +154,7 @@ body.atlas-page {
 #map .marker .glyph { transition: transform 0.12s ease; transform-box: fill-box; transform-origin: center; }
 #map a:hover .glyph, #map a:focus .glyph { transform: scale(1.35); }
 #map a:focus { outline: none; }
-#map a:focus-visible .glyph { stroke: var(--blood); }
+#map a:focus-visible .glyph { stroke: var(--accent); }
 
 /* ---------- entry pages ---------- */
 .entry {
@@ -180,7 +181,7 @@ body.atlas-page {
   font-family: var(--display);
   font-weight: normal;
   font-size: 1.35rem;
-  color: var(--gold);
+  color: var(--heading);
   margin: 2.2rem 0 0.5rem;
   border-bottom: 1px solid var(--rule);
   padding-bottom: 0.15rem;
@@ -195,7 +196,7 @@ body.atlas-page {
   padding: 0.8rem 1rem;
   background: var(--bg-2);
   border: 1px solid var(--rule);
-  border-top: 3px solid var(--blood);
+  border-top: 3px solid var(--accent);
   font-size: 0.88rem;
   line-height: 1.45;
 }
@@ -217,7 +218,7 @@ body.atlas-page {
   content: "⟡";
   position: absolute;
   left: 0;
-  color: var(--blood);
+  color: var(--accent);
 }
 
 .see-also {
@@ -240,8 +241,66 @@ footer.foot {
 .entry blockquote {
   margin: 1.2rem 0;
   padding: 0.6rem 1.2rem;
-  border-left: 3px solid var(--blood);
+  border-left: 3px solid var(--accent);
   color: var(--parchment);
   font-style: italic;
   font-size: 1.1rem;
+}
+
+/* the Beneath: author-level truth that no one in-world knows */
+.truth {
+  margin: 1.8rem 0;
+  padding: 0.8rem 1.1rem;
+  border: 1px dashed var(--muted);
+  background: rgba(0, 0, 0, 0.25);
+  font-size: 0.95rem;
+}
+.truth::before {
+  content: "Beneath · author's truth, unknown in-world";
+  display: block;
+  margin-bottom: 0.3rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.truth p { margin: 0.4rem 0; }
+
+/* ---------- species themes: <body class="theme-human|theme-siavar|theme-vharen"> ---------- */
+/* Pages with no theme class (world-level lore, the map) keep the neutral parchment look. */
+body.theme-human {
+  --bg: #0e131d;
+  --bg-2: #151c2a;
+  --ink: #e9eff8;
+  --muted: #8e9cb4;
+  --rule: #2a3550;
+  --accent: #3f74c4;
+  --accent-soft: #8fb9ef;
+  --heading: #d4e3f8;
+  --parchment: #e9eff8;
+  --sigil: "✦";
+}
+body.theme-siavar {
+  --bg: #0f140d;
+  --bg-2: #171f13;
+  --ink: #eef0d9;
+  --muted: #9ba687;
+  --rule: #2f3b25;
+  --accent: #6a9535;
+  --accent-soft: #c6d363;
+  --heading: #dccb57;
+  --parchment: #eef0d9;
+  --sigil: "❦";
+}
+body.theme-vharen {
+  --bg: #150d13;
+  --bg-2: #20131c;
+  --ink: #f1e0e7;
+  --muted: #a98b9c;
+  --rule: #3e2535;
+  --accent: #a9283d;
+  --accent-soft: #d6587c;
+  --heading: #b685d6;
+  --parchment: #f1e0e7;
+  --sigil: "♆";
 }

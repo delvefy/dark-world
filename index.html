@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Atlas of the Silence</title>
+<title>Haveth · an atlas</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="atlas-page">
 
 <header class="top">
-  <a class="home" href="index.html">Atlas of the Silence</a>
-  <span class="year">Veleh and the seam of empires · 1488 AS</span>
+  <a class="home" href="index.html">Haveth</a>
+  <span class="year">The continent of Haveth · 4998 AL</span>
 </header>
 
 <div class="atlas">
   <div class="map-wrap">
-    <svg id="map" viewBox="-300 -300 1400 1200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Map of Veleh and its neighbours">
+    <svg id="map" viewBox="0 0 2000 1300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Map of the continent of Haveth">
       <defs>
         <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
           <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="n"/>
@@ -50,160 +50,124 @@
         <g id="tuft">
           <path d="M-6 3 L6 3 M-4 3 L-5 -3 M-1 3 L-1 -5 M2 3 L3 -4 M5 3 L6 -1" stroke="#4d5a49" stroke-width="0.9" fill="none"/>
         </g>
+        <g id="volcano">
+          <path d="M-20 10 L-6 -12 H6 L20 10 Z" fill="#d9c49a" stroke="#2b2219" stroke-width="1.3" stroke-linejoin="round"/>
+          <path d="M-6 -12 Q0 -8 6 -12" fill="#5a1f2e" stroke="#2b2219" stroke-width="1"/>
+          <path d="M-3 -16 Q-6 -24 -1 -30 M3 -16 Q7 -23 3 -31" fill="none" stroke="#2b2219" stroke-width="0.8" opacity="0.6"/>
+          <path d="M2 -8 L5 4 M-2 -6 L-6 6" stroke="#2b2219" stroke-width="0.6" opacity="0.6"/>
+        </g>
+        <g id="mudcone">
+          <path d="M-9 4 Q0 -7 9 4 Z" fill="#b9a47c" stroke="#2b2219" stroke-width="1"/>
+          <circle cx="0" cy="-3" r="1.6" fill="#2b2219"/>
+          <circle cx="-3" cy="-9" r="1" fill="none" stroke="#2b2219" stroke-width="0.6"/>
+          <circle cx="2.5" cy="-12" r="1.3" fill="none" stroke="#2b2219" stroke-width="0.6"/>
+        </g>
       </defs>
 
       <!-- parchment ground -->
-      <rect data-canvas="ground" x="-1700" y="-1500" width="4200" height="3600" fill="#0d0c0a"/>
-      <rect data-canvas="paper" x="-300" y="-300" width="1400" height="1200" fill="#e2d3ae" filter="url(#paper)"/>
+      <rect data-canvas="ground" x="-2000" y="-1300" width="6000" height="3900" fill="#0d0c0a"/>
+      <rect data-canvas="paper" x="0" y="0" width="2000" height="1300" fill="#e2d3ae" filter="url(#paper)"/>
 
       <!-- ================= TERRAIN ================= -->
       <g id="layer-terrain">
-        <!-- Eastern Sea -->
+        <!-- Girdling Sea: ocean under the continent -->
+        <rect data-canvas="sea" x="0" y="0" width="2000" height="1300" fill="#c3c5aa"/>
+        <rect data-canvas="sea-lines" x="0" y="0" width="2000" height="1300" fill="url(#sea-lines)"/>
+
+        <!-- Haveth: the one continent -->
         <g filter="url(#rough)">
-          <path id="sea" d="M804 -300 C792 -240, 814 -175, 798 -112 C786 -62, 808 -30, 800 0 C788 55, 812 105, 796 165 C784 215, 806 262, 792 318 C788 340, 794 358, 798 372 C802 392, 790 420, 797 458 C806 505, 788 548, 798 600 C806 640, 792 672, 800 700 C808 742, 790 796, 801 846 C808 872, 796 888, 802 900 L1100 900 L1100 -300 Z"
-                fill="#c9c3a1"/>
-          <path d="M804 -300 C792 -240, 814 -175, 798 -112 C786 -62, 808 -30, 800 0 C788 55, 812 105, 796 165 C784 215, 806 262, 792 318 C788 340, 794 358, 798 372 C802 392, 790 420, 797 458 C806 505, 788 548, 798 600 C806 640, 792 672, 800 700 C808 742, 790 796, 801 846 C808 872, 796 888, 802 900 L1100 900 L1100 -300 Z"
-                fill="url(#sea-lines)"/>
-          <path d="M804 -300 C792 -240, 814 -175, 798 -112 C786 -62, 808 -30, 800 0 C788 55, 812 105, 796 165 C784 215, 806 262, 792 318 C788 340, 794 358, 798 372 C802 392, 790 420, 797 458 C806 505, 788 548, 798 600 C806 640, 792 672, 800 700 C808 742, 790 796, 801 846 C808 872, 796 888, 802 900"
-                fill="none" stroke="#2b2219" stroke-width="1.8"/>
-          <path d="M804 -300 C792 -240, 814 -175, 798 -112 C786 -62, 808 -30, 800 0 C788 55, 812 105, 796 165 C784 215, 806 262, 792 318 C788 340, 794 358, 798 372 C802 392, 790 420, 797 458 C806 505, 788 548, 798 600 C806 640, 792 672, 800 700 C808 742, 790 796, 801 846 C808 872, 796 888, 802 900"
-                fill="none" stroke="#2b2219" stroke-width="0.7" opacity="0.4" transform="translate(9 0)"/>
-          <path d="M804 -300 C792 -240, 814 -175, 798 -112 C786 -62, 808 -30, 800 0 C788 55, 812 105, 796 165 C784 215, 806 262, 792 318 C788 340, 794 358, 798 372 C802 392, 790 420, 797 458 C806 505, 788 548, 798 600 C806 640, 792 672, 800 700 C808 742, 790 796, 801 846 C808 872, 796 888, 802 900"
-                fill="none" stroke="#2b2219" stroke-width="0.5" opacity="0.25" transform="translate(18 0)"/>
+          <path id="land" d="M160 260 C163 248, 180 243, 190 234 C200 225, 213 219, 221 208 C229 197, 229 176, 240 170 C251 164, 273 173, 289 173 C305 173, 321 174, 336 169 C351 164, 367 146, 380 140 C393 134, 404 136, 415 133 C426 130, 439 130, 448 123 C457 116, 459 98, 470 90 C481 82, 502 74, 516 76 C530 78, 542 96, 556 102 C570 108, 586 108, 600 110 C614 112, 629 118, 640 115 C651 112, 658 98, 668 90 C678 82, 689 69, 700 70 C711 71, 722 96, 736 96 C750 96, 769 70, 783 70 C797 70, 808 93, 820 95 C832 97, 844 88, 856 82 C868 76, 877 65, 889 61 C901 57, 917 58, 930 60 C943 62, 956 68, 969 72 C982 76, 994 80, 1008 83 C1022 86, 1038 94, 1050 90 C1062 86, 1068 66, 1079 62 C1090 58, 1102 64, 1114 65 C1126 66, 1137 68, 1150 70 C1163 72, 1181 67, 1193 74 C1205 81, 1210 108, 1223 114 C1236 120, 1256 110, 1270 110 C1284 110, 1296 120, 1308 115 C1320 110, 1328 86, 1340 82 C1352 78, 1368 84, 1380 90 C1392 96, 1401 116, 1415 119 C1429 122, 1451 104, 1465 108 C1479 112, 1488 135, 1500 140 C1512 145, 1524 143, 1534 138 C1544 133, 1552 114, 1563 111 C1574 108, 1586 118, 1600 120 C1614 122, 1634 112, 1644 121 C1654 130, 1649 164, 1658 174 C1667 184, 1687 178, 1700 180 C1713 182, 1725 181, 1736 185 C1747 189, 1756 194, 1765 202 C1774 210, 1786 218, 1790 230 C1794 242, 1788 262, 1792 274 C1796 286, 1806 295, 1816 304 C1826 313, 1844 320, 1850 330 C1856 340, 1856 354, 1849 363 C1842 372, 1816 374, 1811 383 C1806 392, 1816 409, 1820 420 C1824 431, 1832 438, 1838 447 C1844 456, 1846 468, 1853 477 C1860 486, 1874 491, 1880 500 C1886 509, 1891 524, 1886 533 C1881 542, 1852 546, 1848 555 C1844 564, 1863 583, 1860 590 C1857 597, 1842 596, 1832 598 C1822 600, 1810 596, 1803 602 C1796 608, 1797 631, 1790 635 C1783 639, 1768 624, 1761 628 C1754 632, 1754 655, 1748 661 C1742 667, 1729 654, 1722 662 C1715 670, 1706 702, 1708 712 C1710 722, 1724 717, 1732 719 C1740 721, 1750 718, 1756 723 C1762 728, 1761 744, 1770 748 C1779 752, 1798 747, 1810 749 C1822 751, 1834 754, 1844 762 C1854 770, 1863 784, 1870 795 C1877 806, 1884 816, 1885 828 C1886 840, 1878 853, 1879 865 C1880 877, 1888 888, 1890 900 C1892 912, 1900 931, 1893 940 C1886 949, 1859 948, 1850 956 C1841 964, 1839 980, 1840 990 C1841 1000, 1850 1008, 1854 1018 C1858 1028, 1860 1038, 1861 1048 C1862 1058, 1866 1072, 1860 1080 C1854 1088, 1833 1085, 1824 1093 C1815 1101, 1815 1118, 1808 1127 C1801 1136, 1790 1143, 1780 1150 C1770 1157, 1760 1164, 1749 1168 C1738 1172, 1726 1169, 1714 1171 C1702 1173, 1693 1177, 1680 1180 C1667 1183, 1649 1180, 1637 1188 C1625 1196, 1621 1224, 1608 1231 C1595 1238, 1574 1235, 1560 1230 C1546 1225, 1539 1200, 1525 1200 C1511 1200, 1490 1231, 1476 1231 C1462 1231, 1453 1205, 1440 1200 C1427 1195, 1411 1201, 1397 1203 C1383 1205, 1369 1206, 1356 1212 C1343 1218, 1334 1234, 1320 1240 C1306 1246, 1288 1256, 1275 1251 C1262 1246, 1256 1215, 1244 1208 C1232 1201, 1214 1207, 1200 1210 C1186 1213, 1175 1224, 1162 1227 C1149 1230, 1134 1227, 1120 1230 C1106 1233, 1094 1241, 1080 1245 C1066 1249, 1049 1256, 1035 1256 C1021 1256, 1008 1252, 996 1245 C984 1238, 972 1216, 960 1215 C948 1214, 937 1238, 923 1237 C909 1236, 891 1212, 877 1212 C863 1212, 854 1236, 840 1240 C826 1244, 809 1245, 796 1239 C783 1233, 777 1210, 764 1203 C751 1196, 735 1202, 720 1200 C705 1198, 690 1192, 676 1192 C662 1192, 649 1195, 636 1201 C623 1207, 613 1226, 600 1230 C587 1234, 572 1226, 558 1223 C544 1220, 532 1216, 519 1210 C506 1204, 493 1192, 480 1190 C467 1188, 454 1196, 440 1196 C426 1196, 412 1189, 399 1191 C386 1193, 373 1207, 360 1210 C347 1213, 329 1216, 319 1209 C309 1202, 309 1175, 299 1167 C289 1159, 270 1167, 260 1160 C250 1153, 247 1135, 239 1124 C231 1113, 222 1102, 211 1095 C200 1088, 183 1086, 170 1080 C157 1074, 138 1068, 135 1056 C132 1044, 158 1018, 155 1005 C152 992, 127 990, 120 980 C113 970, 111 953, 113 942 C115 931, 127 922, 133 912 C139 902, 150 891, 150 880 C150 869, 138 856, 134 844 C130 832, 133 816, 126 805 C119 794, 95 790, 90 780 C85 770, 88 757, 95 748 C102 739, 125 737, 130 727 C135 717, 129 705, 125 690 C121 675, 108 648, 108 636 C108 624, 120 626, 123 619 C126 612, 124 600, 129 594 C134 588, 150 587, 150 580 C150 573, 134 561, 126 551 C118 541, 108 532, 104 520 C100 508, 102 493, 100 480 C98 467, 91 454, 92 442 C93 430, 99 420, 105 410 C111 400, 123 391, 130 380 C137 369, 141 354, 148 342 C155 330, 169 320, 171 306 C173 292, 157 272, 160 260 Z" fill="#e2d3ae" filter="url(#paper)"/>
+          <path d="M160 260 C163 248, 180 243, 190 234 C200 225, 213 219, 221 208 C229 197, 229 176, 240 170 C251 164, 273 173, 289 173 C305 173, 321 174, 336 169 C351 164, 367 146, 380 140 C393 134, 404 136, 415 133 C426 130, 439 130, 448 123 C457 116, 459 98, 470 90 C481 82, 502 74, 516 76 C530 78, 542 96, 556 102 C570 108, 586 108, 600 110 C614 112, 629 118, 640 115 C651 112, 658 98, 668 90 C678 82, 689 69, 700 70 C711 71, 722 96, 736 96 C750 96, 769 70, 783 70 C797 70, 808 93, 820 95 C832 97, 844 88, 856 82 C868 76, 877 65, 889 61 C901 57, 917 58, 930 60 C943 62, 956 68, 969 72 C982 76, 994 80, 1008 83 C1022 86, 1038 94, 1050 90 C1062 86, 1068 66, 1079 62 C1090 58, 1102 64, 1114 65 C1126 66, 1137 68, 1150 70 C1163 72, 1181 67, 1193 74 C1205 81, 1210 108, 1223 114 C1236 120, 1256 110, 1270 110 C1284 110, 1296 120, 1308 115 C1320 110, 1328 86, 1340 82 C1352 78, 1368 84, 1380 90 C1392 96, 1401 116, 1415 119 C1429 122, 1451 104, 1465 108 C1479 112, 1488 135, 1500 140 C1512 145, 1524 143, 1534 138 C1544 133, 1552 114, 1563 111 C1574 108, 1586 118, 1600 120 C1614 122, 1634 112, 1644 121 C1654 130, 1649 164, 1658 174 C1667 184, 1687 178, 1700 180 C1713 182, 1725 181, 1736 185 C1747 189, 1756 194, 1765 202 C1774 210, 1786 218, 1790 230 C1794 242, 1788 262, 1792 274 C1796 286, 1806 295, 1816 304 C1826 313, 1844 320, 1850 330 C1856 340, 1856 354, 1849 363 C1842 372, 1816 374, 1811 383 C1806 392, 1816 409, 1820 420 C1824 431, 1832 438, 1838 447 C1844 456, 1846 468, 1853 477 C1860 486, 1874 491, 1880 500 C1886 509, 1891 524, 1886 533 C1881 542, 1852 546, 1848 555 C1844 564, 1863 583, 1860 590 C1857 597, 1842 596, 1832 598 C1822 600, 1810 596, 1803 602 C1796 608, 1797 631, 1790 635 C1783 639, 1768 624, 1761 628 C1754 632, 1754 655, 1748 661 C1742 667, 1729 654, 1722 662 C1715 670, 1706 702, 1708 712 C1710 722, 1724 717, 1732 719 C1740 721, 1750 718, 1756 723 C1762 728, 1761 744, 1770 748 C1779 752, 1798 747, 1810 749 C1822 751, 1834 754, 1844 762 C1854 770, 1863 784, 1870 795 C1877 806, 1884 816, 1885 828 C1886 840, 1878 853, 1879 865 C1880 877, 1888 888, 1890 900 C1892 912, 1900 931, 1893 940 C1886 949, 1859 948, 1850 956 C1841 964, 1839 980, 1840 990 C1841 1000, 1850 1008, 1854 1018 C1858 1028, 1860 1038, 1861 1048 C1862 1058, 1866 1072, 1860 1080 C1854 1088, 1833 1085, 1824 1093 C1815 1101, 1815 1118, 1808 1127 C1801 1136, 1790 1143, 1780 1150 C1770 1157, 1760 1164, 1749 1168 C1738 1172, 1726 1169, 1714 1171 C1702 1173, 1693 1177, 1680 1180 C1667 1183, 1649 1180, 1637 1188 C1625 1196, 1621 1224, 1608 1231 C1595 1238, 1574 1235, 1560 1230 C1546 1225, 1539 1200, 1525 1200 C1511 1200, 1490 1231, 1476 1231 C1462 1231, 1453 1205, 1440 1200 C1427 1195, 1411 1201, 1397 1203 C1383 1205, 1369 1206, 1356 1212 C1343 1218, 1334 1234, 1320 1240 C1306 1246, 1288 1256, 1275 1251 C1262 1246, 1256 1215, 1244 1208 C1232 1201, 1214 1207, 1200 1210 C1186 1213, 1175 1224, 1162 1227 C1149 1230, 1134 1227, 1120 1230 C1106 1233, 1094 1241, 1080 1245 C1066 1249, 1049 1256, 1035 1256 C1021 1256, 1008 1252, 996 1245 C984 1238, 972 1216, 960 1215 C948 1214, 937 1238, 923 1237 C909 1236, 891 1212, 877 1212 C863 1212, 854 1236, 840 1240 C826 1244, 809 1245, 796 1239 C783 1233, 777 1210, 764 1203 C751 1196, 735 1202, 720 1200 C705 1198, 690 1192, 676 1192 C662 1192, 649 1195, 636 1201 C623 1207, 613 1226, 600 1230 C587 1234, 572 1226, 558 1223 C544 1220, 532 1216, 519 1210 C506 1204, 493 1192, 480 1190 C467 1188, 454 1196, 440 1196 C426 1196, 412 1189, 399 1191 C386 1193, 373 1207, 360 1210 C347 1213, 329 1216, 319 1209 C309 1202, 309 1175, 299 1167 C289 1159, 270 1167, 260 1160 C250 1153, 247 1135, 239 1124 C231 1113, 222 1102, 211 1095 C200 1088, 183 1086, 170 1080 C157 1074, 138 1068, 135 1056 C132 1044, 158 1018, 155 1005 C152 992, 127 990, 120 980 C113 970, 111 953, 113 942 C115 931, 127 922, 133 912 C139 902, 150 891, 150 880 C150 869, 138 856, 134 844 C130 832, 133 816, 126 805 C119 794, 95 790, 90 780 C85 770, 88 757, 95 748 C102 739, 125 737, 130 727 C135 717, 129 705, 125 690 C121 675, 108 648, 108 636 C108 624, 120 626, 123 619 C126 612, 124 600, 129 594 C134 588, 150 587, 150 580 C150 573, 134 561, 126 551 C118 541, 108 532, 104 520 C100 508, 102 493, 100 480 C98 467, 91 454, 92 442 C93 430, 99 420, 105 410 C111 400, 123 391, 130 380 C137 369, 141 354, 148 342 C155 330, 169 320, 171 306 C173 292, 157 272, 160 260 Z" fill="none" stroke="#2b2219" stroke-width="2"/>
+          <path d="M160 260 C163 248, 180 243, 190 234 C200 225, 213 219, 221 208 C229 197, 229 176, 240 170 C251 164, 273 173, 289 173 C305 173, 321 174, 336 169 C351 164, 367 146, 380 140 C393 134, 404 136, 415 133 C426 130, 439 130, 448 123 C457 116, 459 98, 470 90 C481 82, 502 74, 516 76 C530 78, 542 96, 556 102 C570 108, 586 108, 600 110 C614 112, 629 118, 640 115 C651 112, 658 98, 668 90 C678 82, 689 69, 700 70 C711 71, 722 96, 736 96 C750 96, 769 70, 783 70 C797 70, 808 93, 820 95 C832 97, 844 88, 856 82 C868 76, 877 65, 889 61 C901 57, 917 58, 930 60 C943 62, 956 68, 969 72 C982 76, 994 80, 1008 83 C1022 86, 1038 94, 1050 90 C1062 86, 1068 66, 1079 62 C1090 58, 1102 64, 1114 65 C1126 66, 1137 68, 1150 70 C1163 72, 1181 67, 1193 74 C1205 81, 1210 108, 1223 114 C1236 120, 1256 110, 1270 110 C1284 110, 1296 120, 1308 115 C1320 110, 1328 86, 1340 82 C1352 78, 1368 84, 1380 90 C1392 96, 1401 116, 1415 119 C1429 122, 1451 104, 1465 108 C1479 112, 1488 135, 1500 140 C1512 145, 1524 143, 1534 138 C1544 133, 1552 114, 1563 111 C1574 108, 1586 118, 1600 120 C1614 122, 1634 112, 1644 121 C1654 130, 1649 164, 1658 174 C1667 184, 1687 178, 1700 180 C1713 182, 1725 181, 1736 185 C1747 189, 1756 194, 1765 202 C1774 210, 1786 218, 1790 230 C1794 242, 1788 262, 1792 274 C1796 286, 1806 295, 1816 304 C1826 313, 1844 320, 1850 330 C1856 340, 1856 354, 1849 363 C1842 372, 1816 374, 1811 383 C1806 392, 1816 409, 1820 420 C1824 431, 1832 438, 1838 447 C1844 456, 1846 468, 1853 477 C1860 486, 1874 491, 1880 500 C1886 509, 1891 524, 1886 533 C1881 542, 1852 546, 1848 555 C1844 564, 1863 583, 1860 590 C1857 597, 1842 596, 1832 598 C1822 600, 1810 596, 1803 602 C1796 608, 1797 631, 1790 635 C1783 639, 1768 624, 1761 628 C1754 632, 1754 655, 1748 661 C1742 667, 1729 654, 1722 662 C1715 670, 1706 702, 1708 712 C1710 722, 1724 717, 1732 719 C1740 721, 1750 718, 1756 723 C1762 728, 1761 744, 1770 748 C1779 752, 1798 747, 1810 749 C1822 751, 1834 754, 1844 762 C1854 770, 1863 784, 1870 795 C1877 806, 1884 816, 1885 828 C1886 840, 1878 853, 1879 865 C1880 877, 1888 888, 1890 900 C1892 912, 1900 931, 1893 940 C1886 949, 1859 948, 1850 956 C1841 964, 1839 980, 1840 990 C1841 1000, 1850 1008, 1854 1018 C1858 1028, 1860 1038, 1861 1048 C1862 1058, 1866 1072, 1860 1080 C1854 1088, 1833 1085, 1824 1093 C1815 1101, 1815 1118, 1808 1127 C1801 1136, 1790 1143, 1780 1150 C1770 1157, 1760 1164, 1749 1168 C1738 1172, 1726 1169, 1714 1171 C1702 1173, 1693 1177, 1680 1180 C1667 1183, 1649 1180, 1637 1188 C1625 1196, 1621 1224, 1608 1231 C1595 1238, 1574 1235, 1560 1230 C1546 1225, 1539 1200, 1525 1200 C1511 1200, 1490 1231, 1476 1231 C1462 1231, 1453 1205, 1440 1200 C1427 1195, 1411 1201, 1397 1203 C1383 1205, 1369 1206, 1356 1212 C1343 1218, 1334 1234, 1320 1240 C1306 1246, 1288 1256, 1275 1251 C1262 1246, 1256 1215, 1244 1208 C1232 1201, 1214 1207, 1200 1210 C1186 1213, 1175 1224, 1162 1227 C1149 1230, 1134 1227, 1120 1230 C1106 1233, 1094 1241, 1080 1245 C1066 1249, 1049 1256, 1035 1256 C1021 1256, 1008 1252, 996 1245 C984 1238, 972 1216, 960 1215 C948 1214, 937 1238, 923 1237 C909 1236, 891 1212, 877 1212 C863 1212, 854 1236, 840 1240 C826 1244, 809 1245, 796 1239 C783 1233, 777 1210, 764 1203 C751 1196, 735 1202, 720 1200 C705 1198, 690 1192, 676 1192 C662 1192, 649 1195, 636 1201 C623 1207, 613 1226, 600 1230 C587 1234, 572 1226, 558 1223 C544 1220, 532 1216, 519 1210 C506 1204, 493 1192, 480 1190 C467 1188, 454 1196, 440 1196 C426 1196, 412 1189, 399 1191 C386 1193, 373 1207, 360 1210 C347 1213, 329 1216, 319 1209 C309 1202, 309 1175, 299 1167 C289 1159, 270 1167, 260 1160 C250 1153, 247 1135, 239 1124 C231 1113, 222 1102, 211 1095 C200 1088, 183 1086, 170 1080 C157 1074, 138 1068, 135 1056 C132 1044, 158 1018, 155 1005 C152 992, 127 990, 120 980 C113 970, 111 953, 113 942 C115 931, 127 922, 133 912 C139 902, 150 891, 150 880 C150 869, 138 856, 134 844 C130 832, 133 816, 126 805 C119 794, 95 790, 90 780 C85 770, 88 757, 95 748 C102 739, 125 737, 130 727 C135 717, 129 705, 125 690 C121 675, 108 648, 108 636 C108 624, 120 626, 123 619 C126 612, 124 600, 129 594 C134 588, 150 587, 150 580 C150 573, 134 561, 126 551 C118 541, 108 532, 104 520 C100 508, 102 493, 100 480 C98 467, 91 454, 92 442 C93 430, 99 420, 105 410 C111 400, 123 391, 130 380 C137 369, 141 354, 148 342 C155 330, 169 320, 171 306 C173 292, 157 272, 160 260 Z" fill="none" stroke="#2b2219" stroke-width="0.7" opacity="0.35" transform="translate(0 8) scale(1)"/>
+        </g>
+
+        <!-- The Mere: crater lake at Hallowmere -->
+        <g filter="url(#rough)">
+          <ellipse cx="912" cy="652" rx="34" ry="25" fill="#8fa39b" stroke="#2b2219" stroke-width="1.6"/>
+          <ellipse cx="912" cy="652" rx="44" ry="34" fill="none" stroke="#2b2219" stroke-width="0.7" stroke-dasharray="2 3" opacity="0.6"/>
         </g>
 
         <!-- Rivers -->
         <g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#rough)">
-          <path id="r-vorn" d="M-300 594 C-232 604, -150 578, -70 584 C-40 586, -24 578, -10 575 C80 560, 160 570, 240 556 S380 540, 460 545 S600 548, 660 552 C700 555, 712 520, 705 480 C698 440, 690 410, 720 392 C745 378, 770 380, 798 372"
-                stroke="#2b2219" stroke-width="7.5"/>
-          <path d="M-300 594 C-232 604, -150 578, -70 584 C-40 586, -24 578, -10 575 C80 560, 160 570, 240 556 S380 540, 460 545 S600 548, 660 552 C700 555, 712 520, 705 480 C698 440, 690 410, 720 392 C745 378, 770 380, 798 372"
-                stroke="#8fa39b" stroke-width="5"/>
-          <path d="M758 382 C770 394, 784 398, 799 400 M764 379 C776 366, 789 360, 800 352 M772 381 C782 386, 790 384, 800 384" stroke="#2b2219" stroke-width="1.6"/>
-
-          <path id="r-olta" d="M150 90 C170 150, 200 200, 215 260 C225 300, 240 330, 270 345 C320 368, 380 374, 420 384 C440 389, 455 396, 468 402 C495 420, 520 450, 540 490 C552 515, 560 535, 565 549"
-                stroke="#2b2219" stroke-width="4.4"/>
-          <path d="M150 90 C170 150, 200 200, 215 260 C225 300, 240 330, 270 345 C320 368, 380 374, 420 384 C440 389, 455 396, 468 402 C495 420, 520 450, 540 490 C552 515, 560 535, 565 549"
-                stroke="#8fa39b" stroke-width="2.4"/>
-
-          <path id="r-krisen" d="M250 520 C300 500, 350 470, 390 440 C412 423, 438 412, 468 402"
-                stroke="#2b2219" stroke-width="3.8"/>
-          <path d="M250 520 C300 500, 350 470, 390 440 C412 423, 438 412, 468 402"
-                stroke="#8fa39b" stroke-width="2"/>
-
-          <path id="r-trantar" d="M58 296 C78 340, 102 380, 98 420 C94 462, 112 505, 122 566"
-                stroke="#2b2219" stroke-width="3"/>
-          <path d="M58 296 C78 340, 102 380, 98 420 C94 462, 112 505, 122 566"
-                stroke="#8fa39b" stroke-width="1.4"/>
+          <path id="r-veyl" d="M985 330 C988 345, 991 388, 1000 420 C1009 452, 1028 488, 1040 520 C1052 552, 1052 583, 1070 610 C1088 637, 1113 663, 1150 680 C1187 697, 1242 710, 1290 712 C1338 714, 1392 691, 1440 690 C1488 689, 1534 705, 1580 705 C1626 705, 1693 692, 1716 690" stroke="#2b2219" stroke-width="5.5"/>
+          <path d="M985 330 C988 345, 991 388, 1000 420 C1009 452, 1028 488, 1040 520 C1052 552, 1052 583, 1070 610 C1088 637, 1113 663, 1150 680 C1187 697, 1242 710, 1290 712 C1338 714, 1392 691, 1440 690 C1488 689, 1534 705, 1580 705 C1626 705, 1693 692, 1716 690" stroke="#8fa39b" stroke-width="3.4"/>
+          <path id="r-orm" d="M560 360 C550 375, 523 423, 500 450 C477 477, 448 498, 420 520 C392 542, 362 564, 330 580 C298 596, 266 606, 230 615 C194 624, 132 629, 112 632" stroke="#2b2219" stroke-width="4.2"/>
+          <path d="M560 360 C550 375, 523 423, 500 450 C477 477, 448 498, 420 520 C392 542, 362 564, 330 580 C298 596, 266 606, 230 615 C194 624, 132 629, 112 632" stroke="#8fa39b" stroke-width="2.4"/>
+          <path id="r-ashrun" d="M1150 985 C1156 1001, 1182 1052, 1185 1080 C1188 1108, 1170 1126, 1170 1150 C1170 1174, 1182 1210, 1185 1222" stroke="#2b2219" stroke-width="3.6"/>
+          <path d="M1150 985 C1156 1001, 1182 1052, 1185 1080 C1188 1108, 1170 1126, 1170 1150 C1170 1174, 1182 1210, 1185 1222" stroke="#8fa39b" stroke-width="2.0"/>
         </g>
 
-        <!-- Northern range -->
+        <!-- The Cinderwall and the Frostspine -->
         <g filter="url(#rough)">
-          <use href="#peak" transform="translate(110 162) scale(0.8)"/>
-          <use href="#peak" transform="translate(170 122) scale(0.9)"/>
-          <use href="#peak" transform="translate(240 102) scale(0.85)"/>
-          <use href="#peak" transform="translate(320 94) scale(0.9)"/>
-          <use href="#peak" transform="translate(400 98) scale(0.8)"/>
-          <use href="#peak" transform="translate(480 106) scale(0.85)"/>
-          <use href="#peak" transform="translate(560 114) scale(0.8)"/>
-          <use href="#peak" transform="translate(640 122) scale(0.85)"/>
-          <use href="#peak" transform="translate(70 236) scale(0.9)"/>
-          <use href="#peak" transform="translate(95 210)"/>
-          <use href="#peak" transform="translate(122 188) scale(1.1)"/>
-          <use href="#peak" transform="translate(186 150) scale(1.2)"/>
-          <use href="#peak" transform="translate(222 138)"/>
-          <use href="#peak" transform="translate(262 128) scale(1.1)"/>
-          <use href="#peak" transform="translate(302 120) scale(1.25)"/>
-          <use href="#peak" transform="translate(342 120)"/>
-          <use href="#peak" transform="translate(382 124) scale(1.15)"/>
-          <use href="#peak" transform="translate(422 128)"/>
-          <use href="#peak" transform="translate(462 132) scale(1.1)"/>
-          <use href="#peak" transform="translate(502 138)"/>
-          <use href="#peak" transform="translate(542 144) scale(1.15)"/>
-          <use href="#peak" transform="translate(582 152)"/>
-          <use href="#peak" transform="translate(622 158) scale(1.1)"/>
-          <use href="#peak" transform="translate(662 150)"/>
-          <use href="#peak" transform="translate(702 140) scale(0.9)"/>
+          <use href="#peak" transform="translate(560 950) scale(1.11)"/>
+          <use href="#peak" transform="translate(594 957) scale(1.01)"/>
+          <use href="#peak" transform="translate(628 951) scale(1.07)"/>
+          <use href="#peak" transform="translate(832 952) scale(0.91)"/>
+          <use href="#peak" transform="translate(866 933) scale(1.01)"/>
+          <use href="#peak" transform="translate(900 928) scale(0.87)"/>
+          <use href="#peak" transform="translate(934 950) scale(0.88)"/>
+          <use href="#peak" transform="translate(1070 941) scale(0.9)"/>
+          <use href="#peak" transform="translate(1104 931) scale(0.8)"/>
+          <use href="#peak" transform="translate(1138 927) scale(0.83)"/>
+          <use href="#peak" transform="translate(1172 956) scale(1.03)"/>
+          <use href="#peak" transform="translate(1206 924) scale(0.94)"/>
+          <use href="#peak" transform="translate(1240 947) scale(0.99)"/>
+          <use href="#peak" transform="translate(1274 950) scale(1.13)"/>
+          <use href="#peak" transform="translate(1308 932) scale(0.83)"/>
+          <use href="#peak" transform="translate(1342 922) scale(0.89)"/>
+          <use href="#peak" transform="translate(1376 955) scale(1.07)"/>
+          <use href="#peak" transform="translate(1410 926) scale(0.98)"/>
+          <use href="#peak" transform="translate(1444 925) scale(0.81)"/>
+          <use href="#peak" transform="translate(1478 924) scale(1.0)"/>
+          <use href="#peak" transform="translate(1512 934) scale(0.84)"/>
+          <use href="#peak" transform="translate(430 190) scale(0.84)"/>
+          <use href="#peak" transform="translate(470 230) scale(0.9)"/>
+          <use href="#peak" transform="translate(510 180) scale(0.82)"/>
+          <use href="#peak" transform="translate(540 240) scale(0.81)"/>
+          <use href="#peak" transform="translate(580 200) scale(1.04)"/>
+          <use href="#peak" transform="translate(400 250) scale(0.87)"/>
+          <use href="#peak" transform="translate(450 290) scale(1.12)"/>
+          <use href="#peak" transform="translate(620 160) scale(0.82)"/>
         </g>
 
-        <!-- Hills: Krisen headwaters, Ustrus uplands -->
+        <!-- Khaurath: volcanoes and the mud cones of the Boils -->
         <g filter="url(#rough)">
-          <use href="#hill" transform="translate(232 508)"/>
-          <use href="#hill" transform="translate(258 498) scale(0.8)"/>
-          <use href="#hill" transform="translate(214 492) scale(0.7)"/>
-          <use href="#hill" transform="translate(52 300) scale(0.8)"/>
-          <use href="#hill" transform="translate(280 612)"/>
-          <use href="#hill" transform="translate(312 624) scale(0.8)"/>
-          <use href="#hill" transform="translate(540 618)"/>
-          <use href="#hill" transform="translate(570 606) scale(0.9)"/>
-          <use href="#hill" transform="translate(600 624) scale(0.8)"/>
-          <use href="#hill" transform="translate(150 640) scale(0.9)"/>
+          <use href="#volcano" transform="translate(880 1060) scale(1.2)"/>
+          <use href="#volcano" transform="translate(1225 1040) scale(1.0)"/>
+          <use href="#volcano" transform="translate(1480 1085) scale(1.3)"/>
+          <use href="#volcano" transform="translate(900 1178) scale(0.8)"/>
+          <use href="#volcano" transform="translate(1610 1080) scale(0.9)"/>
+          <use href="#mudcone" transform="translate(1280 1095) scale(1)"/>
+          <use href="#mudcone" transform="translate(1300 1150) scale(1)"/>
+          <use href="#mudcone" transform="translate(1360 1090) scale(1)"/>
+          <use href="#mudcone" transform="translate(1395 1135) scale(1)"/>
+          <use href="#mudcone" transform="translate(1255 1135) scale(1)"/>
+          <use href="#mudcone" transform="translate(1345 1165) scale(1)"/>
+          <use href="#mudcone" transform="translate(1410 1170) scale(1)"/>
+          <use href="#mudcone" transform="translate(1240 1100) scale(1)"/>
         </g>
 
-        <!-- Forests -->
+        <!-- The Pale Wood and the woods of Elunmir -->
         <g filter="url(#rough)">
-          <use href="#tree" x="292" y="412"/><use href="#tree" x="305" y="402"/><use href="#tree" x="318" y="414"/>
-          <use href="#tree" x="331" y="400"/><use href="#tree" x="344" y="414"/><use href="#tree" x="300" y="428"/>
-          <use href="#tree" x="314" y="430"/><use href="#tree" x="328" y="428"/><use href="#tree" x="355" y="428"/>
-          <use href="#tree" x="340" y="442"/><use href="#tree" x="368" y="414"/>
-
-          <use href="#tree" x="512" y="262"/><use href="#tree" x="526" y="252"/><use href="#tree" x="540" y="266"/>
-          <use href="#tree" x="524" y="278"/><use href="#tree" x="552" y="254"/><use href="#tree" x="538" y="240"/>
-
-          <use href="#tree" x="676" y="248"/><use href="#tree" x="690" y="238"/><use href="#tree" x="704" y="252"/>
-          <use href="#tree" x="688" y="262"/><use href="#tree" x="718" y="240"/>
-
-          <use href="#tree" x="150" y="440"/><use href="#tree" x="164" y="452"/><use href="#tree" x="140" y="458"/>
-          <use href="#tree" x="176" y="438"/>
+          <use href="#tree" x="1548" y="151"/> <use href="#tree" x="901" y="152"/> <use href="#tree" x="980" y="153"/> <use href="#tree" x="1226" y="153"/> <use href="#tree" x="1236" y="153"/> <use href="#tree" x="1406" y="154"/> <use href="#tree" x="1585" y="154"/> <use href="#tree" x="1516" y="154"/> <use href="#tree" x="1546" y="155"/> <use href="#tree" x="1132" y="155"/> <use href="#tree" x="1244" y="158"/> <use href="#tree" x="1625" y="158"/> <use href="#tree" x="716" y="158"/> <use href="#tree" x="1371" y="159"/> <use href="#tree" x="724" y="159"/> <use href="#tree" x="742" y="160"/> <use href="#tree" x="651" y="165"/> <use href="#tree" x="895" y="165"/> <use href="#tree" x="1368" y="166"/> <use href="#tree" x="1528" y="166"/> <use href="#tree" x="1640" y="167"/> <use href="#tree" x="1269" y="168"/> <use href="#tree" x="1263" y="168"/> <use href="#tree" x="1291" y="169"/> <use href="#tree" x="714" y="169"/> <use href="#tree" x="1562" y="169"/> <use href="#tree" x="1258" y="170"/> <use href="#tree" x="1255" y="172"/> <use href="#tree" x="716" y="173"/> <use href="#tree" x="722" y="173"/> <use href="#tree" x="746" y="177"/> <use href="#tree" x="1636" y="183"/> <use href="#tree" x="966" y="184"/> <use href="#tree" x="854" y="184"/> <use href="#tree" x="1609" y="185"/> <use href="#tree" x="834" y="190"/> <use href="#tree" x="1170" y="193"/> <use href="#tree" x="1481" y="193"/> <use href="#tree" x="1172" y="194"/> <use href="#tree" x="1576" y="201"/> <use href="#tree" x="1579" y="202"/> <use href="#tree" x="926" y="204"/> <use href="#tree" x="1541" y="204"/> <use href="#tree" x="1587" y="204"/> <use href="#tree" x="1570" y="208"/> <use href="#tree" x="1625" y="215"/> <use href="#tree" x="1489" y="218"/> <use href="#tree" x="640" y="219"/> <use href="#tree" x="1612" y="220"/> <use href="#tree" x="1426" y="220"/> <use href="#tree" x="1490" y="225"/> <use href="#tree" x="1246" y="227"/> <use href="#tree" x="1237" y="231"/> <use href="#tree" x="1594" y="232"/> <use href="#tree" x="916" y="236"/> <use href="#tree" x="1626" y="237"/> <use href="#tree" x="1606" y="237"/> <use href="#tree" x="1224" y="240"/> <use href="#tree" x="928" y="244"/> <use href="#tree" x="1612" y="249"/> <use href="#tree" x="888" y="249"/> <use href="#tree" x="974" y="253"/> <use href="#tree" x="1627" y="254"/> <use href="#tree" x="1490" y="255"/> <use href="#tree" x="1532" y="256"/> <use href="#tree" x="903" y="256"/> <use href="#tree" x="903" y="257"/> <use href="#tree" x="1203" y="257"/> <use href="#tree" x="1543" y="273"/> <use href="#tree" x="1172" y="276"/> <use href="#tree" x="1540" y="278"/> <use href="#tree" x="1123" y="286"/> <use href="#tree" x="1113" y="288"/> <use href="#tree" x="994" y="288"/> <use href="#tree" x="1103" y="289"/> <use href="#tree" x="1025" y="290"/> <use href="#tree" x="1602" y="291"/> <use href="#tree" x="1130" y="293"/> <use href="#tree" x="1450" y="294"/> <use href="#tree" x="1183" y="296"/> <use href="#tree" x="1135" y="297"/> <use href="#tree" x="1174" y="299"/> <use href="#tree" x="1483" y="302"/> <use href="#tree" x="1043" y="304"/> <use href="#tree" x="924" y="305"/> <use href="#tree" x="1477" y="306"/> <use href="#tree" x="1438" y="307"/> <use href="#tree" x="1152" y="307"/> <use href="#tree" x="1031" y="310"/> <use href="#tree" x="1457" y="314"/> <use href="#tree" x="956" y="316"/> <use href="#tree" x="1188" y="317"/> <use href="#tree" x="1222" y="317"/> <use href="#tree" x="978" y="318"/> <use href="#tree" x="1437" y="322"/> <use href="#tree" x="875" y="328"/> <use href="#tree" x="1394" y="330"/> <use href="#tree" x="1024" y="331"/> <use href="#tree" x="1586" y="333"/> <use href="#tree" x="908" y="333"/> <use href="#tree" x="1591" y="334"/> <use href="#tree" x="1594" y="334"/> <use href="#tree" x="895" y="335"/> <use href="#tree" x="1016" y="338"/> <use href="#tree" x="1037" y="338"/> <use href="#tree" x="884" y="339"/> <use href="#tree" x="1465" y="343"/> <use href="#tree" x="1389" y="346"/> <use href="#tree" x="649" y="347"/> <use href="#tree" x="883" y="349"/> <use href="#tree" x="918" y="349"/> <use href="#tree" x="1606" y="352"/> <use href="#tree" x="1042" y="352"/> <use href="#tree" x="1189" y="352"/> <use href="#tree" x="1116" y="354"/> <use href="#tree" x="1525" y="355"/> <use href="#tree" x="1081" y="355"/> <use href="#tree" x="1295" y="356"/> <use href="#tree" x="1455" y="359"/> <use href="#tree" x="1526" y="359"/>
         </g>
-
-        <!-- Swamps of Olta -->
-        <g>
-          <use href="#tuft" x="206" y="314"/><use href="#tuft" x="196" y="340"/><use href="#tuft" x="221" y="356"/>
-          <use href="#tuft" x="258" y="358"/><use href="#tuft" x="270" y="322"/><use href="#tuft" x="282" y="342"/>
-          <use href="#tuft" x="242" y="372"/><use href="#tuft" x="214" y="296"/><use href="#tuft" x="186" y="322"/>
-          <use href="#tuft" x="268" y="372"/>
-        </g>
-
-        <!-- Margins added when the canvas grew: northern Bloria and Mechil, the west, southern Ustrus -->
+        <!-- Smaller woods: the Marchlands, Varre -->
         <g filter="url(#rough)">
-          <use href="#peak" transform="translate(40 -40) scale(0.8)"/>
-          <use href="#peak" transform="translate(-10 -70) scale(0.9)"/>
-          <use href="#peak" transform="translate(-70 -40) scale(0.75)"/>
-          <use href="#peak" transform="translate(560 -60) scale(0.85)"/>
-          <use href="#peak" transform="translate(605 -90)"/>
-          <use href="#peak" transform="translate(650 -55) scale(0.8)"/>
-          <use href="#peak" transform="translate(700 -230) scale(0.8)"/>
-          <use href="#peak" transform="translate(745 -250) scale(0.9)"/>
-          <use href="#hill" transform="translate(180 -240)"/>
-          <use href="#hill" transform="translate(212 -228) scale(0.8)"/>
-          <use href="#hill" transform="translate(-180 -170)"/>
-          <use href="#hill" transform="translate(-150 -158) scale(0.8)"/>
-          <use href="#hill" transform="translate(-230 250)"/>
-          <use href="#hill" transform="translate(-200 262) scale(0.8)"/>
-          <use href="#hill" transform="translate(-150 120) scale(0.9)"/>
-          <use href="#hill" transform="translate(-60 350) scale(0.8)"/>
-          <use href="#hill" transform="translate(40 720)"/>
-          <use href="#hill" transform="translate(70 734) scale(0.8)"/>
-          <use href="#hill" transform="translate(-180 760) scale(0.9)"/>
-          <use href="#hill" transform="translate(330 790)"/>
-          <use href="#hill" transform="translate(362 802) scale(0.8)"/>
-          <use href="#hill" transform="translate(600 760) scale(0.9)"/>
-          <use href="#hill" transform="translate(700 840)"/>
+          <use href="#tree" x="289" y="824"/> <use href="#tree" x="328" y="831"/> <use href="#tree" x="265" y="837"/> <use href="#tree" x="300" y="839"/> <use href="#tree" x="374" y="848"/> <use href="#tree" x="323" y="857"/> <use href="#tree" x="395" y="876"/> <use href="#tree" x="405" y="883"/> <use href="#tree" x="312" y="886"/> <use href="#tree" x="292" y="887"/> <use href="#tree" x="224" y="888"/> <use href="#tree" x="392" y="891"/>
+          <use href="#tree" x="1628" y="420"/> <use href="#tree" x="1637" y="434"/> <use href="#tree" x="1663" y="441"/> <use href="#tree" x="1643" y="452"/> <use href="#tree" x="1634" y="454"/> <use href="#tree" x="1553" y="458"/> <use href="#tree" x="1654" y="468"/> <use href="#tree" x="1551" y="472"/> <use href="#tree" x="1646" y="483"/> <use href="#tree" x="1633" y="485"/> <use href="#tree" x="1507" y="488"/> <use href="#tree" x="1536" y="489"/> <use href="#tree" x="1597" y="498"/> <use href="#tree" x="1579" y="505"/>
+          <use href="#tree" x="742" y="768"/> <use href="#tree" x="825" y="771"/> <use href="#tree" x="844" y="775"/> <use href="#tree" x="768" y="791"/> <use href="#tree" x="732" y="803"/> <use href="#tree" x="805" y="811"/> <use href="#tree" x="837" y="818"/> <use href="#tree" x="821" y="823"/> <use href="#tree" x="711" y="826"/> <use href="#tree" x="802" y="829"/>
         </g>
+
+        <!-- Hills -->
         <g filter="url(#rough)">
-          <use href="#tree" x="-160" y="420"/><use href="#tree" x="-146" y="432"/><use href="#tree" x="-172" y="436"/>
-          <use href="#tree" x="-134" y="418"/><use href="#tree" x="-158" y="448"/>
-          <use href="#tree" x="520" y="-180"/><use href="#tree" x="534" y="-168"/><use href="#tree" x="508" y="-166"/>
-          <use href="#tree" x="546" y="-182"/>
-          <use href="#tree" x="160" y="840"/><use href="#tree" x="174" y="852"/><use href="#tree" x="148" y="856"/>
-        </g>
-        <g>
-          <use href="#tuft" x="300" y="-196"/><use href="#tuft" x="356" y="-214"/><use href="#tuft" x="380" y="-186"/>
-          <use href="#tuft" x="296" y="-232"/><use href="#tuft" x="342" y="-170"/>
+          <use href="#hill" x="559" y="391"/> <use href="#hill" x="414" y="395"/> <use href="#hill" x="574" y="442"/> <use href="#hill" x="218" y="479"/> <use href="#hill" x="567" y="481"/> <use href="#hill" x="461" y="508"/> <use href="#hill" x="206" y="525"/> <use href="#hill" x="468" y="542"/> <use href="#hill" x="422" y="623"/> <use href="#hill" x="253" y="635"/>
+          <use href="#hill" x="1754" y="784"/> <use href="#hill" x="1762" y="806"/> <use href="#hill" x="1756" y="809"/> <use href="#hill" x="1411" y="809"/> <use href="#hill" x="1368" y="821"/> <use href="#hill" x="1419" y="848"/> <use href="#hill" x="1311" y="856"/> <use href="#hill" x="1749" y="871"/> <use href="#hill" x="1659" y="895"/> <use href="#hill" x="1722" y="895"/> <use href="#hill" x="1742" y="896"/> <use href="#hill" x="1735" y="898"/>
+          <use href="#hill" x="1097" y="469"/> <use href="#hill" x="718" y="469"/> <use href="#hill" x="1069" y="479"/> <use href="#hill" x="1051" y="677"/> <use href="#hill" x="1131" y="698"/> <use href="#hill" x="1112" y="741"/> <use href="#hill" x="1217" y="744"/> <use href="#hill" x="835" y="792"/> <use href="#hill" x="1066" y="840"/> <use href="#hill" x="1145" y="846"/>
+          <use href="#hill" x="316" y="968"/> <use href="#hill" x="466" y="977"/> <use href="#hill" x="466" y="987"/> <use href="#hill" x="308" y="990"/> <use href="#hill" x="317" y="997"/> <use href="#hill" x="278" y="1002"/> <use href="#hill" x="483" y="1095"/> <use href="#hill" x="364" y="1122"/>
         </g>
 
         <!-- Compass -->
-        <g transform="translate(1040 828)" fill="none" stroke="#2b2219">
+        <g transform="translate(1920 1210)" fill="none" stroke="#2b2219">
           <circle r="28" stroke-width="0.8"/>
           <circle r="22" stroke-width="0.5" stroke-dasharray="2 3"/>
           <path d="M0 -34 L6 0 L0 34 L-6 0 Z" fill="#2b2219" stroke-width="0.6"/>
@@ -212,86 +176,83 @@
         </g>
 
         <!-- Cartouche -->
-        <g transform="translate(-282 848)">
-          <rect width="250" height="40" fill="#e2d3ae" stroke="#2b2219" stroke-width="1"/>
-          <rect x="3" y="3" width="244" height="34" fill="none" stroke="#2b2219" stroke-width="0.5"/>
-          <text x="125" y="18" text-anchor="middle" font-family="IM Fell English SC, Georgia, serif" font-size="13" fill="#2b2219">Veleh &amp; the Seam of Empires</text>
-          <text x="125" y="32" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-style="italic" font-size="10.5" fill="#2b2219">as it stood in the year 1488 after the Silence</text>
+        <g transform="translate(20 1240)">
+          <rect width="270" height="44" fill="#e2d3ae" stroke="#2b2219" stroke-width="1"/>
+          <rect x="3" y="3" width="264" height="38" fill="none" stroke="#2b2219" stroke-width="0.5"/>
+          <text x="135" y="20" text-anchor="middle" font-family="IM Fell English SC, Georgia, serif" font-size="14" fill="#2b2219">Haveth</text>
+          <text x="135" y="35" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-style="italic" font-size="10.5" fill="#2b2219">as it stood in the year 4998 after the Landing</text>
         </g>
       </g>
 
       <!-- ================= BORDERS ================= -->
-      <g id="layer-borders" fill="none" stroke="#7a2a1e" stroke-width="1.6" stroke-dasharray="7 4 1.5 4" opacity="0.85" filter="url(#rough)">
-        <path d="M30 562 C25 480, 35 380, 40 300 C50 240, 90 200, 140 185 C220 165, 330 160, 450 168 C540 172, 600 188, 660 182 C720 178, 760 172, 793 170"/>
-        <path d="M682 553 C720 565, 760 575, 797 588"/>
-        <path d="M450 168 C440 120, 455 60, 445 0 C438 -80, 456 -170, 442 -300"/>
+      <g id="layer-borders" fill="none" stroke="#5a3a2a" stroke-width="1.6" stroke-dasharray="7 4 1.5 4" opacity="0.85" filter="url(#rough)">
+        <path d="M420 140 C440 220, 460 300, 480 360 C600 385, 800 368, 1000 395 C1200 380, 1400 392, 1600 360 C1680 330, 1730 290, 1795 245"/>
+        <path d="M430 1195 C450 1100, 490 1010, 520 962 C640 945, 800 930, 975 948 M1025 948 C1200 930, 1380 925, 1500 940 C1580 960, 1640 1040, 1700 1170"/>
+        <path d="M640 380 C660 460, 650 540, 640 620 C630 720, 655 840, 645 950"/>
+        <path d="M1262 390 C1250 480, 1270 600, 1262 705 C1255 790, 1290 870, 1288 935"/>
+        <g stroke-width="1" stroke-dasharray="4 4" opacity="0.7">
+          <path d="M455 380 C450 450, 445 530, 448 600 C448 660, 452 700, 450 732"/>
+          <path d="M98 738 C250 745, 450 730, 642 722"/>
+          <path d="M372 740 C365 850, 385 980, 380 1100 C378 1150, 420 1180, 432 1195"/>
+        </g>
       </g>
 
       <!-- ================= ROADS ================= -->
       <g id="layer-roads" fill="none" stroke="#6b4a2b" stroke-width="1.4" stroke-dasharray="3 3" stroke-linecap="round">
 <!-- BEGIN:roads -->
-        <path d="M96 404 Q162 359 238 336"><title>Road: trantar – tullanon</title></path>
-        <path d="M238 336 Q334 387 442 398"><title>Road: tullanon – the-rift</title></path>
-        <path d="M442 398 Q514 338 606 318"><title>Road: the-rift – ocristan</title></path>
-        <path d="M606 318 Q546 425 532 546"><title>Road: ocristan – vorn-danu</title></path>
+        <path d="M958 640 Q1324 692 1688 628"><title>Road: hallowmere – tal-varre</title></path>
+        <path d="M958 640 Q1010 792 1000 952"><title>Road: hallowmere – the-ember-gate</title></path>
+        <path d="M1000 952 Q1018 1017 1060 1070"><title>Road: the-ember-gate – ashkarn</title></path>
 <!-- END:roads -->
       </g>
 
       <!-- ================= LABELS ================= -->
       <g id="layer-labels" fill="#2b2219" font-family="IM Fell English SC, Georgia, serif">
         <g font-family="EB Garamond, Georgia, serif" font-style="italic" font-size="12" fill="#3f5550">
-          <text dy="-6"><textPath href="#r-vorn" startOffset="40%">Vorn Danu</textPath></text>
-          <text dy="-5"><textPath href="#r-vorn" startOffset="72%">Vorn Danu</textPath></text>
-          <text dy="-6"><textPath href="#r-vorn" startOffset="8%">Vorn Danu</textPath></text>
-          <text dy="-5" font-size="10.5"><textPath href="#r-olta" startOffset="18%">Olta</textPath></text>
-          <text dy="12" font-size="10.5"><textPath href="#r-olta" startOffset="83%">Olta</textPath></text>
-          <text dy="11" font-size="10.5"><textPath href="#r-krisen" startOffset="22%">Krisen</textPath></text>
+          <text dy="-7"><textPath href="#r-veyl" startOffset="55%">Veyl</textPath></text>
+          <text dy="-6"><textPath href="#r-veyl" startOffset="12%">Veyl</textPath></text>
+          <text dy="-6" font-size="10.5"><textPath href="#r-orm" startOffset="35%">Orm</textPath></text>
+          <text dy="-5" font-size="10.5"><textPath href="#r-ashrun" startOffset="20%">Ashrun</textPath></text>
+          <text x="934" y="694" font-size="10.5" text-anchor="middle">the Mere</text>
         </g>
-        <text x="955" y="300" font-size="20" letter-spacing="8" fill="#3f5550" transform="rotate(90 955 300)" text-anchor="middle">Eastern Sea</text>
-        <text x="955" y="-232" font-family="EB Garamond, Georgia, serif" font-style="italic" font-size="11" fill="#3f5550" text-anchor="middle">beyond the sea:</text>
-        <text x="955" y="-218" font-family="EB Garamond, Georgia, serif" font-style="italic" font-size="11" fill="#3f5550" text-anchor="middle">the wild lands, uncharted</text>
-        <text x="690" y="884" font-family="EB Garamond, Georgia, serif" font-style="italic" font-size="11.5" text-anchor="middle">to Beit Haifud, many days south-east ↘</text>
+        <text x="1000" y="38" font-size="22" letter-spacing="12" fill="#3f5550" text-anchor="middle">The Girdling Sea</text>
+        <text x="1000" y="1288" font-size="18" letter-spacing="10" fill="#3f5550" text-anchor="middle" opacity="0.8">The Girdling Sea</text>
+        <text x="45" y="650" font-size="18" letter-spacing="10" fill="#3f5550" transform="rotate(-90 45 650)" text-anchor="middle" opacity="0.8">The Girdling Sea</text>
+        <text x="1955" y="650" font-size="18" letter-spacing="10" fill="#3f5550" transform="rotate(90 1955 650)" text-anchor="middle" opacity="0.8">The Girdling Sea</text>
 <!-- BEGIN:labels -->
-        <text x="380" y="268" font-size="26" letter-spacing="14" text-anchor="middle" opacity="0.75">VELEH</text>
-        <text x="190" y="-140" font-size="22" letter-spacing="10" text-anchor="middle" opacity="0.55">BLORIA</text>
-        <text x="640" y="-150" font-size="22" letter-spacing="10" text-anchor="middle" opacity="0.55">MECHIL</text>
-        <text x="400" y="760" font-size="22" letter-spacing="10" text-anchor="middle" opacity="0.55">USTRUS</text>
-        <text x="150" y="262" font-size="12" letter-spacing="3" text-anchor="middle" opacity="0.6" font-style="italic">OLTA</text>
-        <text x="754" y="500" font-size="12" letter-spacing="3" text-anchor="middle" opacity="0.6" font-style="italic">STROVA</text>
-        <text x="250" y="340" font-size="14" text-anchor="start" stroke="#e2d3ae" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Tullanon</text>
-        <text x="442" y="385" font-size="14" text-anchor="middle" stroke="#e2d3ae" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">The Rift</text>
-        <text x="618" y="322" font-size="16" text-anchor="start" stroke="#e2d3ae" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Ocristan</text>
-        <text x="108" y="408" font-size="14" text-anchor="start" stroke="#e2d3ae" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Trantar</text>
-        <text x="532" y="567" font-size="14" text-anchor="middle" stroke="#e2d3ae" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Vorn Danu crossing</text>
-        <text x="440" y="521" font-size="14" text-anchor="middle" stroke="#e2d3ae" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">The Blackmire</text>
-        <text x="312" y="229" font-size="14" text-anchor="start" stroke="#e2d3ae" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Haldevin</text>
-        <text x="140" y="216" font-size="14" text-anchor="end" stroke="#e2d3ae" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Crow&#x27;s Pass</text>
-        <text x="342" y="-196" font-size="14" text-anchor="start" stroke="#e2d3ae" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Kalderhof</text>
-        <text x="120" y="96" font-size="16" text-anchor="end" stroke="#e2d3ae" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Aldrecht</text>
-        <text x="696" y="218" font-size="14" text-anchor="end" stroke="#e2d3ae" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">The Rookery</text>
-        <text x="778" y="442" font-size="14" text-anchor="middle" stroke="#e2d3ae" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Vadra</text>
+        <text x="830" y="505" font-size="30" letter-spacing="16" text-anchor="middle" opacity="0.8" fill="#2c4f86">OSTRENN</text>
+        <text x="1530" y="845" font-size="30" letter-spacing="16" text-anchor="middle" opacity="0.8" fill="#2c4f86">VARRE</text>
+        <text x="760" y="300" font-size="30" letter-spacing="16" text-anchor="middle" opacity="0.8" fill="#4d6a1c">ELUNMIR</text>
+        <text x="760" y="1130" font-size="30" letter-spacing="16" text-anchor="middle" opacity="0.8" fill="#7a1f4a">KHAURATH</text>
+        <text x="290" y="470" font-size="18" letter-spacing="8" text-anchor="middle" opacity="0.7" fill="#2c4f86">BREL</text>
+        <text x="560" y="560" font-size="18" letter-spacing="8" text-anchor="middle" opacity="0.7" fill="#2c4f86">ASCOTH</text>
+        <text x="480" y="790" font-size="18" letter-spacing="8" text-anchor="middle" opacity="0.7" fill="#2c4f86">MOURNAY</text>
+        <text x="260" y="930" font-size="18" letter-spacing="8" text-anchor="middle" opacity="0.7" fill="#2c4f86">TELN</text>
+        <text x="330" y="690" font-size="12" letter-spacing="3" text-anchor="middle" opacity="0.6" font-style="italic">THE MARCHLANDS</text>
+        <text x="720" y="990" font-size="12" letter-spacing="3" text-anchor="middle" opacity="0.6" font-style="italic">THE CINDERWALL</text>
+        <text x="1340" y="250" font-size="12" letter-spacing="3" text-anchor="middle" opacity="0.6" font-style="italic">THE PALE WOOD</text>
+        <text x="970" y="644" font-size="16" text-anchor="start" stroke="#e2d3ae" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Hallowmere</text>
+        <text x="1688" y="615" font-size="16" text-anchor="middle" stroke="#e2d3ae" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Tal Varre</text>
+        <text x="1062" y="219" font-size="16" text-anchor="start" stroke="#e2d3ae" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Vaelsith</text>
+        <text x="1072" y="1074" font-size="16" text-anchor="start" stroke="#e2d3ae" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Ashkarn</text>
+        <text x="1330" y="1141" font-size="14" text-anchor="middle" stroke="#e2d3ae" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">The Boils</text>
+        <text x="1012" y="956" font-size="14" text-anchor="start" stroke="#e2d3ae" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">The Ember Gate</text>
 <!-- END:labels -->
       </g>
 
       <!-- ================= MARKERS ================= -->
       <g id="layer-markers">
 <!-- BEGIN:markers -->
-        <g transform="translate(238 336)"><a href="places/tullanon.html" class="marker" aria-label="Tullanon"><title>Tullanon</title><circle r="15" fill="transparent"/><g class="glyph"><circle r="5.2" fill="#2b2219"/><circle r="2.1" fill="#e2d3ae"/></g></a></g>
-        <g transform="translate(442 398)"><a href="places/the-rift.html" class="marker" aria-label="The Rift"><title>The Rift</title><circle r="15" fill="transparent"/><g class="glyph"><path d="M-6.5 6.5 V-4 H-4.5 V-7.5 H-1.8 V-4 H1.8 V-7.5 H4.5 V-4 H6.5 V6.5 Z" fill="#f6f1e3" stroke="#2b2219" stroke-width="1.2" stroke-linejoin="round"/><path d="M-1.6 6.5 V2.5 A1.6 1.6 0 0 1 1.6 2.5 V6.5" fill="#2b2219"/></g></a></g>
-        <g transform="translate(606 318)"><a href="places/ocristan.html" class="marker" aria-label="Ocristan"><title>Ocristan</title><circle r="15" fill="transparent"/><g class="glyph"><circle r="9.5" fill="#e2d3ae" stroke="#2b2219" stroke-width="1.2"/><circle r="5" fill="#8e2a20" stroke="#2b2219" stroke-width="1"/></g></a></g>
-        <g transform="translate(96 404)"><a href="places/trantar.html" class="marker" aria-label="Trantar"><title>Trantar</title><circle r="15" fill="transparent"/><g class="glyph"><circle r="5.2" fill="#2b2219"/><circle r="2.1" fill="#e2d3ae"/></g></a></g>
-        <g transform="translate(532 546)"><a href="places/vorn-danu.html" class="marker" aria-label="Vorn Danu crossing"><title>Vorn Danu crossing</title><circle r="15" fill="transparent"/><g class="glyph"><path d="M-10 3 Q0 -7 10 3" fill="none" stroke="#2b2219" stroke-width="2.4"/><path d="M-5 0 V5 M0 -2 V5 M5 0 V5" stroke="#2b2219" stroke-width="1.3"/></g></a></g>
-        <g transform="translate(440 500)"><a href="places/blackmire.html" class="marker" aria-label="The Blackmire"><title>The Blackmire</title><circle r="15" fill="transparent"/><g class="glyph"><path d="M0 -7 L6 6 H-6 Z" fill="#e2d3ae" stroke="#2b2219" stroke-width="1.2"/></g></a></g>
-        <g transform="translate(300 225)"><a href="places/haldevin.html" class="marker" aria-label="Haldevin"><title>Haldevin</title><circle r="15" fill="transparent"/><g class="glyph"><path d="M-6 6 V-5 L-2 -3 L1 -6 L6 -2 V6 Z" fill="none" stroke="#2b2219" stroke-width="1.3" stroke-dasharray="3 1.5"/></g></a></g>
-        <g transform="translate(152 212)"><a href="places/crows-pass.html" class="marker" aria-label="Crow&#x27;s Pass"><title>Crow&#x27;s Pass</title><circle r="15" fill="transparent"/><g class="glyph"><path d="M0 -7 L6 6 H-6 Z" fill="#e2d3ae" stroke="#2b2219" stroke-width="1.2"/></g></a></g>
-        <g transform="translate(330 -200)"><a href="places/kalderhof.html" class="marker" aria-label="Kalderhof"><title>Kalderhof</title><circle r="15" fill="transparent"/><g class="glyph"><path d="M0 -7 L6 6 H-6 Z" fill="#e2d3ae" stroke="#2b2219" stroke-width="1.2"/></g></a></g>
-        <g transform="translate(132 92)"><a href="places/aldrecht.html" class="marker" aria-label="Aldrecht"><title>Aldrecht</title><circle r="15" fill="transparent"/><g class="glyph"><circle r="9.5" fill="#e2d3ae" stroke="#2b2219" stroke-width="1.2"/><circle r="5" fill="#8e2a20" stroke="#2b2219" stroke-width="1"/></g></a></g>
-        <g transform="translate(708 214)"><a href="places/the-rookery.html" class="marker" aria-label="The Rookery"><title>The Rookery</title><circle r="15" fill="transparent"/><g class="glyph"><path d="M0 -7 L6 6 H-6 Z" fill="#e2d3ae" stroke="#2b2219" stroke-width="1.2"/></g></a></g>
-        <g transform="translate(778 455)"><a href="places/vadra.html" class="marker" aria-label="Vadra"><title>Vadra</title><circle r="15" fill="transparent"/><g class="glyph"><circle r="5.2" fill="#2b2219"/><circle r="2.1" fill="#e2d3ae"/></g></a></g>
+        <g transform="translate(958 640)"><a href="places/hallowmere.html" class="marker" aria-label="Hallowmere"><title>Hallowmere</title><circle r="15" fill="transparent"/><g class="glyph"><circle r="9.5" fill="#e2d3ae" stroke="#2b2219" stroke-width="1.2"/><circle r="5" fill="#2c4f86" stroke="#2b2219" stroke-width="1"/></g></a></g>
+        <g transform="translate(1688 628)"><a href="places/tal-varre.html" class="marker" aria-label="Tal Varre"><title>Tal Varre</title><circle r="15" fill="transparent"/><g class="glyph"><circle r="9.5" fill="#e2d3ae" stroke="#2b2219" stroke-width="1.2"/><circle r="5" fill="#2c4f86" stroke="#2b2219" stroke-width="1"/></g></a></g>
+        <g transform="translate(1050 215)"><a href="places/vaelsith.html" class="marker" aria-label="Vaelsith"><title>Vaelsith</title><circle r="15" fill="transparent"/><g class="glyph"><circle r="9.5" fill="#e2d3ae" stroke="#2b2219" stroke-width="1.2"/><circle r="5" fill="#4d6a1c" stroke="#2b2219" stroke-width="1"/></g></a></g>
+        <g transform="translate(1060 1070)"><a href="places/ashkarn.html" class="marker" aria-label="Ashkarn"><title>Ashkarn</title><circle r="15" fill="transparent"/><g class="glyph"><circle r="9.5" fill="#e2d3ae" stroke="#2b2219" stroke-width="1.2"/><circle r="5" fill="#7a1f4a" stroke="#2b2219" stroke-width="1"/></g></a></g>
+        <g transform="translate(1330 1120)"><a href="places/the-boils.html" class="marker" aria-label="The Boils"><title>The Boils</title><circle r="15" fill="transparent"/><g class="glyph"><path d="M0 -7 L6 6 H-6 Z" fill="#e2d3ae" stroke="#2b2219" stroke-width="1.2"/></g></a></g>
+        <g transform="translate(1000 952)"><g class="marker"><title>The Ember Gate</title><circle r="15" fill="transparent"/><g class="glyph"><path d="M-6.5 6.5 V-4 H-4.5 V-7.5 H-1.8 V-4 H1.8 V-7.5 H4.5 V-4 H6.5 V6.5 Z" fill="#f6f1e3" stroke="#2b2219" stroke-width="1.2" stroke-linejoin="round"/><path d="M-1.6 6.5 V2.5 A1.6 1.6 0 0 1 1.6 2.5 V6.5" fill="#2b2219"/></g></g></g>
 <!-- END:markers -->
       </g>
 
-      <rect data-canvas="vignette" x="-300" y="-300" width="1400" height="1200" fill="url(#vignette)" pointer-events="none"/>
+      <rect data-canvas="vignette" x="0" y="0" width="2000" height="1300" fill="url(#vignette)" pointer-events="none"/>
     </svg>
 
     <div class="map-controls">
@@ -314,68 +275,36 @@
     <p class="intro">Drag to pan, scroll to zoom. Hover a marker for its name; click to open it.</p>
     <h2>Places</h2>
     <ul>
-      <li><a href="places/aldrecht.html" title="Walled crown city of Bloria at the springs of the Olta. The Burg, the Ostvald exchange, the great Bond. Twice besieged by Ustrus, never taken. Seat of the old king Eberwin III.">Aldrecht</a></li>
-      <li><a href="places/crows-pass.html" title="High saddle on the Bloria border under a freestanding kimberstone arch. Mihail died and was raised on its sill in 1472 AS; his household has held it since.">Crow&#x27;s Pass</a></li>
-      <li><a href="places/haldevin.html" title="Mill village in the western foothills. Raised men for the Trantar rising under Dean Farrick&#x27;s squad; burned by the tax riders in 1488 AS, its church register taken.">Haldevin</a></li>
-      <li><a href="places/kalderhof.html" title="Walled crown estate on the northern moors of Bloria where the Ostvald lower bond ends. Named by everyone, visited by no one. Said to spend debtors a year at a time; sends out only ash.">Kalderhof</a></li>
-      <li><a href="places/ocristan.html" title="Walled capital of Veleh, seat of the council. Bought with Ustrus gold in 1487 AS.">Ocristan</a></li>
-      <li><a href="places/blackmire.html" title="Fen south of the Rift between the Krisen, Olta and Vorn Danu. Home of the witch-line that sells years and takes payment in other lives.">The Blackmire</a></li>
-      <li><a href="places/the-rift.html" title="White kimberstone fortress at the meeting of the Olta and Krisen. Seven towers, one broken. Fell in 1487 AS.">The Rift</a></li>
-      <li><a href="places/the-rookery.html" title="Monastery of a mute order in the north-eastern forest, a day from the Mechil border, ringed by a vast crow roost. Untaxed, untouched by Mechil. Where Mihail met Mechil&#x27;s envoys in 1488 AS. Held in the north-east to be where Mechil listens to the crows.">The Rookery</a></li>
-      <li><a href="places/trantar.html" title="Bone-walled city on Veleh&#x27;s western border. Where the peasant revolt broke in 1488 AS.">Trantar</a></li>
-      <li><a href="places/tullanon.html" title="Swamp city on rotting pillars over the Olta. Clams, fog, slums. Where the Hundred-Eleven recruited Alden.">Tullanon</a></li>
-      <li><a href="places/vadra.html" title="Lordless fishing town on the Strova coast, run by a compact of boat-owners called the Benches. Landed the Ustrus gold in 1487 AS; buried the galley dead that washed up after, and kept eleven Counting-House tallies cut from their collars.">Vadra</a></li>
-      <li><a href="places/vorn-danu.html" title="The great river dividing Veleh from Ustrus. Its main crossing stands on kimberstone legs.">Vorn Danu crossing</a></li>
+      <li><a href="places/ashkarn.html" title="Capital of Khaurath, terraced into cooled lava beneath the Cinderwall; seat of the Ember Throne.">Ashkarn</a></li>
+      <li><a href="places/hallowmere.html" title="Holy capital of Ostrenn, built around the crater lake where the Lantern came down.">Hallowmere</a></li>
+      <li><a href="places/tal-varre.html" title="Port capital of Varre at the mouth of the Veyl; seat of the merchant-emperors and their relic vaults.">Tal Varre</a></li>
+      <li><a href="places/the-boils.html" title="A field of mud volcanoes where the Source surfaces with the mud. Busier every century.">The Boils</a></li>
+      <li><span class="unconfirmed">The Ember Gate</span></li>
+      <li><a href="places/vaelsith.html" title="Capital of Elunmir, grown in living trees in the Pale Wood; seat of the Court of Eldest and the Long Archive.">Vaelsith</a></li>
     </ul>
     <h2>People</h2>
     <ul>
-      <li><a href="people/aran.html" title="Mage sent by an unremembered empire to break the Rift for an army. Burned his soul to snap the seventh tower; the army never came. The top of the tower lies in the Krisen.">Aran</a></li>
-      <li><a href="people/baron-mihail.html" title="Revenant baron bidding for the throne of Veleh, caught between three empires.">Baron Mihail</a></li>
-      <li><a href="people/edrun-vasselt.html" title="Bloria&#x27;s factor in Ocristan; pays Mihail in blood-sealed bills. Bought a copy of the Ustrus loan terms and sold his silence to Mihail instead of sending it home.">Edrun Vasselt</a></li>
-      <li><a href="people/elric.html" title="Centurion, Number One of the Hundred-Eleven. Crossed the Eastern Sea c. 1424 AS.">Elric</a></li>
-      <li><a href="people/grigore-tal.html" title="Castellan of the Rift since 1487 AS, holding it for the boy Vasko under Mihail&#x27;s wardship. One of the men who carried Mihail off the field at Crow&#x27;s Pass; sixteen years in its garrison. Will not speak of the arch or stand in a gateway.">Grigore Tal</a></li>
-      <li><a href="people/ilinca.html" title="Lord Andrej&#x27;s daughter, about twelve in 1488 AS. With her brother Vasko, the Rift&#x27;s legal heir, a ward in Baron Mihail&#x27;s household since the fall. Said to have her nurse&#x27;s mind-witch gift.">Ilinca</a></li>
-      <li><a href="people/kaspar-hollmar.html" title="Head of House Hollmar, ruined c. 1458 AS; named the Lady aloud at court and fled. By report a mute brother of the Rookery since. Said to know how to strike a name from the crown&#x27;s book from the bill&#x27;s end; a bill rotted under his thumbnail at the Mechil embassy.">Kaspar Hollmar</a></li>
-      <li><a href="people/lord-andrej.html" title="Last lord of the Rift. Held it five weeks against Mihail&#x27;s larger army; lost it when the Hundred-Eleven opened the gate from inside. Died caged in the sun, 1487 AS. His children are Mihail&#x27;s wards.">Lord Andrej</a></li>
-      <li><a href="people/olegzander.html" title="Ustrus&#x27;s proxy, king of Veleh 1485–1487 AS. Called the Putrid for a Blackmire rot that never killed him. Brought down by a false story that he sold the Rift; dead in 1487 AS.">Olegzander</a></li>
-      <li><a href="people/tamarun.html" title="The young Emperor of Ustrus. Went around his own Counting-House to lend Mihail gold, apparently to turn Veleh against Bloria. Whether he knows what stands behind his throne is unconfirmed.">Tamarun</a></li>
-      <li><a href="people/wendel-raust.html" title="Ostvald reckoner, the gray rider. Audited Edrun Vasselt&#x27;s books in Ocristan over the winter of 1487 AS and offered the Hundred-Eleven a second contract with the houses. Elric refused; Raust left by the west gate.">Wendel Raust</a></li>
+      <li><a href="people/iova.html" title="The first human to touch the Source (c. 287 AL) and first of the Seven. A saint in Ostrenn.">Iova the First-Kindled</a></li>
+      <li><span class="unconfirmed">Odrane III, Hierarch of Ostrenn</span></li>
     </ul>
     <h2>Lore</h2>
     <ul>
-      <li><a href="lore/blood-seals.html" title="The red seals on Ostvald bills, mixed with a bonded debtor&#x27;s blood. By reckoners&#x27; teaching a seal holds only while its debtor&#x27;s name stands in the crown&#x27;s book; a struck name rots it, a dead one turns it to powder. The debtor feels where his bill lies.">Blood-Seals</a></li>
-      <li><a href="lore/bound-relics.html" title="Objects with a will that bind a company of men, each by a different count, gift and price: the Grimoire, the Drum, the Chain, the Grey Standard. By the custom called the Courtesy, no two bound companies have ever met in the field.">Bound Relics</a></li>
-      <li><a href="lore/kimberstone.html" title="The builders&#x27; white stone. Proof against every tool and siege engine; only rare, costly magic has ever broken it. Hidden under old Tullanon as well as standing at the Rift.">Kimberstone</a></li>
-      <li><a href="lore/the-counting-house.html" title="Ustrus&#x27;s revenue office in Beit Haifud. Taxes Veleh in goods and in people. Answers to the power behind the Ustrus throne, not the Emperor.">The Counting-House</a></li>
-      <li><a href="lore/the-grimoire.html" title="Book bound in human skin. Binds the 111 men of the Hundred-Eleven. A will of its own.">The Grimoire</a></li>
-      <li><a href="lore/the-lady-of-the-ledger.html" title="Bloria&#x27;s one of the Thirteen, as Blorians name it: a woman of middle years who has held the crown&#x27;s book of debts at every coronation in the rolls, under a new name and office each reign. In 1488 AS taken to be Lady Hedwen, Mistress of the Privy Roll.">The Lady of the Ledger</a></li>
-      <li><a href="lore/the-last-dawn.html" title="A single old fragment says the Last Dawn will return and end the Thirteen. Copies disagree on every key word. No power openly hunts it; tax riders put out its candles.">The Last Dawn</a></li>
-      <li><a href="lore/the-margin.html" title="The Counting-House has no head. Its orders appear overnight, unsigned, in the margins of the second ledger, in an old hand nobody in the building owns. Known chiefly from a runaway clerk, 1488 AS.">The Margin</a></li>
-      <li><a href="lore/the-ostvald-houses.html" title="Bloria&#x27;s banking families. Lend to crown and lords on terms that cannot be met, take people in bond, seal their bills in debtors&#x27; blood. Long-held debtors go north by night and do not return.">The Ostvald Houses</a></li>
-      <li><a href="lore/the-thirteen.html" title="Thirteen nigh-immortals who rule through empires and war on each other. Prophesied to fall to the Last Dawn.">The Thirteen</a></li>
+      <li><a href="lore/the-first-seven.html" title="The first seven humans to touch the Source, c. 287-330 AL. Each was thought deathless; each died.">The First Seven</a></li>
+      <li><a href="lore/the-kindled.html" title="The humans, about one in a thousand, who can draw the Source.">The Kindled</a></li>
+      <li><a href="lore/the-lantern.html" title="The light that carried the first humans down from the sky, in every human faith. In truth, a colony ship.">The Lantern</a></li>
+      <li><a href="lore/the-reckonings.html" title="The prophecies of the end, counted from the Landing. In truth, the Steward&#x27;s predictions.">The Reckonings</a></li>
+      <li><a href="lore/the-siavar.html" title="The long-lived people of the northern woods, called elves by humans. Their empire is Elunmir.">The Siavar</a></li>
+      <li><a href="lore/the-source.html" title="The energy the world gives off. Native peoples draw it by nature; about one human in a thousand can.">The Source</a></li>
+      <li><a href="lore/the-steward.html" title="The voice of the Lantern in Ostrenn&#x27;s faith. In truth, the ship&#x27;s AI, still running.">The Steward</a></li>
+      <li><a href="lore/the-vharen.html" title="The horned, heat-born people of the south, called demons by humans. Their empire is Khaurath.">The Vharen</a></li>
     </ul>
     <h2>Chronicle</h2>
     <ul>
-      <li><span class="yr">0 AS</span><a href="events/the-silence.html" title="The kimberstone builders vanish. Year zero of the common reckoning.">The Silence</a></li>
-      <li><span class="yr">c. 640 AS</span><a href="events/breaking-of-the-bridge.html" title="A beaten army retreating north breaks the builders&#x27; Vorn Danu bridge behind it; its mages spend the whole town of Ostrel to do it. The river at the crossing goes still one night a year since.">Breaking of the Bridge</a></li>
-      <li><span class="yr">c. 1100 AS</span><span class="unconfirmed">Aran breaks the seventh tower</span></li>
-      <li><span class="yr">c. 1187 AS</span><span class="unconfirmed">The Rift&#x27;s last capture before 1487</span></li>
-      <li><span class="yr">c. 1230 AS</span><span class="unconfirmed">First siege of Aldrecht</span></li>
-      <li><span class="yr">1384 AS</span><span class="unconfirmed">Second siege of Aldrecht</span></li>
-      <li><span class="yr">c. 1388 AS</span><span class="unconfirmed">Mechil&#x27;s last march into Veleh</span></li>
-      <li><span class="yr">c. 1424 AS</span><span class="unconfirmed">Elric crosses the Eastern Sea</span></li>
-      <li><span class="yr">c. 1437 AS</span><span class="unconfirmed">Ustrus takes Veleh by proxy</span></li>
-      <li><span class="yr">c. 1458 AS</span><a href="events/the-hollmar-failure.html" title="House Hollmar accepts a loan repaid in full and frees four hundred bonded tenants. Its seals rot within a season; the other houses buy its debts and the family goes into bond. Its head, Kaspar Hollmar, names the Lady aloud at court and flees.">The Hollmar Failure</a></li>
-      <li><span class="yr">1461 AS</span><span class="unconfirmed">Eberwin III crowned in Aldrecht</span></li>
-      <li><span class="yr">1472 AS</span><a href="events/battle-of-crows-pass.html" title="Mihail dies with three arrows in the chest, and comes back.">Battle of Crow&#x27;s Pass</a></li>
-      <li><span class="yr">1484 AS</span><span class="unconfirmed">Death of the last king of Veleh</span></li>
-      <li><span class="yr">1485 AS</span><span class="unconfirmed">Olegzander crowned</span></li>
-      <li><span class="yr">1487 AS</span><a href="events/fall-of-the-rift.html" title="Mihail and the Hundred-Eleven take the fortress that could not fall.">Fall of the Rift</a></li>
-      <li><span class="yr">1487 AS</span><a href="events/fall-of-olegzander.html" title="A story that he sold the Rift, written by Mihail&#x27;s household before the siege, costs him the crown. After the bought vote the Hundred-Eleven kill him near the west gate on Mihail&#x27;s order; no body shown.">Fall of King Olegzander</a></li>
-      <li><span class="yr">1487 AS</span><a href="events/the-gold-run.html" title="Mihail&#x27;s journey to Beit Haifud and back with an Ustrus loan in gold. Hunted by bloodhounds and galleys sent from inside Ustrus.">The Gold Run</a></li>
-      <li><span class="yr">1487 AS</span><a href="events/the-drowned-clerk.html" title="Iacob Serdan, the chancery clerk who sold Vasselt a copy of the Ustrus loan terms, is found in Ocristan&#x27;s town ditch. Self-drowned, by the wardens&#x27; finding; his note says he sold the terms twice.">The Drowned Clerk</a></li>
-      <li><span class="yr">1488 AS</span><span class="unconfirmed">Burning of Haldevin</span></li>
-      <li><span class="yr">1488 AS</span><a href="events/the-mechil-embassy.html" title="While Trantar burns, Mihail rides east in secret and offers to default on the Ustrus loan if Mechil will stand behind him. The envoys listen and give no answer.">The Mechil Embassy</a></li>
+      <li><span class="yr">0 AL</span><a href="events/the-landing.html" title="The Lantern comes down at the Mere. Year 0 of the human count.">The Landing</a></li>
+      <li><span class="yr">c. 287 AL</span><span class="unconfirmed">Iova first touches the Source</span></li>
+      <li><span class="yr">c. 431 AL</span><span class="unconfirmed">Death of the last of the Seven</span></li>
+      <li><span class="yr">c. 440 AL</span><a href="events/the-settling-wars.html" title="Four and a half centuries of war that drove the Vharen south and the Siavar north and gave humans the middle of the continent.">The Settling Wars</a></li>
+      <li><span class="yr">c. 912 AL</span><span class="unconfirmed">Founding of the Hierarchy of Ostrenn</span></li>
     </ul>
 <!-- END:codex -->
   </aside>
@@ -384,7 +313,7 @@
 <script>
 (() => {
   const svg = document.getElementById('map');
-  const FULL = { x: -300, y: -300, w: 1400, h: 1200 };
+  const FULL = { x: 0, y: 0, w: 2000, h: 1300 };
   const MIN_W = 140;
   let vb = { ...FULL };
 
@@ -392,8 +321,8 @@
   const clamp = () => {
     vb.w = Math.min(FULL.w, Math.max(MIN_W, vb.w));
     vb.h = vb.w * FULL.h / FULL.w;
-    vb.x = Math.min(FULL.w - vb.w * 0.5, Math.max(-vb.w * 0.5, vb.x));
-    vb.y = Math.min(FULL.h - vb.h * 0.5, Math.max(-vb.h * 0.5, vb.y));
+    vb.x = Math.min(FULL.x + FULL.w - vb.w * 0.5, Math.max(FULL.x - vb.w * 0.5, vb.x));
+    vb.y = Math.min(FULL.y + FULL.h - vb.h * 0.5, Math.max(FULL.y - vb.h * 0.5, vb.y));
   };
   const toSvg = (cx, cy) => {
     const p = new DOMPoint(cx, cy).matrixTransform(svg.getScreenCTM().inverse());

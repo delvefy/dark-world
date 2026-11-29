@@ -16,6 +16,9 @@ WORLD = ROOT / "world.json"
 INDEX = ROOT / "index.html"
 FOLDERS = {"places": "places", "people": "people", "lore": "lore", "events": "events"}
 INK, BLOOD, PARCH, BONE = "#2b2219", "#8e2a20", "#e2d3ae", "#f6f1e3"
+# map ink per species theme: humans blue-white, Siavar green-yellow, Vharen red-purple
+SPECIES_INK = {"human": "#2c4f86", "siavar": "#4d6a1c", "vharen": "#7a1f4a"}
+SPECIES = set(SPECIES_INK)
 
 errors, warnings = [], []
 esc = lambda s: html.escape(str(s), quote=True)
@@ -28,6 +31,15 @@ def load():
 def viewbox(w):
     """Map canvas as [x, y, width, height]. Grow it in world.json meta.map_viewbox when the map gets cramped."""
     return w["meta"].get("map_viewbox", [0, 0, 1000, 700])
+
+
+def era(w):
+    """Year suffix, e.g. AL (after the Landing)."""
+    return w["meta"].get("era", "AL")
+
+
+def realm_ink(w):
+    return {r["id"]: SPECIES_INK.get(r.get("species"), INK) for r in w.get("realms", [])}
 
 
 def all_entries(w):
@@ -56,7 +68,7 @@ def validate(w):
             if ref not in known:
                 errors.append(f"{e['id']}: links to unknown id '{ref}'")
         if kind == "events" and not isinstance(e.get("year"), int):
-            errors.append(f"{e['id']}: event needs an integer 'year' (AS)")
+            errors.append(f"{e['id']}: event needs an integer 'year' ({era(w)})")
         if kind == "places":
             vx, vy, vw, vh = viewbox(w)
             x, y = e.get("x"), e.get("y")
@@ -64,6 +76,15 @@ def validate(w):
                     and vx <= x <= vx + vw and vy <= y <= vy + vh):
                 errors.append(f"{e['id']}: coordinates outside the map "
                               f"(x {vx}..{vx + vw}, y {vy}..{vy + vh})")
+
+    realm_ids = set()
+    for r in w.get("realms", []):
+        realm_ids.add(r["id"])
+        if r.get("species") not in SPECIES:
+            errors.append(f"realm {r['id']}: species must be one of {sorted(SPECIES)}")
+    for p in w.get("places", []):
+        if p.get("realm") and p["realm"] not in realm_ids:
+            errors.append(f"{p['id']}: unknown realm '{p['realm']}'")
 
     place_ids = {p["id"] for p in w.get("places", [])}
     for r in w.get("roads", []) + w.get("routes", []):
@@ -87,6 +108,10 @@ def validate(w):
                 linked.add(pages[target])
         if len(linked) < 2:
             errors.append(f"{eid}: links to {len(linked)} other page(s); needs at least 2")
+        m = re.search(r'<body class="([^"]*)"', text)
+        theme = m and re.search(r"theme-(\w+)", m.group(1))
+        if theme and theme.group(1) not in SPECIES:
+            errors.append(f"{eid}: unknown theme 'theme-{theme.group(1)}'")
         if "Loose threads" not in text:
             errors.append(f"{eid}: missing a 'Loose threads' section")
 
@@ -137,9 +162,10 @@ def gen_labels(w):
     out = []
     for r in w.get("realms", []):
         x, y = r["label"]
-        size, spacing, op = (26, 14, 0.75) if r["kind"] == "kingdom" else (22, 10, 0.55)
+        size, spacing, op = (30, 16, 0.8) if r["kind"] == "empire" else (18, 8, 0.7)
         out.append(f'        <text x="{x}" y="{y}" font-size="{size}" letter-spacing="{spacing}" '
-                   f'text-anchor="middle" opacity="{op}">{esc(r["name"].upper())}</text>')
+                   f'text-anchor="middle" opacity="{op}" fill="{SPECIES_INK.get(r.get("species"), INK)}">'
+                   f'{esc(r["name"].upper())}</text>')
     for r in w.get("regions", []):
         x, y = r["label"]
         out.append(f'        <text x="{x}" y="{y}" font-size="12" letter-spacing="3" '
@@ -155,8 +181,11 @@ def gen_labels(w):
 
 def gen_markers(w):
     out = []
+    inks = realm_ink(w)
     for p in w["places"]:
         glyph = GLYPHS.get(p["type"], GLYPHS["site"])
+        if p["type"] == "capital":
+            glyph = glyph.replace(f'fill="{BLOOD}"', f'fill="{inks.get(p.get("realm"), BLOOD)}"')
         inner = (f'<title>{esc(p["name"])}</title>'
                  f'<circle r="15" fill="transparent"/><g class="glyph">{glyph}</g>')
         if p.get("page"):
@@ -173,7 +202,7 @@ def gen_codex(w):
         for e in items:
             yr = ""
             if show_year:
-                yr = f'<span class="yr">{"c. " if e.get("approx") else ""}{e["year"]} AS</span>'
+                yr = f'<span class="yr">{"c. " if e.get("approx") else ""}{e["year"]} {era(w)}</span>'
             name = (f'<a href="{esc(e["page"])}" title="{esc(e.get("summary", ""))}">{esc(e["name"])}</a>'
                     if e.get("page") else f'<span class="unconfirmed">{esc(e["name"])}</span>')
             lis.append(f"      <li>{yr}{name}</li>")
@@ -204,7 +233,7 @@ def sync_canvas(text, w):
     subs = [
         (r'(<svg id="map" viewBox=")[^"]*(")', rf'\g<1>{x} {y} {vw} {vh}\g<2>'),
         (r'const FULL = \{[^}]*\};', f'const FULL = {{ x: {x}, y: {y}, w: {vw}, h: {vh} }};'),
-        (r'(<rect data-canvas="(?:paper|vignette)") x="[^"]*" y="[^"]*" width="[^"]*" height="[^"]*"',
+        (r'(<rect data-canvas="(?:paper|vignette|sea|sea-lines)") x="[^"]*" y="[^"]*" width="[^"]*" height="[^"]*"',
          rf'\g<1> x="{x}" y="{y}" width="{vw}" height="{vh}"'),
         (r'(<rect data-canvas="ground") x="[^"]*" y="[^"]*" width="[^"]*" height="[^"]*"',
          rf'\g<1> x="{x - vw}" y="{y - vh}" width="{3 * vw}" height="{3 * vh}"'),

@@ -1,22 +1,28 @@
 ---
 name: expand
-description: Grow the Atlas of the Silence by N new wiki articles, written strictly one at a time, each a full write → link → build cycle before the next starts. Use when the user types /expand N (e.g. /expand 11).
+description: Grow the Haveth wiki (story bible for the Source series) by N new articles, autonomously and strictly one at a time, each a full write → link → build cycle before the next starts. Runs a /consolidate pass every time the wiki crosses a multiple of 100 pages. Use when the user types /expand N (e.g. /expand 11).
 argument-hint: "[N articles, default 1]"
 ---
 
 # /expand N
 
-Add **N** new pages to the atlas. `N` = `$ARGUMENTS` (default 1; if not a positive integer, ask).
+Add **N** new pages to the wiki. `N` = `$ARGUMENTS` (default 1; if it isn't a positive integer, use 1 and say so).
+
+## Autonomous
+
+**Never ask the user anything during a run** (no AskUserQuestion, no "should I…?"). Make every choice yourself from canon, the loose threads and `~/work/writing/source/0meta.md`. Where you had to guess (a name, a date, a coordinate, a direction for a secret), pick the option that keeps the most doors open, write it, and append a one-line entry to `meta.open_questions` in `world.json` (`"<page id>: <what was guessed and the alternatives>"`). The user reviews those later; `/consolidate` resolves some.
+
+Stop only if the build can't be made green or a choice would break a Fixed decision in `CLAUDE.md`. Then report where it stopped (k of N) and why.
 
 ## The one rule
 
-**Serial, never batched.** Article *k+1* is not chosen, asked about, drafted or planned until article *k* is written, wired into `world.json`, reverse-linked, and `python3 build.py` passes. No drafting several pages at once, no parallel subagents, no planning the full list up front. Each article is chosen from the world *as it stands after the previous one*, so later articles can build on earlier ones.
+**Serial, never batched.** Article *k+1* is not chosen, drafted or planned until article *k* is written, wired into `world.json`, reverse-linked, and `python3 build.py` passes. No drafting several pages at once, no parallel subagents, no planning the full list up front. Each article is chosen from the world *as it stands after the previous one*, so later articles build on earlier ones.
 
 ## Before the loop (once)
 
-1. Read `CLAUDE.md` and `world.json`.
+1. Read `CLAUDE.md` and `world.json` (including `meta.author_notes`, which are standing directions from the author).
 2. Run `python3 build.py`. If it fails, fix that first (it is not one of the N).
-3. Put N steps on the task list: `Article 1/N`, `Article 2/N`, … Mark one in progress at a time.
+3. Put N steps on the task list: `Article 1/N`, `Article 2/N`, … One in progress at a time.
 
 ## Each iteration (k = 1 … N)
 
@@ -24,34 +30,26 @@ Add **N** new pages to the atlas. `N` = `$ARGUMENTS` (default 1; if not a positi
 2. **Choose one target**, in this order of preference:
    - a loose thread from an existing page (prefer threads on the oldest or most-linked pages, and threads two pages both point at);
    - an empty spot on the map (place);
-   - a gap: someone or something already named on a page that has no page of its own.
+   - a gap: someone or something already named on a page, or a `world.json` entry with `"page": null`, that has no page of its own.
 
-   Keep the run balanced: across the N, mix places, people, events and lore; don't make three of the same kind in a row unless the threads demand it. Don't pull the same thread twice.
-3. **Read the source pages** the new article will touch. If the topic is covered by the novel, read `~/work/writing/111/Meta.MD` for it (wiki wins on conflict).
-4. **Ask the user before writing. Do this for every article, no exceptions.** Use AskUserQuestion with 2–4 questions that let them shape this article. Always include:
-   - **Target:** your pick (Recommended) plus 1–2 alternative threads or spots.
-   - **The core twist:** 2–3 distinct directions for the article's central secret, conflict or answer.
-
-   Add 1–2 more where they matter: who it serves among the Thirteen or the empires, what it costs, how it ties to the Grimoire or the Last Dawn, tone or scale, what stays *unknown*. Each question stands on its own, and options are concrete and mutually exclusive. Build on the answers; if they pick "Other", follow their text. Never ask them to rule on the Thirteen's origin or their link to the Silence (fixed as unknown).
-5. **Write the page** at `<folder>/<id>.html`, copying the structure of an existing page in the same folder (header, `kind` line, `facts` aside, `lede`, sections, `Loose threads` with 2–4 bullets in `ul.threads`, `see-also`). Follow every Fixed decision in `CLAUDE.md`: grim tone, encyclopedia voice, AS dates, no real names, Thirteen's origin stays unsettled.
-6. **Register it in `world.json`**: id, name, page, summary, `links` (≥2 existing ids). Place → `type`, `realm`, `x`/`y` on land, off rivers, clear of labels. Event → integer `year` (`approx: true` if circa).
+   Follow any "next run" direction in `meta.author_notes` first. Keep the run balanced: mix places, people, events and lore, and mix human, Siavar and Vharen subjects; no three of the same kind in a row unless the threads demand it. Don't pull the same thread twice.
+3. **Read the source pages** the new article will touch. Re-read `~/work/writing/source/0meta.md` when the topic touches the series' core (wiki wins where it has gone further).
+4. **Decide the shape yourself:** the core twist (central secret, conflict or answer), which realms and species it pulls on, what the Source costs here, how it ties to the Steward, the Reckonings or the coming 5000th year, what humans believe versus what is true (`.truth` box), what stays *unknown*. Prefer the direction that creates tension with existing pages without contradicting them, and leave room for the main characters without inventing them.
+5. **Write the page** at `<folder>/<id>.html`, copying the structure of an existing page in the same folder (header, `kind` line, `facts` aside, `lede`, sections, optional `.truth` box, `Loose threads` with 2–4 bullets in `ul.threads`, `see-also`). Set the `<body>` theme class by subject (see Themes in `CLAUDE.md`). Follow every Fixed decision: dark-but-hopeful tone, encyclopedia voice, AL dates, fully original names, the in-world/truth split.
+6. **Register it in `world.json`**: id, name, page, summary, `links` (≥2 existing ids). Place → `type`, `realm`, `x`/`y` on land, off rivers, clear of labels (grow the canvas per CLAUDE.md rule 5 if needed). Event → integer `year` (`approx: true` if circa). New realm → `kind`, `species`, `label`.
 7. **Wire it in.**
    - Link from the new page to ≥2 existing pages.
    - Add a reverse link on ≥1 of them (inline in the text, or in `see-also`).
-   - If a loose thread was pulled, edit that bullet on its source page so it links to the new page and reads as answered or narrowed (e.g. *"Answered in part: see [Olegzander]."*). Don't delete it outright.
+   - If a loose thread was pulled, edit that bullet on its source page so it links to the new page and reads as answered or narrowed (e.g. *"Answered in part: see [The Lamp-tithe]."*). Don't delete it outright.
 8. **Build:** `python3 build.py`. Fix until it prints `ok`. Never move on with a failing build.
-9. **Log one line** to the user and advance the task list:
+9. **Log one line** and advance the task list:
    `k/N · <Name> (<kind>) · pulled from <source page / map spot>`
-
-If the build can't be made green, or a choice would contradict canon, stop the run, report where it stopped (k of N), and ask.
+10. **Consolidation checkpoint.** Count pages:
+    `ls places people events lore | grep -c '\.html$'`
+    If `count // 100 > meta.consolidated_at // 100` (missing key = 0), run a full consolidation now: follow `.claude/skills/consolidate/SKILL.md` with no focus, autonomously. It is not one of the N. Then continue with k+1.
 
 ## After the loop
 
 - Final `python3 build.py`.
-- Short summary: the N articles in order, each with its link, plus which loose threads are now open for the next run.
-- **Then ask.** Every run ends with an AskUserQuestion round (up to 4 questions, more rounds if needed) covering:
-  - anything you guessed or left vague while writing (names, dates, coordinates, who knew what);
-  - tensions with canon or the novel you noticed;
-  - bigger shape questions the new pages opened (where a power struggle is heading, which realm to grow next, whether a rumour is true).
-  Record the answers in the relevant pages and `world.json`, then rebuild. If an answer is a standing rule, offer to add it to `CLAUDE.md`.
+- Short summary: the N articles in order, each with its link; any consolidation pass that ran; which loose threads are now open; the `meta.open_questions` entries added this run.
 - **Do not commit** unless the user asks.
