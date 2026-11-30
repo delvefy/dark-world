@@ -76,3 +76,69 @@ Run automatically by `/expand 50` when the wiki reached 100 pages. Four read-onl
 **Loose threads marked answered or narrowed:** concord (what the natives taught), ommerith (what would wake the cutting), ilunna (the two Nameless, via kestrin), ithrennal (the hand-mark count), vigil (3007), first-seven (long lives), lowmarrow (the urn), delving-bell (the twelfth ring), ghessra (the 4997 passengers), girdling-sea (Kessaur ships), elder-stone (unbroken centres), kestrin (the hooded strangers).
 
 **Open questions:** removed "Does the Steward speak directly to the Hierarch" (resolved on hallowmere). Added: the infobox "Truth" rows and "In truth" summaries (left as is for the author), three unnamed young figures who could clash with the series leads, and the Ostrennic use of "the Fallen".
+
+## 2026-11-30 · full · 200 pages
+**Mechanical**
+- 15 pages: added see-also links for world.json `links` the page text lacked (nyrrhel, imrisel, daurekh, elvasse, lysse-orwen, eskel-morrane, saurane, sennith, root-silver ×2, the-seven-stones, hathruns-wall, the-second-keeping ×2, the-refusal-of-1352).
+- the-first-felling: thread "Did any of the colonists object?" → "first humans" (truth leak in main text).
+- open questions: the-ember-gate and the-glassing (housing now in the Callasts' room), the-burning-of-the-moot (Kettle now on the map) updated.
+
+**People**
+- sireth: came to the Archive in her second century, not first (b. c. 120; the Seven begin c. 287).
+- ghaliss: raised c. 4921 at ~75, the same year as Thessaru (thessaru: c. 4921); "eight years" together → eighteen.
+- hollin-the-unspent: "alone at the panels" → "with only a novice beside him" (seffra-wynde).
+- ilvane: told Hathrun "in the last year of Hathrun's life" (he died c. 943, she c. 951).
+- cassery-pellisande, fennick-saule: "three thousand years" → two (star-watch since 2998; hearings 911–3007).
+- ulvessa: "oldest singer" → oldest Judge (Gurrath is older); thread "four oldest singers" → "four singers who know the secret".
+- neriss: Ysmeret of the northern Pale Wood (tirrathel).
+- halvenna-ambreth: lost her scholar in the mid-4990s and keeps Fennick Saule since.
+- esker-vaun: "every Listener" → most (seffra-wynde).
+- isquelle: Vaeloren "six lives back" → many lives back (six Siav generations cannot span ~3,900 years).
+- threads marked answered: halvenna-ambreth (Wenlo), wenlo-tarrish (Elvasse, Neriss), domery-fallowes (Eddery Lusk).
+
+**Map and distances**
+- ashkarn: the Ashrun is two days east, not one (123 units). ambersett: Quelloran a day and a half north.
+- the-glass-mile sits at y 931, just north of the Khaurath y>940 line: kept, since the pass is Vharen ground inside the Cinderwall.
+- Left as is: ummekh carried south c. 720 (the-warm-winter's own thread says "some twenty years later", so later files crossed).
+- hathruns-wall: Ilvane told Hathrun in the last year of *his* life (he died c. 943; she c. 951).
+- the-gate-bread: 3001 → 4939 is nineteen hundred and thirty-eight years, not nine hundred.
+- the-bare-sitting: Thessiel is male ("heard him").
+- the-frozen-stream: the settlements' cisterns froze, not the Mere's shore (the Mere has never frozen: hallowmere, the-swimmers-of-4961); the Kindlewater is the only *stream* that never freezes.
+- the-first-raising: the Kessaur saying survived as their secret mother-line (clan-mothers, kessrakh), not forgotten outright.
+- clan-mothers: twenty-six sit, nineteen came to the Gathering (the-spring-gathering); "a century or more" softened. horn-marks: mirror worn at the throat.
+- the-glassing, the-long-truce: truth boxes now name the Callasts' room and Lysse Orwen, already established elsewhere.
+- the-last-crossing: the crew-roll belongs to the Charter families; Ambreth's claim to be on it is false (the-charter-of-the-crews).
+- the-dimming-of-4994: the first dimming in the Tarnhill record that matches no hearing (the record has three).
+- the-walk-north: the struck house spoke to humans some three centuries later, not four; the walk took days, not weeks.
+- house-caelost: Merevan's identity is public (saurane); truth box now keeps only his mother's instruction.
+- kessrakh: Ummar's families camped first in the old upland halls north of the cone (the-holding-of-the-rim), then moved west to Kessrakh.
+- the-marriage-ledger: Merrin Kindled at fourteen (merrin-ambreth).
+- the-ashwardens: Hesshar has told his numbers to Ishgrenne only (ishgrenne). kethrask: truth now says the rows do thicken (the-ashwardens).
+- the-three-heralds: the Lightbrand's housing lies beside the heralds (the-callasts); the held names were given again in 4997 (also veshra).
+- the-licence: Coldry's false-name scheme reduced to bargemen's rumour (it is truth-box only on erdry); rolls go back four thousand years, not three.
+- leaf-seals: the Siav in Iova's tomb is now a lone Siavar rumour (the-opening-of-the-tomb keeps it in its truth box).
+- hessaly: oath at nineteen explained (twice put off for sickness; the-war-houses swear at sixteen).
+- the-seven-stones: stones every four miles (68 on a 280-mile ring); the gap is twice the usual span; the Scald fought inside the ring (the-southern-rising: two days south of the Mere); the 4620 masons found Hadrow's stone hidden by the village (hadrow).
+- the-debt-law: the heralds' debt is the only one against humans every clan sings; the bread debt (the-gate-bread) is sung by no one.
+- the-wood-remembers: Imrisel named as the known eldest who hid her dream (ysmarith).
+- the-sealed-door: the knots-match-the-Uncounted claim is now second-hand from bearers (the clan's law forbids copying the Uncounted).
+- the-callasts: Hask asked in 4997 and again in 4998 (tobran-hask).
+- the-ten-houses: Ivenne's grove was felled c. 432, not "just burned".
+- the-silvering: "only at the centre" qualified (ysmarith, lisseren).
+- threads marked: the-lantern (lost tongue), the-first-rules (Orrel's daybook), hallowmere (the Swimmers).
+- teshkarra, warmfold, sokhar: the twin rings' gaps now face each other, north-east and south-west (Warmfold lies north-east of Teshkarra); the Watcher is in the south.
+- skarrow: Ostrennic grain is carted to the Orm and barged down it (the Orm never enters Ostrenn).
+- the-ember-gate: glass for "a mile", not "most", of the eleven-mile pass.
+- warmfold: the stream dies in the Fume a day south (it is a day north of the Fume).
+- fenwater: Neriss first seen in 4994, not 4995 (neriss).
+- wendry: the Orm-grant has been read (collen-mease); "twenty years" → fifteen (Maudrey lady since 4983).
+- distances: ysmarith two days from Vaelsith (was three), orsevel three (was two), kethrask three days from Ashkarn (was a day and a half), tarnhill a day and a half from Duncarrow, callowgate west (not north-west) of Candlehold.
+- the-glass-mile: "since the Muster" → for some years (veshra: eleven years); moved to (997, 932), on the line between Candlehold and the Gate.
+- wendry moved to (252, 606), onto the Orm it stands astride.
+- tarnhill: Cassery stayed a month, not the summer. skellhook: boats go two and three days out (Count of Fogs). harnesse: "only shelters" → only ones a great house cuts openly (eddery-lusk, cinderholm).
+
+**Left as is**
+- the-quickening's Tharane mother and Orsevel's Liandre mother due in spring 4999 are two different mothers.
+- ummekh's ages and dates (c. 715, carried south c. 720) stand; the-warm-winter's thread has later files crossing.
+
+**Open questions:** added Saerin (a named Siav of ~140 alive behind Ithrennal's warm wall) as a possible clash with the book-3 lead. Updated three entries this run resolved (Lightbrand housing ×2, the Kettle on the map).
