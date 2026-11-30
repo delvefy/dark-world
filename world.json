@@ -38,7 +38,17 @@
       "The wiki says the Source, drawn off into the barrier, cannot gather in the core to be wrung out. This mechanism is inferred from the author's description of the device; confirm it.",
       "Does the Steward tell the three what the device costs (all drawing ends), or do they learn it on their own?",
       "Saerin of Severith (secondary): what he has found behind Ithrennal's warm wall, and his way out.",
-      "Where the Steward's errands across the Girdling Sea went (offstage)."
+      "Where the Steward's errands across the Girdling Sea went (offstage).",
+      "the-hearth-tier: the Lantern's warmth is the ship's power plant, worked harder since 4961 by the Steward's modelling (alternatives: the deep's heat rising under the Mere; the sleep-hold's failing systems). Master-cutter Orvin Selk and the Wax Book invented.",
+      "the-greywood-burying: year c. 4968 AL, the Leaning Hall, the sixth verse of the Low Song (dropped by the Pale Wood houses) and the dreamed 'woman with no house-name' are guesses; who she is (a struck-house pattern, or the Steward's dream-reach) is left open.",
+      "the-throne-foot: guessed that the lost piece survives, is Elder Stone collar fused to basalt, went to the Spring Gathering (unconfirmed in-world) and has gone east toward the Bell in autumn 4998; alternative: it is a plain basalt lump and the Kessaur story a boast.",
+      "lessary: new Varrish town (x1540,y670) and the Cradle Fair invented; the Pellisande note on Ansa Brede's niece and the Ostrennic-coin buyer of Fume notes are guesses (the buyer could be Odrane's agents or Hallowmere's war-houses).",
+      "nimarel: name, birth year 4951 (from Orsevel's last quickening), kinship to Thessiel and the thin-measure body are guesses; whether thin-measure Siavar fare better when the device runs is left open (ties to the open question on bodies that live by the Source).",
+      "ombresh: new Vharen place (x1780,y1100) and the Sarrevh salt-clan invented; guessed that the Fume's thinning cools its seaward vents and opens a cliff-top road north; the line of grey-green stones running into the Fume (an elder-peoples road?) is left open.",
+      "sabeth-orley: merged the Fenwater war-Kindled thread with the war-houses' release thread and Prewe's nineteen names; name, false name Ide Callen, the 4988 flight to Varre and the midwinter 4998 Spending date are guesses. Her fate at midwinter is left open.",
+      "vellow: guessed that the one standing tree of the Mere-woods is Ellanthir's mother-tree, in human Ostrenn (x1140,y640, east of the Mere), spared by the Tirrathel woman; the theme is siavar though the place is in Ostrenn. Alternatives: Mirrovane's tree, or a tree inside the Seven-stones ring. The shut upper room is left open.",
+      "murreth: name, age, the three-life debt to Kharesse, the mother's well-cord and the mother going further into the hall than Varrukh are guesses; what lies past the slab and who goes first are left open.",
+      "the-reading-of-the-pane: Merrel Callast (Doryn's granddaughter) named here; the Litany of the Seal as the colonists' hatch seal-check, the segment number fourteen of forty and the ex-Listener chantry-priest are guesses."
     ],
     "consolidated_at": 300
   },
@@ -329,7 +339,8 @@
         "ommerith",
         "hollin-the-unspent",
         "the-wood-remembers",
-        "aldrune"
+        "aldrune",
+        "the-greywood-burying"
       ]
     },
     {
@@ -506,7 +517,8 @@
         "ashkarn",
         "tavassa",
         "the-fume",
-        "skerrun-cove"
+        "skerrun-cove",
+        "ombresh"
       ]
     },
     {
@@ -672,7 +684,8 @@
         "the-ember-gate",
         "the-boils",
         "ghessra",
-        "the-vharen"
+        "the-vharen",
+        "ombresh"
       ]
     },
     {
@@ -951,7 +964,8 @@
         "quelloran",
         "thessiel",
         "the-root-giving",
-        "the-digging-at-orsevel"
+        "the-digging-at-orsevel",
+        "nimarel"
       ]
     },
     {
@@ -1065,7 +1079,8 @@
         "lirrith",
         "nyrrhel",
         "corrandy",
-        "annet-rusk"
+        "annet-rusk",
+        "sabeth-orley"
       ]
     },
     {
@@ -1177,7 +1192,8 @@
         "the-wood-remembers",
         "ilunna",
         "the-second-keeping",
-        "tillowe"
+        "tillowe",
+        "vellow"
       ]
     },
     {
@@ -1285,7 +1301,8 @@
         "the-first-felling",
         "lirrith",
         "the-court-of-eldest",
-        "ysmarith"
+        "ysmarith",
+        "vellow"
       ]
     },
     {
@@ -1331,7 +1348,8 @@
         "sokhar",
         "clan-mothers",
         "the-first-raising",
-        "orvekh"
+        "orvekh",
+        "the-throne-foot"
       ]
     },
     {
@@ -1353,7 +1371,8 @@
         "the-source",
         "fenwater",
         "eskel-morrane",
-        "the-sedge-meadows"
+        "the-sedge-meadows",
+        "sabeth-orley"
       ]
     },
     {
@@ -1374,7 +1393,8 @@
         "sulvekh",
         "callowgate",
         "fenwater",
-        "tamsa-coldry"
+        "tamsa-coldry",
+        "sabeth-orley"
       ],
       "page": "places/stennack.html"
     },
@@ -1809,6 +1829,71 @@
         "the-black-strand",
         "the-shared-tongue"
       ]
+    },
+    {
+      "id": "lessary",
+      "name": "Lessary",
+      "type": "town",
+      "realm": "varre",
+      "x": 1540,
+      "y": 670,
+      "label_pos": "right",
+      "page": "places/lessary.html",
+      "summary": "River market-town on the lower Veyl, two days above Tal Varre, home of the Cradle Fair, where house brokers buy cradle-notes on children not yet Kindled or not yet born; their common book shows the notes paying ever more often, most in the south-east and warm-spring villages. In truth the book maps the rising Source, and Cassery Pellisande has laid it beside Ansa Brede's map of the warming wells.",
+      "links": [
+        "tal-varre",
+        "the-licence",
+        "the-marriage-ledger",
+        "the-child-tithe",
+        "cassery-pellisande",
+        "ansa-brede",
+        "corrandy",
+        "harnesse"
+      ]
+    },
+    {
+      "id": "ombresh",
+      "name": "Ombresh",
+      "type": "village",
+      "realm": "khaurath",
+      "x": 1780,
+      "y": 1100,
+      "label_pos": "left",
+      "page": "places/ombresh.html",
+      "summary": "A shelf of vent-boiled salt-pans under the Fume's seaward cliffs, two days east of Ghessra; home since 4991 AL of the Sarrevh, the salt-clan that sold its Ghessra pans to the Kessaur. In 4998 the vents went cold and the haze stopped coming down; Kharesse has offered to take the clan under the Kessaur's roof. In truth the vents are the Fume's seaward mouths, starved as the core's spill moves west, and the cooling opens a second road north along the cliff-top.",
+      "links": [
+        "the-fume",
+        "ghessra",
+        "tavassa",
+        "kharesse",
+        "the-sea-songs",
+        "cinderholm",
+        "sulvekh",
+        "the-swallowing-of-ummar",
+        "sokhar"
+      ]
+    },
+    {
+      "id": "vellow",
+      "name": "Vellow",
+      "type": "village",
+      "realm": "ostrenn",
+      "x": 1140,
+      "y": 640,
+      "label_pos": "right",
+      "page": "places/vellow.html",
+      "summary": "Farming village of Ostrenn's eastern plain round the Spared Tree, a lone great tree whose hollow foot is the village chapel; the faith teaches a woman of the first humans laid her hand on it and the Landing's light passed by, and its carving shows her with a ring and dot on her sleeve. In truth it is Ellanthir's mother-tree, spared by the same woman who spared Ellanthir's party; it lives green on thin ground, reaching no drinking-stone, and Ellanthir's root-guests at Tirrathel think it felled.",
+      "links": [
+        "the-first-felling",
+        "the-walk-north",
+        "tirrathel",
+        "nyrrhel",
+        "ommerith",
+        "the-ring-and-dot",
+        "hallowmere",
+        "the-quickening",
+        "ilunna"
+      ]
     }
   ],
   "people": [
@@ -1942,7 +2027,8 @@
         "the-sleeper-of-teshkarra",
         "skerrun-cove",
         "ossevh",
-        "the-long-breath"
+        "the-long-breath",
+        "murreth"
       ]
     },
     {
@@ -1998,7 +2084,8 @@
         "ilunna",
         "the-wood-remembers",
         "kestrin",
-        "rookscar"
+        "rookscar",
+        "the-greywood-burying"
       ]
     },
     {
@@ -2067,7 +2154,8 @@
         "orvekh",
         "the-setting-of-the-songs",
         "orrhine",
-        "thoskar"
+        "thoskar",
+        "ombresh"
       ]
     },
     {
@@ -2245,7 +2333,8 @@
         "tal-varre",
         "the-reckonings",
         "ammurra",
-        "vesk-hollow"
+        "vesk-hollow",
+        "the-reading-of-the-pane"
       ]
     },
     {
@@ -2523,7 +2612,8 @@
         "the-child-tithe",
         "the-marriage-ledger",
         "hessaly",
-        "candlehold"
+        "candlehold",
+        "lessary"
       ]
     },
     {
@@ -2582,7 +2672,8 @@
         "quelloran",
         "the-ten-houses",
         "ilunna",
-        "the-digging-at-orsevel"
+        "the-digging-at-orsevel",
+        "nimarel"
       ]
     },
     {
@@ -3128,7 +3219,8 @@
         "nyrrhel",
         "the-frozen-stream",
         "neriss",
-        "iova"
+        "iova",
+        "sabeth-orley"
       ]
     },
     {
@@ -3215,6 +3307,59 @@
         "eddery-lusk",
         "the-listeners",
         "the-theft-of-the-rolls"
+      ]
+    },
+    {
+      "id": "nimarel",
+      "name": "Nimarel of Liandre",
+      "page": "people/nimarel.html",
+      "summary": "The last Siav quickened in Orsevel's mother-tree (4951 AL), called the Last Leaf: small, slow-growing, unable to shape a hall; at the Digging at Orsevel the cold stone's pull found nothing to take from her, and she is built like a child of the Nameless. In truth she was quickened on a thin measure and holds the steady native measure by nature, the north's mirror of the rim-children.",
+      "links": [
+        "orsevel",
+        "thessiel",
+        "the-digging-at-orsevel",
+        "the-quickening",
+        "the-silvering",
+        "ommerith",
+        "the-rim-children",
+        "the-shaping",
+        "the-greywood"
+      ]
+    },
+    {
+      "id": "sabeth-orley",
+      "name": "Sabeth Orley",
+      "page": "people/sabeth-orley.html",
+      "summary": "Fenwater-born war-Kindled at Candlehold (b. c. 4974), taught in the stream by Annet Rusk, tithed, ran to Varre at fourteen, and sold back up the Veyl in 4995 under the false licence-name Ide Callen; in 4998 the masters named her twice to be Spent and offered her family a Keeping Halls place for it; she asked to be released instead. In truth they named her because, drawing as the river, she has more left in her than any of the sixty: the measure for Odrane's question about the Lightbrand.",
+      "links": [
+        "fenwater",
+        "annet-rusk",
+        "candlehold",
+        "the-war-houses",
+        "the-spent-hill",
+        "stennack",
+        "the-licence",
+        "the-keeping-halls",
+        "erdry",
+        "tobran-hask",
+        "odrane-iii"
+      ]
+    },
+    {
+      "id": "murreth",
+      "name": "Murreth of the Kessaur",
+      "page": "people/murreth.html",
+      "summary": "Eldest child of Ummar's well-keeper (b. c. 4962), passed up last by Varrukh out of the split market floor in 4990; owes Kharesse three lives, works the Delving Bell's chain and has asked to be first down when the slab is lifted; wears her mother's well-cord round her horns. In truth the cord's knots record Ummar's wells warming for thirty years on the same curve as the Hand-Count and the Ash Tally, and her mother went further into the hall than Varrukh.",
+      "links": [
+        "the-swallowing-of-ummar",
+        "the-delving-bell",
+        "kharesse",
+        "the-second-descent",
+        "the-debt-law",
+        "the-hand-count",
+        "hesshar",
+        "the-rim-children",
+        "sulvekh"
       ]
     }
   ],
@@ -3398,7 +3543,8 @@
         "tal-varre",
         "the-hearing-of-4871",
         "the-listeners",
-        "halvenna-ambreth"
+        "halvenna-ambreth",
+        "the-reading-of-the-pane"
       ]
     },
     {
@@ -3498,7 +3644,8 @@
         "haruvekh",
         "maelith",
         "the-hundred-and-tenth-leaf",
-        "the-sea-stair"
+        "the-sea-stair",
+        "the-greywood-burying"
       ]
     },
     {
@@ -3518,7 +3665,8 @@
         "founding-of-ostrenn",
         "hessaly",
         "merra-thale",
-        "the-returning"
+        "the-returning",
+        "the-hearth-tier"
       ]
     },
     {
@@ -3558,7 +3706,8 @@
         "orvekh",
         "the-hum",
         "the-shared-tongue",
-        "the-second-descent"
+        "the-second-descent",
+        "murreth"
       ]
     },
     {
@@ -3896,7 +4045,8 @@
         "the-southern-rising",
         "odrane-iii",
         "erdry",
-        "the-spent-hill"
+        "the-spent-hill",
+        "sabeth-orley"
       ]
     },
     {
@@ -4117,7 +4267,8 @@
         "the-bright-years",
         "eskel-morrane",
         "the-correction-of-3007",
-        "the-naming-of-ishaun"
+        "the-naming-of-ishaun",
+        "the-reading-of-the-pane"
       ]
     },
     {
@@ -4229,7 +4380,8 @@
         "fenwater",
         "skellhook",
         "corrandy",
-        "the-seventy-days"
+        "the-seventy-days",
+        "lessary"
       ]
     },
     {
@@ -4345,7 +4497,8 @@
         "the-rim-children",
         "kharesse",
         "the-hand-count",
-        "the-cracking-of-the-throne"
+        "the-cracking-of-the-throne",
+        "the-throne-foot"
       ],
       "page": "lore/the-ember-throne.html"
     },
@@ -4973,6 +5126,42 @@
         "the-hall-of-debts",
         "ossevh"
       ]
+    },
+    {
+      "id": "the-hearth-tier",
+      "name": "The Hearth Tier",
+      "page": "lore/the-hearth-tier.html",
+      "summary": "The lowest, warmest and costliest tier of the Keeping Halls, sold by the gallery as the Lantern's hearth; the cutters' Wax Book shows the warmth rising every year since 4961 AL. In truth it is the heat of the ship's last power plant, worked ever harder as the Steward re-runs its models of the Wringing and the conduit.",
+      "links": [
+        "the-keeping-halls",
+        "hallowmere",
+        "the-swimmers-of-4961",
+        "the-lantern",
+        "the-steward",
+        "corvel-coldry",
+        "merra-thale",
+        "odrane-iii"
+      ]
+    },
+    {
+      "id": "the-throne-foot",
+      "name": "The Throne-Foot",
+      "page": "lore/the-throne-foot.html",
+      "summary": "The wedge of the Ember Throne's foot that broke off in the Cracking of c. 3005 AL; a keeper of Gharrenne's line brought it up out of the vent and the Kessaur clan-mothers have kept it under their hearth since, at Ummar and from 4990 at Kessrakh. Its lowest face is grey-green. In truth it is a sliver of the Elder Stone collar of the sink's outlet, and it went cold in 4990 with the Sealed Door: how Kharesse knew first that the south is no longer held.",
+      "links": [
+        "the-ember-throne",
+        "the-cracking-of-the-throne",
+        "the-first-raising",
+        "kharesse",
+        "kessrakh",
+        "the-swallowing-of-ummar",
+        "the-sealed-door",
+        "the-elder-stone",
+        "the-spring-gathering",
+        "daurekh",
+        "brakhul",
+        "orvekh"
+      ]
     }
   ],
   "events": [
@@ -5506,7 +5695,8 @@
         "the-keeping-halls",
         "the-lantern",
         "the-ring-and-dot",
-        "the-listeners"
+        "the-listeners",
+        "the-hearth-tier"
       ]
     },
     {
@@ -5648,7 +5838,8 @@
         "the-crossing-of-the-stones",
         "nyrrhel",
         "tirrathel",
-        "tillowe"
+        "tillowe",
+        "vellow"
       ]
     },
     {
@@ -5717,7 +5908,8 @@
         "daurekh",
         "the-debt-law",
         "the-pouring-at-sulvekh",
-        "brakhul"
+        "brakhul",
+        "murreth"
       ]
     },
     {
@@ -6395,7 +6587,8 @@
         "the-hand-count",
         "the-hall-of-debts",
         "ghurrakh",
-        "the-steward"
+        "the-steward",
+        "the-throne-foot"
       ]
     },
     {
@@ -6473,7 +6666,8 @@
         "elvasse",
         "root-silver",
         "the-hum",
-        "house-severith"
+        "house-severith",
+        "nimarel"
       ]
     },
     {
@@ -6564,6 +6758,53 @@
         "the-asking-from-the-south",
         "ghurrakh",
         "vesk-hollow"
+      ]
+    },
+    {
+      "id": "the-greywood-burying",
+      "name": "The Greywood Burying",
+      "year": 4968,
+      "approx": true,
+      "page": "events/the-greywood-burying.html",
+      "summary": "About 4968 AL a dead hall of the Greywood fell and raised Elder Stone and root-silver; Hollin, living there alone, buried it again singing a six-verse Low Song learned in the halls' dreams; Ambreth's finders who tried to dig it in 4990 fell asleep and filled it again. In truth the dead wood kept the struck house's last burying, and its lost sixth verse tells why the way under the stone stays shut.",
+      "places": [
+        "the-greywood"
+      ],
+      "people": [
+        "hollin-the-unspent"
+      ],
+      "links": [
+        "the-greywood",
+        "hollin-the-unspent",
+        "the-low-song",
+        "the-wood-remembers",
+        "the-elder-stone",
+        "root-silver",
+        "fennick-saule",
+        "halvenna-ambreth",
+        "the-striking-of-the-unnamed-house",
+        "rookscar",
+        "kestrin"
+      ]
+    },
+    {
+      "id": "the-reading-of-the-pane",
+      "name": "The Reading of the Pane",
+      "year": 4998,
+      "page": "events/the-reading-of-the-pane.html",
+      "summary": "In autumn 4998 AL the glass-cutter Merrel Callast, after the longer copy of Fennick Saule's 'On the Witness' reached the cathedral's craftsmen, sounded the tiny marks on a storm-loosened cathedral pane by the letters of the oldest prayers and read aloud the first line of the Litany of the Seal, with a number in it; the pane was re-leaded and its marks covered. In truth the line is the canopy segment's makers' plate and seal-check, and the Litany is the first colonists' nightly hatch drill.",
+      "places": [
+        "hallowmere"
+      ],
+      "links": [
+        "hallowmere",
+        "the-ring-and-dot",
+        "the-callasts",
+        "fennick-saule",
+        "the-listeners",
+        "the-lantern",
+        "the-servant-teaching",
+        "the-landing"
       ]
     }
   ],
