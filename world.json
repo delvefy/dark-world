@@ -28,7 +28,6 @@
     "open_questions": [
       "Names are provisional: Haveth (planet and continent), Vharen (demon-like), Siavar (elf-like), the Lantern (the ship), the Steward (the AI), the Kindled (human Source-users), the realm names.",
       "present_year 4998 AL is provisional: the map shows the world two years before the 5000th year of the Landing.",
-      "Does the Steward speak directly to Ostrenn's Hierarch (through relics under the Mere), or only through what its old predictions say?",
       "Is the Steward's device the same thing as the shield, or a second machine? (Provisional: the same. The 'solution' the three find may be a change to how it is used.)",
       "When did the Steward's tools run out of power? (Provisional: long ago, after the device was built; date open.)",
       "How does the Steward spread the prophecy of the three now that its tools are dead: relics, dreams, old Reckonings copies, Vharen and Siavar lore too?",
@@ -73,14 +72,69 @@
       "the-striking-of-the-unnamed-house: guessed the eldest was 'given to the roots' at the mother-tree, Severith carried it out; truth: unanimity came from House Tharane walking out for the vote (precedent for Severith's walk-out), and one leaf in Tharane's keeping still holds the name (alternatives: the vote was truly unanimous). Whether Imrisel has read that leaf stays open.",
       "ghessra: guessed name, the Kessaur took it after 4990 AL, Ambreth ships trade there unlicensed; truth: the main road of the Ambreth-Kessaur trade, a possible staging point for a Vharen move north by sea (alternatives: Coldry or Pellisande ships). Where the Vharen passengers of 4997 were set down stays open.",
       "the-long-truce: guessed two truces (sworn on the Glass Mile with the Vharen; a written leaf from the Court), the Brelish war-band of c. 1120 AL that burned a Severith hall and Severith's reprisal in Brel, both suppressed; the leaf written by a human scholar of the shrine (alternatives: a Siav wrote it in a human hand). Who that scholar was stays open.",
-      "the-unmoving-star: guessed it hangs low in the south (fixed orbit over the southern half), is the ship's sunlit survey relay and the Steward's last working instrument (it can look but not act), fading; dimmings in 3007, 4871 and 4994 AL are the Steward sending bursts to the hull (alternatives: the relay is dead and the Steward watches through the Source; the star is unrelated). Check this against 'its tools are dead'. Whether it has ever sent to anyone else stays open."
-    ]
+      "the-unmoving-star: guessed it hangs low in the south (fixed orbit over the southern half), is the ship's sunlit survey relay and the Steward's last working instrument (it can look but not act), fading; dimmings in 3007, 4871 and 4994 AL are the Steward sending bursts to the hull (alternatives: the relay is dead and the Steward watches through the Source; the star is unrelated). Check this against 'its tools are dead'. Whether it has ever sent to anyone else stays open.",
+      "the-delving-bell: guessed an iron caisson in eleven rings, smith-master Orvekh, paid partly in Varrish steel via Ghessra; truth: Daurekh ordered it (to keep the Kessaur digging, and for Thurvan eyes at the bottom); it struck a cold Elder Stone hall roof ~60 ft down that drinks heat with the Source (alternatives: the Thurvan acted alone; the bell is a war-engine). What the hall does with what it drinks stays open.",
+      "esker-vaun: guessed name, b. c. 4963, a Listener since 4981 AL sent up the stair in 4998 by the eldest living Listener (unnamed, a woman) to find Hollin, behind Odrane's back; letters to the tithe-office are cover (alternatives: Odrane's agent; a deserter acting alone). The eldest's full aim stays open.",
+      "seluvrin: guessed name, place (western Pale Wood edge, x735 y350), the Black Hall (burned c. 1120 AL), heir Ondriel (grandson, b. c. 4590); truth: Ondriel read the Star Leaf by night through a Tharane door opened by Caelost's daughter, blames 'the voice' not humans, opposes the Nameless bargain (alternatives: the heir is pro-human; he wants the Leaf sealed). Why Seluvrin's trees have not silvered stays open.",
+      "the-opening-of-the-tomb: guessed c. 744 AL, the Mere-lord Ebbrin, six masons sent to die, the shrine's line 'the saint lies as she was laid'; truth: a Siav of the struck house lay at Iova's feet, her teacher and first witness; priests took his bones and her writings (alternatives: the tomb was empty; the companion was Vharen). Where his bones went and what his leaf-seal says stay open.",
+      "the-spring-gathering: guessed the Hall of Debts, 19 of 26 clan-mothers, horn-notch oath; truth: 13-6 for 'the Long Breath' (go north two springs after 5000 AL if the heat keeps rising; Kessaur may 'seek' land meanwhile; the Ghessra passengers of 4997 were seekers); Veshra voted against and asked for the Breath-Song, the Choir denied any words (alternatives: they voted to unseat Daurekh outright; they voted war now). Whether Daurekh knows stays open.",
+      "maelith: guessed name, Caelost-born and Tharane by marriage (the Caelost daughter of the Severith thread), c. 4610-4996; truth: she found the misfiled leaf (in the Low Song tongue; reason lies 'where the roots go down'), drowned from Source-flooded water among silvered roots, no murder; she opened the Archive for Ondriel (alternatives: she was killed by Severith or by Halvenna's agent). Where the leaf is now stays open.",
+      "candlehold: guessed built c. 535 AL on the Brand Rock, the Candle lamp, the Kindled ban as a Vharen term of the southern truce c. 905 hidden by the Mere-lords; truth: the sixty Kindled are drilled to take Vharen alive; Veshra's officer is one of the two garrison Kindled (alternatives: the ban is Ostrenn's own; the officer is in the Host). The Callasts' room under the rock stays open.",
+      "the-three-heralds: guessed the other two names (Murrakh, Ishaun), two daughters and a son, the truce-staff of undyed wool, the custom that a name is held until its bearer is burned; truth: Murrakh and Ishaun lie in the Callasts' room under Candlehold's Brand Rock, laid there on Aumery Callast's order (alternatives: the bodies were thrown in the Mere; taken to Hallowmere). What else the Callasts' room holds stays open.",
+      "ilunna: guessed name, b. c. 4302, the walk since c. 4790; truth: the struck eldest's oath (no name, cutting unplanted, until a human comes drawing as the house taught; then the house is named again); two young Nameless sent to Tal Varre in 4998 with a letter for Hollin (alternatives: the Nameless want a Kindled to fight Severith; the oath is a later legend). Whether a human's drawing would wake the cutting stays open.",
+      "the-bright-years: guessed Ostrenn's 'Lending' and 'Dimming', Marchland 'Going-Out', Varre's shorter count (to c. 211 AL), the preaching since the 4870s that the Lending returns at the count's end; truth: the edit was the Steward's planned replacement for failing tools; the device was built with colonists' labour after the Dimming while the Steward's own machines lasted (alternatives: built before the Landing's tools failed; built with no human help). The Steward's errands 'past the cold sea' (a hint that the device may lie beyond the map) stay open.",
+      "kethrask: guessed name and place (x885 y1045), the Ashwardens, ash given to the Boils, the Vharen count 'of the Burning' = AL + 3812 (4998 AL = 8810); truth: the Uncounted are a pre-Wringing tally of the shared cities on Elder Stone (alternatives: a different offset; the Vharen count from the first mother of the songs). How many years the Uncounted record stays open.",
+      "the-theft-of-the-rolls: guessed the finder Ansa Brede (Kindled, b. c. 4953), the buyer House Pellisande; truth: she sold them to send her sister's family north-east; Pellisande found the rise in both realms, steepest near the Cinderwall, and is cornering Kindled licences and pushing an early choosing (alternatives: Coldry or Ambreth bought them). The missing third chest stays open.",
+      "the-wood-remembers: guessed the root-sleep custom (once, at the mother-tree, before raising); truth: the Source drawn through a tree for millennia leaves a pattern a native-measure sleeper can fall into; drained trees (Greywood, silvered) hold it fixed and clearer (alternatives: the dreams are the Siavar's own memory; the wood holds true spirits). Whether the Elder Stone holds a pattern stays open.",
+      "tavassa: guessed name, clan Imrevh, b. c. 4868; truth: Daurekh met her secretly on her first night and has her wait in public as cover while her shore-watchers count the ships for him via the Thurvan smith-master; the pale blind things in the bay come up from hotter sea-floor vents (alternatives: Daurekh truly ignores her; the things are a Source-born creature). What the Imrevh song says of them stays open.",
+      "kestrin: guessed name, place (x405 y420), lords Vespert (Corwen), the Burnt Keep as the lord's hall Severith burned in 1120, the border-stone market; truth: the 4997 Severith-Hierarch meeting was in Vespert's house; the Hierarch's agent stays as a 'wool-buyer' and has heard of Hollin; the war-band lord's last letter ('a grove of lit trees with no one in it') (alternatives: the meeting was elsewhere in Brel). Ring-and-dot stamps on Severith's silver stay open.",
+      "the-sealing-of-the-star-leaf: guessed c. 455 AL on Severith's motion, with a ban on teaching humans the Siavar tongue (lifted for the envoy alone c. 4994); truth: the struck house's scholars and Orrel made a matched leaf (star-sounds vs prayer words), signed with the house's name; Tharane took it before sealing, and it is the one leaf that still holds the name (alternatives: the leaf holding the name is a plain record of the Striking). Whether Imrisel has read it stays open.",
+      "the-roof-law: guessed the three rules (no clan songs, no drawing together in numbers, no saying the word for the Source at night under open sky) and the Kessaur loosening since the 4900s; truth: in the Bright Years the Steward used the relay to find native gatherings (big drawings show as heat) for the colonists; it still watches (alternatives: pure superstition; the relay never saw the Vharen). The Uskari's fourth rule stays open.",
+      "hessaly: guessed name, c. 4855-4931, snuffed 4874 for refusing the war-oath, the Ash Street; truth: she sheltered the weeping cutter of 4930 and copied the names he chalked from the sleep-hold glass onto a leaf now folded in her braid in the niche (alternatives: the cutter's names were lost; she was snuffed for something she saw). Who could read the names stays open.",
+      "lirrith: guessed name, place at the Veyl's springs (x1012 y338), the Waiting Field, the last human admitted before Wenlo c. 4795 AL, the Court's claim that the Veyl is Siavar water; truth: Severith asked the keepers twice to choke the springs with root; they refused on Ondriel's word; the Veyl's fall is the north's drinking (alternatives: Severith has already begun; the fall is the Siavar's doing). Who was admitted c. 4795 stays open.",
+      "ammurra: guessed name, b. c. 4879, smelter-singer; truth: three Uskari sing the Breath-Song whole (Ammurra, her eldest daughter, an old singer near 250); the Uskari refuse Ashkarn's messengers because the Hollow Choir's own messenger asks each generation that they keep the pause's words and sing them to no one sent by the throne; Ammurra thinks the Choir is protecting the words (alternatives: the Uskari refuse out of old grievance). A Telnish smelter sold Halvenna a chip in 4992 AL.",
+      "the-crossing-of-the-stones: guessed c. 432 AL, the lord Ardath Venn, ~300 men, a grove of one of the ten sealing houses felled; truth: Orrel's household carried his ashes west past the western stones three nights after his burning, led by a Siav scholar of the struck house; Venn's scouts saw and he used it (alternatives: Venn lied; the mourners crossed after Venn). What became of the Siav guide stays open.",
+      "ysmarith: guessed name, place (x1170 y165), Tharane's mother-tree and the Greywood's grown from two cuttings of one parent; the matched leaf in a root-chamber; the mother-tree began silvering 4997 AL; Imrisel carried a sealed chest north that winter (alternatives: the leaf is in Vaelsith; the tree is not silvering). Whether Imrisel has taken the leaf out stays open.",
+      "the-raising-of-4939: guessed the three-step raising (Hall of Debts, a day at Kethrask, the Glass Mile at dusk), the raising-word, the Hierarch Corvane II; truth: Ostrenn withheld the envoy on the southern faction's advice so no oath would bind it at the Gate in the count's last century; by Vharen law the truce has been unsworn since 4939 (alternatives: the envoy was turned back by accident; Ashkarn never sent the heat-pass). The 4939 envoy who resigned stays open.",
+      "the-ears-ledger: guessed Ilvane's four words 'Keep them. I count.', the Varrish copy (to the 8th hearing, sold c. 3010); truth: the readings are the Hierarchs' own; only the 3007 and 4871 hearings match star dimmings (real bursts); the two between were stored light; the 4994 dimming has no entry because the eldest Listener wrote nothing (alternatives: all hearings real; the 9th and 10th invented). What she saw in 4994 stays open.",
+      "isquelle: guessed eldest since c. 4560, raised young after two deaths in one winter; truth: the leaf of the dead begins with Vaeloren of Severith, the executioner at the struck mother-tree, emptied by the year's drawing and dead within three years; Isquelle met his pattern at her root-sleep and took on his hatred (alternatives: the first name is a Severith Siav killed by the struck house's people). Whether she goes to the Greywood before she dies stays open.",
+      "the-fume: guessed the waste between the Cinderwall's end and the sea (x1595 y1015) as the reason the Gate is the only road; truth: its gas is moving west to new mouths since 4990, Kessaur herders crossed safely 4996-97, Kessaur seekers crossed into Varre and back in summer 4998 (alternatives: the Fume still holds; the seekers went by sea only). An Elder Stone goat-fold at its edge stays open.",
+      "merrin-ambreth: guessed name, b. c. 4962, Kindled at 14; truth: Halvenna sent her to hold the Lamp for ten breaths; it greyed her to the shoulders and leaned toward the west while it drank; she left with the cut ledger page naming the well's village and has searched the west since (alternatives: she held it nine days and died; the Lamp pulls toward the Mere). What the Lamp leans toward and the village's name stay open.",
+      "the-long-archive: guessed the Siavar count 'of the Leaf' = AL + 4402 (4998 AL = 9400), bark-leaf drawn through with the Source, the order of reading, the Low Wing under the silvered tree (silvered in the 4980s) still in use; truth: the first leaves were copied by sound from Elder Stone carvings at Ithrennal; the reason for the law was copied too, misfiled, and is Maelith's leaf (alternatives: a different offset; the first leaves were composed). How much the carvings say stays open.",
+      "ulvessa: guessed name, b. c. 4790, First Judge since c. 4912; truth: four Choir singers know of the cutting; the root oath is 'I will keep the breath, and not sing it'; the Choir of 960 left the words with the Uskari; Ulvessa suggested the Khaurath bride go to Vesk Hollow to learn them (alternatives: the oath forbids the words outright; the bride was sent by the anti-north party alone). Whether the bride learns them stays open.",
+      "morrowdene: guessed name, Ascoth's seat (x580 y640), the Grey Fair at midsummer and midwinter, a tenth to Ascoth's lord; truth: Coldry's agents buy the strongest runaways first (~40 since 4985), license them at Erdry under false names and send them to Odrane; most are among Candlehold's sixty (alternatives: Odrane uses them in the Keeping Halls or the Deep Chapels). Coldry's heir schooled at Morrowdene.",
+      "the-loss-at-ithrennal: guessed the pilgrim Saerin of Severith (~140, the missing moor-watcher), the keepers' closing of the caves in spring 4998; truth: Ondriel sent him after Maelith told Ondriel 'where the roots go down'; a crack opened in the last gallery's floor in autumn 4997 and Saerin went down it, under the warm wall, and is alive (alternatives: the wall opened for him; he died in the crack). What he has found stays open.",
+      "the-girdling-sea: guessed the White Water (fog belt 3-4 days out), the last Varrish voyage c. 3960 AL (Pellisande, one ship of three returned); truth: other land exists; the Steward sent colonists across in the last flying craft on errands; the White Water has moved south as the sea-floor vents heat (alternatives: no other land; the errands went to the far north of Haveth). Where the errands went stays open; the map may grow.",
+      "tobran-hask: guessed b. c. 4944, the Tithe-Riots of 4983, a wife in Hallowmere; truth: the lost scout is Hask's only son, who deserted to the Orrakh after learning the sixty's purpose; Veshra holds him as a guest and told Hask via the Candlehold officer; Hask has told no one (alternatives: the scout is dead; the scout is unrelated). How long Hask can wait stays open.",
+      "the-sealed-door: guessed the Debtors' Door custom (red cords of unpayable debts), the empty round hollow, holders touching it once a reign, cooling since 4990; truth: it and the cold hall under Sulvekh are two ends of one Elder Stone 'sink' built by the shared cities to drink Source from the ground and give it back as warmth; now drinking harder as the core fills (alternatives: separate works; the door hides a refuge). Whether it was built against the Wringing, what the hollow held, and what happens when it is full stay open.",
+      "the-unsealing: guessed asked c. 4991, agreed c. 4994, two opposing houses absent from the last sitting (one ill, one on the coast road); truth: Imrisel's root-sleep at Ysmarith showed her the struck scholars and Orrel reading the matched leaf; the prayer-book was only the argument (alternatives: the book was her reason; the dream showed something else). Whether she knows the grey human was Orrel stays open.",
+      "callowgate: guessed name, place (x850 y868), the Lower Valleys province, the Rising of 3001 began in its square, the 4983 rising; truth: the valley priests (the dean of Callowgate) are planning a rising and wrote to Hask in autumn 4998 (alternatives: the rising is the snuffed's or the Orrelites' doing). Hask's answer stays open.",
+      "the-holding-of-the-rim: guessed late winter 4991, ~300 Kessaur drawing heat out of a mud front into a wall, eleven dead of the hum; truth: the relay saw the cold scar and flickered; the Steward first measured many natives drawing together (alternatives: the Steward did not notice). What the Steward concluded stays open.",
+      "the-quickening: guessed the custom (last season in the mother-tree's root-hall; unquickened children born 'thin'), Severith's two births since 4990; truth: the fall in births is the same drinking as the Silvering and will go on until the Wringing (resolves the Silvering's open question; alternative: a separate cause). Whether anything after the Wringing or the device restores the roots stays open.",
+      "domery-fallowes: guessed name, House Fallowes (salt-traders), b. c. 4921, chosen 4979 as compromise; truth: chose blind guards because both sighted guards of 4994 were drawn back to the Lamp; has read the Varrish Ledger copy and believes the count is a measurement; ill and telling no one (alternatives: the emperor is of a great house; he is Coldry's creature). Whether he lives to 5000 and whom he favours stay open.",
+      "the-uskari-stair: guessed name, place (x497 y1040), the Stairfoot tower (Teln, c. 700 AL), messengers once a generation each from throne and Choir; truth: Teln's lord offered to empty the tower three nights so the Uskari could flee south if Ostrenn comes with an army; four Kessaur seekers counted the tower's men (alternatives: Teln would fight; the Stair is used by smugglers). Which way the Stair is used stays open.",
+      "the-admission-of-4795: guessed the Kindled Ansel Wray of Brel (~30), admitted on Imrisel's motion under the Concord's precedent, died c. 4796, buried in Lirrith's roots; truth: the keepers taught the Siavar wood-way, which a human cannot use; the human discipline survives only among the Nameless and in the Greywood; the Court's 4796 ruling ('humans cannot learn') is why no one looked for Hollin (alternatives: the 4795 human was an envoy). The Wrays' letter near Kestrin stays open.",
+      "the-first-rules: guessed seven Rules in Ostrenn (wording of the first and seventh), nine in Lowmarrow's fragments; truth: the Rules are Iova's notes of her Siav teacher's teaching; the two lost rules named the teacher and the method and were cut with his bones; the first Rule is the native measure, unlearnable from words (alternatives: the extra two are Marchland additions). Whether the full nine survive stays open.",
+      "orvekh: guessed b. c. 4842, smith-master since c. 4930, the Thurvan crossbows; truth: Daurekh's sole trusted agent; the 'twelfth ring' is an iron casting made to fit the Sealed Door's hollow after Orvekh measured it in 4991; Daurekh believes something was taken from the hollow long ago and has not used the casting (alternatives: the twelfth ring is a spare; a weapon). What the hollow held and what the singers told Daurekh stay open.",
+      "quelloran: guessed name, place (x1610 y342), House Ivenne (one of the ten sealing houses, its grove the one Venn felled in 432); truth: Ivenne has kept faith with the struck house in secret since the night after the Striking, the coast road is an Ivenne road, an Ivenne forester shadows the Nameless' yearly walk, and its eldest was absent from the Unsealing on purpose (alternatives: Ivenne is Severith's ally). Whether Ivenne lets Severith through stays open.",
+      "consolidation 4998-100: six original pages (the-landing, the-lantern, the-steward, the-reckonings, the-ring-and-dot, the-unmoving-star) carry a plain 'Truth' row in the facts box, and several world.json summaries say 'In truth, ...', which shows in the map codex. CLAUDE.md says main text never states the truth as fact. Keep as a deliberate convention, or strip/restyle them? (Left as is.)",
+      "consolidation 4998-100: three unnamed young figures could pre-empt the series leads: the Khaurath bride sent to Vesk Hollow (ammurra, ulvessa, the-uskari-stair; female Vhar), Tobran Hask's son held by the Orrakh (tobran-hask; young human male), and Merrin Ambreth (human Kindled, female). Should any become, or be kept clear of, a main character?",
+      "consolidation 4998-100: Ostrennic preachers say 'the Fallen' of humankind on several pages, though it is the Vharen word; resolved in-world as a borrowing worn with pride (the-vharen). Alternative: give Ostrenn its own word.",
+      "consolidation 4998-100: the Steward does not speak to the Hierarch directly (resolved on hallowmere); what it sends shows only on the Deep Chapel panels while a Kindled draws. Removed the older open question on this.",
+      "the-swimmers-of-4961: guessed 4961, three cousins from the lower valleys (two died young, the woman lives in the Ash Street), silence enforced by threat; truth: they saw the hull's upper access ringed by a lit beacon ring, like the ring and dot (alternatives: they saw nothing and the silence was a vow; the light is the Steward signalling). What she said in 4998 and whether the Steward noticed stay open.",
+      "the-hum: guessed the Kessaur name, the signs, its spread north (cistern, Orm springs, silvered roots) and the Kindled's unease ('the pass feels loud'); truth: a native body filling past its measure where the core spills or drinks; the worst places are where the Wringing will be worst; a Kindled there might draw in a flood unbidden (alternatives: the hum is poisoning by vent gas). The hum under the Mere stays open.",
+      "ondriel: guessed b. c. 4590, keeper of the western watch, copied in the Archive's wing of the wars; truth: he left Seluvrin in autumn 4998 for Ysmarith to ask Imrisel to read beside her; the Severith retainers on the Ysmarith road are his; Isquelle sent a Caelost captain to bring him back (alternatives: he goes to Hallowmere; he seeks the Nameless). Whether Imrisel lets him in stays open.",
+      "harnesse: guessed name, place (x1795 y385 on the NE coast), head of house Cassery Pellisande (since 4980), Kindled cutting rock, Ansa Brede in the village; truth: Pellisande reasoned from the rolls that the south is the danger, but the north drinks and the Pale Wood edge behind Harnesse is next (alternatives: Pellisande knows more than the rolls). What the workmen measured across the border, and the grey-green seam, stay open.",
+      "the-setting-of-the-songs: guessed the in-world 'Setting' (c. 960, ~30 years), First Judge Ummekh, the salt-clans refusing to bring their sea-songs; truth: the Setting is when the pause was emptied and the root oath and the Uskari messengers began (alternatives: the cutting was a separate, secret act). Why the Imrevh sea-songs were spared stays open.",
+      "the-court-of-eldest: guessed thirty-one houses (twenty-nine sitting), the Hall of Roots, seating by joining order, standing aside vs walking out, the Warden asking the question; truth: the Ithrennal keepers' leaf shows nearly equal Siavar and clawed hand-marks, so the two peoples went down together; the Court has not read it aloud (alternatives: the count shows few Vharen). Whether the Court ever sits with a Vhar stays open."
+    ],
+    "consolidated_at": 100
   },
   "calendar": {
     "era": "AL",
     "name": "After the Landing",
     "epoch": "Year 0: the Lantern comes down at the Mere.",
-    "other_counts": "The Vharen and the Siavar keep their own counts; the wiki converts to AL."
+    "other_counts": "The Vharen and the Siavar keep their own counts; the wiki converts to AL. The Vharen count years of the Burning from the Ash Tally at Kethrask: 4998 AL is 8810 of the Burning (AL + 3812). The Siavar count years of the Leaf from the first leaf of the Long Archive: 4998 AL is 9400 of the Leaf (AL + 4402)."
   },
   "realms": [
     {
@@ -205,7 +259,9 @@
         "the-lantern",
         "the-landing",
         "the-steward",
-        "the-kindled"
+        "the-kindled",
+        "hessaly",
+        "the-swimmers-of-4961"
       ]
     },
     {
@@ -223,7 +279,8 @@
         "the-lantern",
         "the-kindled",
         "the-still-lamp",
-        "erdry"
+        "erdry",
+        "domery-fallowes"
       ]
     },
     {
@@ -240,7 +297,10 @@
         "the-siavar",
         "the-landing",
         "the-settling-wars",
-        "the-silvering"
+        "the-silvering",
+        "lirrith",
+        "the-long-archive",
+        "the-court-of-eldest"
       ]
     },
     {
@@ -256,7 +316,10 @@
       "links": [
         "the-vharen",
         "the-boils",
-        "the-settling-wars"
+        "the-settling-wars",
+        "the-spring-gathering",
+        "kethrask",
+        "the-sealed-door"
       ]
     },
     {
@@ -292,7 +355,8 @@
         "the-settling-wars",
         "the-vharen",
         "the-boils",
-        "veshra"
+        "veshra",
+        "candlehold"
       ]
     },
     {
@@ -304,13 +368,15 @@
       "y": 1035,
       "label_pos": "right",
       "page": "places/vesk-hollow.html",
-      "summary": "A hot-spring valley in the hills of Teln, home of the Uskari, the last Vharen clan north of the Cinderwall.",
+      "summary": "A hot-spring valley in the hills of Teln, home of the Uskari, the last Vharen clan outside Khaurath.",
       "links": [
         "the-vharen",
         "the-settling-wars",
         "ashkarn",
         "the-elder-stone",
-        "the-hearing-of-4871"
+        "the-hearing-of-4871",
+        "ammurra",
+        "the-uskari-stair"
       ]
     },
     {
@@ -330,7 +396,8 @@
         "the-first-seven",
         "the-settling-wars",
         "ommerith",
-        "hollin-the-unspent"
+        "hollin-the-unspent",
+        "the-wood-remembers"
       ]
     },
     {
@@ -338,8 +405,8 @@
       "name": "Ommerith",
       "type": "town",
       "realm": "elunmir",
-      "x": 1690,
-      "y": 250,
+      "x": 1675,
+      "y": 200,
       "label_pos": "left",
       "page": "places/ommerith.html",
       "summary": "Low thorn-halls on the north-east cliffs of Elunmir, home of the Nameless: Siavar of no house whom the Court of Eldest does not count.",
@@ -348,7 +415,9 @@
         "the-concord-of-the-seven",
         "the-siavar",
         "vaelsith",
-        "tal-varre"
+        "tal-varre",
+        "ilunna",
+        "quelloran"
       ]
     },
     {
@@ -366,7 +435,8 @@
         "the-vigil-of-3000",
         "the-hearing-of-4871",
         "the-reckonings",
-        "odrane-iii"
+        "odrane-iii",
+        "esker-vaun"
       ]
     },
     {
@@ -386,7 +456,9 @@
         "the-elder-stone",
         "halvenna-ambreth",
         "the-source",
-        "kharesse"
+        "kharesse",
+        "the-delving-bell",
+        "the-holding-of-the-rim"
       ]
     },
     {
@@ -396,7 +468,7 @@
       "realm": "khaurath",
       "x": 610,
       "y": 1075,
-      "label_pos": "left",
+      "label_pos": "right",
       "page": "places/haruvekh.html",
       "summary": "Hall of the Vharen clan singers in a dead volcano of western Khaurath, kept by the Hollow Choir; every singer learns there to keep the pause after 'when the world breathed out'.",
       "links": [
@@ -404,7 +476,12 @@
         "the-vharen",
         "ashkarn",
         "vesk-hollow",
-        "daurekh"
+        "daurekh",
+        "the-roof-law",
+        "ammurra",
+        "ulvessa",
+        "the-uskari-stair",
+        "the-setting-of-the-songs"
       ]
     },
     {
@@ -431,7 +508,7 @@
       "type": "town",
       "realm": "varre",
       "x": 1320,
-      "y": 750,
+      "y": 728,
       "label_pos": "below",
       "page": "places/erdry.html",
       "summary": "Varre's walled river-gate on the Veyl, held by House Coldry; its Chain can close the river to Ostrenn, and its licence-market takes in Kindled from the west.",
@@ -440,7 +517,9 @@
         "halvenna-ambreth",
         "the-child-tithe",
         "odrane-iii",
-        "the-kindled"
+        "the-kindled",
+        "morrowdene",
+        "domery-fallowes"
       ]
     },
     {
@@ -458,7 +537,8 @@
         "vaelsith",
         "the-breath-song",
         "the-elder-stone",
-        "the-low-song"
+        "the-low-song",
+        "the-loss-at-ithrennal"
       ]
     },
     {
@@ -466,8 +546,8 @@
       "name": "Ghessra",
       "type": "town",
       "realm": "khaurath",
-      "x": 1585,
-      "y": 1170,
+      "x": 1612,
+      "y": 1188,
       "label_pos": "left",
       "page": "places/ghessra.html",
       "summary": "Khaurath's one real harbour, on a vent-warmed bay east of the Boils; held by the Kessaur since 4990 AL, where unlicensed Varrish ships now trade.",
@@ -477,7 +557,269 @@
         "kharesse",
         "halvenna-ambreth",
         "the-vharen",
-        "ashkarn"
+        "ashkarn",
+        "tavassa",
+        "the-fume"
+      ]
+    },
+    {
+      "id": "seluvrin",
+      "name": "Seluvrin",
+      "type": "town",
+      "realm": "elunmir",
+      "x": 735,
+      "y": 350,
+      "label_pos": "right",
+      "page": "places/seluvrin.html",
+      "summary": "The tree-halls of House Severith in the western Pale Wood, above the Marchland moors; a second court since the walk-out of c. 4995 AL.",
+      "links": [
+        "house-severith",
+        "vaelsith",
+        "the-long-truce",
+        "the-first-felling",
+        "ithrennal",
+        "the-silvering",
+        "kestrin",
+        "isquelle",
+        "the-loss-at-ithrennal",
+        "ondriel"
+      ]
+    },
+    {
+      "id": "candlehold",
+      "name": "Candlehold",
+      "type": "fortress",
+      "realm": "ostrenn",
+      "x": 995,
+      "y": 912,
+      "label_pos": "above",
+      "page": "places/candlehold.html",
+      "summary": "Ostrenn's watch-fort at the northern mouth of the Ember Gate, raised on the rock the Lightbrand was fired from; headquarters of the Host of the Count since 4996 AL.",
+      "links": [
+        "the-ember-gate",
+        "the-glassing",
+        "the-muster-of-4996",
+        "veshra",
+        "the-long-truce",
+        "the-kindled",
+        "odrane-iii",
+        "the-three-heralds",
+        "tobran-hask"
+      ]
+    },
+    {
+      "id": "kethrask",
+      "name": "Kethrask",
+      "type": "site",
+      "realm": "khaurath",
+      "x": 885,
+      "y": 1045,
+      "label_pos": "above",
+      "page": "places/kethrask.html",
+      "summary": "The living volcano west of Ashkarn where the Vharen burn their dead; its Tally Wall is their count of years, and begins on older marks no one reads.",
+      "links": [
+        "ashkarn",
+        "the-vharen",
+        "the-boils",
+        "the-three-heralds",
+        "the-elder-stone",
+        "sulvekh",
+        "the-delving-bell"
+      ]
+    },
+    {
+      "id": "kestrin",
+      "name": "Kestrin",
+      "type": "town",
+      "realm": "brel",
+      "x": 405,
+      "y": 420,
+      "label_pos": "right",
+      "page": "places/kestrin.html",
+      "summary": "Hill market town of northern Brel below the moors; its border-stones are the one place in the west where humans and Siavar trade, and its lords' old keep burned in c. 1120 AL, the year a Brelish war-band was lost in the wood.",
+      "links": [
+        "house-severith",
+        "seluvrin",
+        "the-long-truce",
+        "hollin-the-unspent",
+        "esker-vaun",
+        "odrane-iii",
+        "the-siavar"
+      ]
+    },
+    {
+      "id": "lirrith",
+      "name": "Lirrith",
+      "type": "site",
+      "realm": "elunmir",
+      "x": 1012,
+      "y": 338,
+      "label_pos": "right",
+      "page": "places/lirrith.html",
+      "summary": "The edge-post on the Pale Wood's southern rim where the Veyl rises and humans wait in the Waiting Field to ask entry into Elunmir.",
+      "links": [
+        "vaelsith",
+        "wenlo-tarrish",
+        "the-long-truce",
+        "hallowmere",
+        "erdry",
+        "tal-varre",
+        "house-severith",
+        "seluvrin",
+        "the-silvering",
+        "the-admission-of-4795",
+        "ondriel"
+      ]
+    },
+    {
+      "id": "ysmarith",
+      "name": "Ysmarith",
+      "type": "town",
+      "realm": "elunmir",
+      "x": 1170,
+      "y": 165,
+      "label_pos": "right",
+      "page": "places/ysmarith.html",
+      "summary": "The tree-halls of House Tharane in the northern Pale Wood, around the oldest living mother-tree of any house; it lost its crown-leaves out of season in 4997 AL.",
+      "links": [
+        "vaelsith",
+        "imrisel",
+        "the-greywood",
+        "the-striking-of-the-unnamed-house",
+        "the-sealing-of-the-star-leaf",
+        "maelith",
+        "the-silvering",
+        "house-severith",
+        "the-unsealing",
+        "the-quickening",
+        "ondriel"
+      ]
+    },
+    {
+      "id": "the-fume",
+      "name": "The Fume",
+      "type": "site",
+      "realm": "khaurath",
+      "x": 1595,
+      "y": 1015,
+      "label_pos": "left",
+      "page": "places/the-fume.html",
+      "summary": "The poisoned waste between the Cinderwall's eastern end and the sea that has always closed the land border of Khaurath and Varre; since Sulvekh opened, its vents are failing.",
+      "links": [
+        "sulvekh",
+        "kharesse",
+        "the-spring-gathering",
+        "the-ember-gate",
+        "the-boils",
+        "ghessra",
+        "the-vharen"
+      ]
+    },
+    {
+      "id": "morrowdene",
+      "name": "Morrowdene",
+      "type": "capital",
+      "realm": "ascoth",
+      "x": 580,
+      "y": 640,
+      "label_pos": "below",
+      "page": "places/morrowdene.html",
+      "summary": "Seat of the lords of Ascoth and home of the Grey Fair, where runaway Kindled from Ostrenn are sold, mostly to Varrish agents.",
+      "links": [
+        "the-child-tithe",
+        "erdry",
+        "the-kindled",
+        "candlehold",
+        "lowmarrow",
+        "odrane-iii",
+        "the-theft-of-the-rolls"
+      ]
+    },
+    {
+      "id": "callowgate",
+      "name": "Callowgate",
+      "type": "town",
+      "realm": "ostrenn",
+      "x": 850,
+      "y": 868,
+      "label_pos": "left",
+      "page": "places/callowgate.html",
+      "summary": "Market town and provincial cathedral of Ostrenn's lower southern valleys, where the Southern Rising of 3001 began; in 4998 AL it has fed the Host for two years and has a third of its grain.",
+      "links": [
+        "candlehold",
+        "the-theft-of-the-rolls",
+        "the-vigil-of-3000",
+        "tobran-hask",
+        "hessaly",
+        "the-keeping-halls",
+        "the-muster-of-4996",
+        "hallowmere",
+        "the-kindled",
+        "erdry",
+        "lowmarrow"
+      ]
+    },
+    {
+      "id": "the-uskari-stair",
+      "name": "The Uskari Stair",
+      "type": "site",
+      "realm": "khaurath",
+      "x": 497,
+      "y": 1040,
+      "label_pos": "below",
+      "page": "places/the-uskari-stair.html",
+      "summary": "The narrow hill path from western Khaurath past Haruvekh into Teln's hills and Vesk Hollow; Teln has watched its foot from the Stairfoot tower since c. 700 AL.",
+      "links": [
+        "vesk-hollow",
+        "haruvekh",
+        "ammurra",
+        "kharesse",
+        "ulvessa",
+        "the-spring-gathering"
+      ]
+    },
+    {
+      "id": "quelloran",
+      "name": "Quelloran",
+      "type": "town",
+      "realm": "elunmir",
+      "x": 1610,
+      "y": 342,
+      "label_pos": "below",
+      "page": "places/quelloran.html",
+      "summary": "Tree-halls of House Ivenne on the Pale Wood's north-east edge, where the coast road parts for Ommerith, the Varrish border and the Greywood; a Severith camp has sat below it since 4996 AL.",
+      "links": [
+        "ommerith",
+        "the-greywood",
+        "vaelsith",
+        "the-crossing-of-the-stones",
+        "the-unsealing",
+        "isquelle",
+        "ilunna",
+        "house-severith",
+        "the-theft-of-the-rolls",
+        "harnesse"
+      ]
+    },
+    {
+      "id": "harnesse",
+      "name": "Harnesse",
+      "type": "fortress",
+      "realm": "varre",
+      "x": 1795,
+      "y": 385,
+      "label_pos": "left",
+      "page": "places/harnesse.html",
+      "summary": "Fishing village on Varre's cold north-east coast under whose cliffs House Pellisande has cut shelters since 4995 AL; 'Pellisande's Folly' to the rest of Varre.",
+      "links": [
+        "the-keeping-halls",
+        "tal-varre",
+        "the-kindled",
+        "domery-fallowes",
+        "the-theft-of-the-rolls",
+        "the-silvering",
+        "quelloran",
+        "morrowdene"
       ]
     }
   ],
@@ -491,7 +833,9 @@
         "the-first-seven",
         "the-kindled",
         "the-source",
-        "hallowmere"
+        "hallowmere",
+        "the-opening-of-the-tomb",
+        "the-first-rules"
       ]
     },
     {
@@ -519,7 +863,13 @@
         "the-landing",
         "the-lantern",
         "the-reckonings",
-        "wenlo-tarrish"
+        "wenlo-tarrish",
+        "maelith",
+        "the-sealing-of-the-star-leaf",
+        "ysmarith",
+        "the-long-archive",
+        "the-unsealing",
+        "the-admission-of-4795"
       ]
     },
     {
@@ -534,7 +884,8 @@
         "the-elder-stone",
         "the-boils",
         "vesk-hollow",
-        "imrisel"
+        "imrisel",
+        "merrin-ambreth"
       ]
     },
     {
@@ -550,7 +901,11 @@
         "the-settling-wars",
         "the-breath-song",
         "kharesse",
-        "the-muster-of-4996"
+        "the-muster-of-4996",
+        "the-delving-bell",
+        "the-spring-gathering",
+        "the-raising-of-4939",
+        "orvekh"
       ]
     },
     {
@@ -564,7 +919,8 @@
         "iova",
         "lowmarrow",
         "the-listeners",
-        "the-settling-wars"
+        "the-settling-wars",
+        "the-crossing-of-the-stones"
       ]
     },
     {
@@ -579,7 +935,11 @@
         "halvenna-ambreth",
         "the-ember-gate",
         "the-elder-stone",
-        "ghessra"
+        "ghessra",
+        "the-delving-bell",
+        "the-spring-gathering",
+        "the-fume",
+        "the-holding-of-the-rim"
       ]
     },
     {
@@ -593,7 +953,9 @@
         "halvenna-ambreth",
         "lowmarrow",
         "house-severith",
-        "odrane-iii"
+        "odrane-iii",
+        "maelith",
+        "lirrith"
       ]
     },
     {
@@ -606,7 +968,9 @@
         "the-glassing",
         "daurekh",
         "the-muster-of-4996",
-        "kharesse"
+        "kharesse",
+        "the-three-heralds",
+        "tobran-hask"
       ]
     },
     {
@@ -620,7 +984,219 @@
         "the-source",
         "orrel",
         "ommerith",
+        "the-kindled",
+        "esker-vaun",
+        "ilunna",
+        "the-wood-remembers",
+        "kestrin"
+      ]
+    },
+    {
+      "id": "esker-vaun",
+      "name": "Esker Vaun",
+      "page": "people/esker-vaun.html",
+      "summary": "The Ostrennic preacher who spent 4998 AL at Lowmarrow asking after Kindled who do not grey, then took the north road toward Brel.",
+      "links": [
+        "lowmarrow",
+        "hollin-the-unspent",
+        "the-listeners",
+        "the-child-tithe",
+        "odrane-iii"
+      ]
+    },
+    {
+      "id": "maelith",
+      "name": "Maelith of Caelost",
+      "page": "people/maelith.html",
+      "summary": "Copyist of the Long Archive and the envoy's teacher in the Siavar tongue; found drowned in the roots' cistern under Vaelsith in 4996 AL, holding a silvered root.",
+      "links": [
+        "imrisel",
+        "wenlo-tarrish",
+        "vaelsith",
+        "house-severith",
+        "the-silvering",
+        "the-low-song",
+        "seluvrin",
+        "the-hum"
+      ]
+    },
+    {
+      "id": "ilunna",
+      "name": "Ilunna of Ommerith",
+      "page": "people/ilunna.html",
+      "summary": "The oldest of the Nameless, who has asked Varrish captains for two centuries whether a Kindled has come north; in 4998 AL she sent two young Nameless south to find the hermit of Brel.",
+      "links": [
+        "ommerith",
+        "hollin-the-unspent",
+        "the-greywood",
+        "the-striking-of-the-unnamed-house",
+        "house-severith",
+        "tal-varre",
         "the-kindled"
+      ]
+    },
+    {
+      "id": "tavassa",
+      "name": "Tavassa of the Imrevh",
+      "page": "people/tavassa.html",
+      "summary": "Clan-mother of the oldest salt-clan of Ghessra, who would not yield to the Kessaur; she waits at the throne-hall door in Ashkarn every day in 4998 AL and is every day sent away.",
+      "links": [
+        "ghessra",
+        "daurekh",
+        "kharesse",
+        "ashkarn",
+        "the-spring-gathering",
+        "halvenna-ambreth",
+        "sulvekh",
+        "the-delving-bell",
+        "the-girdling-sea",
+        "orvekh",
+        "the-setting-of-the-songs"
+      ]
+    },
+    {
+      "id": "hessaly",
+      "name": "Hessaly of the Ash Street",
+      "page": "people/hessaly.html",
+      "summary": "A Kindled snuffed in 4874 AL for refusing the war-houses, who nursed Hallowmere's snuffed for nearly sixty years; their saint, unrecognised by the faith. Her lane is where the lower city meets about the Keeping Halls.",
+      "links": [
+        "the-child-tithe",
+        "hallowmere",
+        "the-keeping-halls",
+        "odrane-iii",
+        "the-kindled",
+        "the-hearing-of-4871",
+        "halvenna-ambreth",
+        "candlehold",
+        "the-swimmers-of-4961"
+      ]
+    },
+    {
+      "id": "ammurra",
+      "name": "Ammurra of the Uskari",
+      "page": "people/ammurra.html",
+      "summary": "Clan-mother of the Uskari of Vesk Hollow since c. 4952 AL; in 4998 AL asked by Ostrenn, Varre, the keeper of the Gate and a Khaurath clan-mother for her clan, her stone, her songs and a marriage.",
+      "links": [
+        "vesk-hollow",
+        "the-breath-song",
+        "haruvekh",
+        "veshra",
+        "halvenna-ambreth",
+        "odrane-iii",
+        "the-spring-gathering",
+        "ulvessa",
+        "the-uskari-stair"
+      ]
+    },
+    {
+      "id": "isquelle",
+      "name": "Isquelle of Severith",
+      "page": "people/isquelle.html",
+      "summary": "Eldest of House Severith since c. 4560 AL and leader of the walk-out from the Court of Eldest; past 660, she holds that the Settling Wars never ended.",
+      "links": [
+        "house-severith",
+        "seluvrin",
+        "the-striking-of-the-unnamed-house",
+        "the-wood-remembers",
+        "the-greywood",
+        "ilunna",
+        "the-sealing-of-the-star-leaf",
+        "ondriel"
+      ]
+    },
+    {
+      "id": "merrin-ambreth",
+      "name": "Merrin Ambreth",
+      "page": "people/merrin-ambreth.html",
+      "summary": "Kindled eldest daughter and heir of Halvenna Ambreth; not seen in Tal Varre since the winter of 4994 AL, when the Still Lamp lit. 'Travelling', says her house.",
+      "links": [
+        "halvenna-ambreth",
+        "the-still-lamp",
+        "tal-varre",
+        "the-unmoving-star",
+        "wenlo-tarrish",
+        "the-kindled",
+        "lowmarrow"
+      ]
+    },
+    {
+      "id": "ulvessa",
+      "name": "Ulvessa of the Choir",
+      "page": "people/ulvessa.html",
+      "summary": "First Judge of the Hollow Choir since c. 4912 AL, who told the Spring Gathering of 4998 that there is nothing in the pause to sing.",
+      "links": [
+        "haruvekh",
+        "the-spring-gathering",
+        "ammurra",
+        "the-breath-song",
+        "the-roof-law",
+        "vesk-hollow",
+        "daurekh",
+        "the-setting-of-the-songs"
+      ]
+    },
+    {
+      "id": "tobran-hask",
+      "name": "Tobran Hask",
+      "page": "people/tobran-hask.html",
+      "summary": "Marshal-Priest commanding Ostrenn's Host of the Count at Candlehold since 4996 AL; a plain, fair soldier who has waited two years for a war he has not asked to start.",
+      "links": [
+        "the-muster-of-4996",
+        "candlehold",
+        "odrane-iii",
+        "veshra",
+        "the-ember-gate",
+        "the-three-heralds",
+        "morrowdene",
+        "callowgate"
+      ]
+    },
+    {
+      "id": "domery-fallowes",
+      "name": "Domery Fallowes",
+      "page": "people/domery-fallowes.html",
+      "summary": "Merchant-Emperor of Varre since 4979 AL, a salt-trader chosen when the three great houses deadlocked; his order to raise the Chain in 4996 was countermanded in Erdry the same night.",
+      "links": [
+        "tal-varre",
+        "the-still-lamp",
+        "erdry",
+        "halvenna-ambreth",
+        "the-theft-of-the-rolls",
+        "the-ears-ledger",
+        "the-muster-of-4996",
+        "harnesse"
+      ]
+    },
+    {
+      "id": "orvekh",
+      "name": "Orvekh of the Thurvan",
+      "page": "people/orvekh.html",
+      "summary": "Smith-master of the Thurvan forges of Ashkarn since c. 4930 AL; cast the Delving Bell for the Kessaur, his own clan's rivals, on a commission nobody will name.",
+      "links": [
+        "daurekh",
+        "the-delving-bell",
+        "the-sealed-door",
+        "tavassa",
+        "ashkarn",
+        "kharesse"
+      ]
+    },
+    {
+      "id": "ondriel",
+      "name": "Ondriel of Severith",
+      "page": "people/ondriel.html",
+      "summary": "Heir of House Severith and grandson of its eldest; keeper of the western watch, said to have visited the Archive by night and to disagree with his grandmother on what the house's war is for.",
+      "links": [
+        "isquelle",
+        "house-severith",
+        "seluvrin",
+        "maelith",
+        "lirrith",
+        "the-loss-at-ithrennal",
+        "ysmarith",
+        "imrisel",
+        "the-wood-remembers",
+        "kestrin"
       ]
     }
   ],
@@ -634,7 +1210,8 @@
         "the-kindled",
         "the-boils",
         "the-vharen",
-        "the-siavar"
+        "the-siavar",
+        "the-hum"
       ]
     },
     {
@@ -647,7 +1224,8 @@
         "the-steward",
         "hallowmere",
         "the-ring-and-dot",
-        "the-unmoving-star"
+        "the-unmoving-star",
+        "the-bright-years"
       ]
     },
     {
@@ -683,7 +1261,9 @@
         "the-first-seven",
         "hallowmere",
         "tal-varre",
-        "the-child-tithe"
+        "the-child-tithe",
+        "the-theft-of-the-rolls",
+        "the-first-rules"
       ]
     },
     {
@@ -695,7 +1275,9 @@
         "iova",
         "the-kindled",
         "the-settling-wars",
-        "orrel"
+        "orrel",
+        "the-opening-of-the-tomb",
+        "the-first-rules"
       ]
     },
     {
@@ -707,7 +1289,9 @@
         "ashkarn",
         "the-boils",
         "the-source",
-        "the-settling-wars"
+        "the-settling-wars",
+        "kethrask",
+        "the-roof-law"
       ]
     },
     {
@@ -720,7 +1304,11 @@
         "the-source",
         "the-settling-wars",
         "the-lantern",
-        "ithrennal"
+        "ithrennal",
+        "the-wood-remembers",
+        "the-long-archive",
+        "the-quickening",
+        "the-court-of-eldest"
       ]
     },
     {
@@ -732,7 +1320,9 @@
         "hallowmere",
         "the-steward",
         "the-kindled",
-        "the-reckonings"
+        "the-reckonings",
+        "esker-vaun",
+        "the-ears-ledger"
       ]
     },
     {
@@ -746,7 +1336,8 @@
         "the-vharen",
         "the-siavar",
         "tal-varre",
-        "the-low-song"
+        "the-low-song",
+        "the-sealed-door"
       ]
     },
     {
@@ -760,7 +1351,9 @@
         "the-source",
         "the-elder-stone",
         "ashkarn",
-        "haruvekh"
+        "haruvekh",
+        "ammurra",
+        "the-setting-of-the-songs"
       ]
     },
     {
@@ -788,7 +1381,11 @@
         "the-siavar",
         "the-boils",
         "imrisel",
-        "the-source"
+        "the-source",
+        "maelith",
+        "ysmarith",
+        "the-long-archive",
+        "the-quickening"
       ]
     },
     {
@@ -802,7 +1399,9 @@
         "the-kindled",
         "the-source",
         "the-ring-and-dot",
-        "the-ember-gate"
+        "the-ember-gate",
+        "merrin-ambreth",
+        "domery-fallowes"
       ]
     },
     {
@@ -816,7 +1415,13 @@
         "imrisel",
         "ommerith",
         "the-settling-wars",
-        "the-greywood"
+        "the-greywood",
+        "seluvrin",
+        "kestrin",
+        "the-sealing-of-the-star-leaf",
+        "lirrith",
+        "isquelle",
+        "the-court-of-eldest"
       ]
     },
     {
@@ -829,7 +1434,10 @@
         "hallowmere",
         "the-listeners",
         "odrane-iii",
-        "the-source"
+        "the-source",
+        "the-theft-of-the-rolls",
+        "hessaly",
+        "morrowdene"
       ]
     },
     {
@@ -842,7 +1450,8 @@
         "the-breath-song",
         "the-siavar",
         "vaelsith",
-        "haruvekh"
+        "haruvekh",
+        "maelith"
       ]
     },
     {
@@ -859,7 +1468,8 @@
         "the-lantern",
         "erdry",
         "the-glassing",
-        "founding-of-ostrenn"
+        "founding-of-ostrenn",
+        "hessaly"
       ]
     },
     {
@@ -873,7 +1483,238 @@
         "hallowmere",
         "the-boils",
         "lowmarrow",
-        "the-still-lamp"
+        "the-still-lamp",
+        "the-roof-law",
+        "the-ears-ledger",
+        "merrin-ambreth",
+        "the-girdling-sea"
+      ]
+    },
+    {
+      "id": "the-delving-bell",
+      "name": "The Delving Bell",
+      "page": "lore/the-delving-bell.html",
+      "summary": "The iron digging-bell the Thurvan forges made for the Kessaur in the winter of 4997 AL, sunk into Sulvekh to reach the dead of Ummar; it has struck cold Elder Stone.",
+      "links": [
+        "sulvekh",
+        "kharesse",
+        "daurekh",
+        "the-elder-stone",
+        "ashkarn",
+        "ghessra",
+        "the-sealed-door",
+        "orvekh",
+        "the-hum"
+      ]
+    },
+    {
+      "id": "the-three-heralds",
+      "name": "The Three Heralds",
+      "page": "lore/the-three-heralds.html",
+      "summary": "The three Orrakh heralds who went up the pass under a truce-sign on the eve of the Glassing and never came back; only Veshra's body was found, and the other two names are still held.",
+      "links": [
+        "the-glassing",
+        "veshra",
+        "the-ember-gate",
+        "candlehold",
+        "the-long-truce",
+        "the-vharen",
+        "kethrask"
+      ]
+    },
+    {
+      "id": "the-bright-years",
+      "name": "The Bright Years",
+      "page": "lore/the-bright-years.html",
+      "summary": "The first centuries after the Landing, when the first humans' tools still worked; ended c. 300 AL in the Dimming, as the first Kindled appeared.",
+      "links": [
+        "the-landing",
+        "the-lantern",
+        "the-first-seven",
+        "the-first-felling",
+        "the-glassing",
+        "the-still-lamp",
+        "the-steward",
+        "the-keeping-halls",
+        "the-girdling-sea"
+      ]
+    },
+    {
+      "id": "the-wood-remembers",
+      "name": "The Wood Remembers",
+      "page": "lore/the-wood-remembers.html",
+      "summary": "The Siavar belief that old trees keep the memory of those who lived in them, and the root-sleep an eldest takes before being raised.",
+      "links": [
+        "the-siavar",
+        "the-greywood",
+        "hollin-the-unspent",
+        "the-silvering",
+        "the-elder-stone",
+        "the-low-song",
+        "ilunna",
+        "isquelle"
+      ]
+    },
+    {
+      "id": "the-roof-law",
+      "name": "The Roof-Law",
+      "page": "lore/the-roof-law.html",
+      "summary": "The oldest Vharen custom: no clan songs, no drawing in numbers and no speaking the word for the Source under the open night sky, where the Wound's Watcher can see.",
+      "links": [
+        "the-unmoving-star",
+        "the-vharen",
+        "haruvekh",
+        "ashkarn",
+        "kethrask",
+        "kharesse",
+        "the-first-felling",
+        "the-spring-gathering",
+        "the-bright-years",
+        "sulvekh",
+        "the-holding-of-the-rim"
+      ]
+    },
+    {
+      "id": "the-ears-ledger",
+      "name": "The Ear's Ledger",
+      "page": "lore/the-ears-ledger.html",
+      "summary": "The Listeners' book of the eleven hearings, kept in the lowest Deep Chapel; only its first reading, 'Keep them. I count.', has been published.",
+      "links": [
+        "the-listeners",
+        "hallowmere",
+        "founding-of-ostrenn",
+        "the-hearing-of-4871",
+        "the-vigil-of-3000",
+        "the-unmoving-star",
+        "tal-varre",
+        "esker-vaun"
+      ]
+    },
+    {
+      "id": "the-long-archive",
+      "name": "The Long Archive",
+      "page": "lore/the-long-archive.html",
+      "summary": "The Siavar record of the world on bark-leaf, kept under the roots of Vaelsith since c. 4402 years before the Landing; the Siavar count their years from its first leaf.",
+      "links": [
+        "vaelsith",
+        "imrisel",
+        "ithrennal",
+        "the-low-song",
+        "maelith",
+        "the-sealing-of-the-star-leaf",
+        "the-siavar",
+        "the-silvering",
+        "the-wood-remembers",
+        "ysmarith",
+        "house-severith"
+      ]
+    },
+    {
+      "id": "the-girdling-sea",
+      "name": "The Girdling Sea",
+      "page": "lore/the-girdling-sea.html",
+      "summary": "The ocean round Haveth on every side. Varrish ships work its coasts; none has crossed it, and every map ends where it begins.",
+      "links": [
+        "the-unmoving-star",
+        "the-bright-years",
+        "ommerith",
+        "ghessra",
+        "tavassa",
+        "tal-varre",
+        "the-vharen",
+        "the-siavar"
+      ]
+    },
+    {
+      "id": "the-sealed-door",
+      "name": "The Sealed Door",
+      "page": "lore/the-sealed-door.html",
+      "summary": "The Elder Stone wall and unopened slab at the bottom of Ashkarn's deepest lava tube, hung with the cords of unpayable debts; warm for all of Ashkarn's history, cold since 4990 AL.",
+      "links": [
+        "ashkarn",
+        "the-elder-stone",
+        "the-delving-bell",
+        "sulvekh",
+        "daurekh",
+        "the-three-heralds",
+        "the-vharen",
+        "kethrask",
+        "orvekh"
+      ]
+    },
+    {
+      "id": "the-quickening",
+      "name": "The Quickening",
+      "page": "lore/the-quickening.html",
+      "summary": "The Siavar custom of bearing children in the root-hall of the house's mother-tree; births have fallen since the 4940s wherever the oldest trees have silvered.",
+      "links": [
+        "the-siavar",
+        "the-silvering",
+        "ysmarith",
+        "house-severith",
+        "ommerith",
+        "the-source",
+        "the-wood-remembers"
+      ]
+    },
+    {
+      "id": "the-first-rules",
+      "name": "The First Rules",
+      "page": "lore/the-first-rules.html",
+      "summary": "The Seven's rules for drawing the Source, written by Iova and taught in every cathedral school; the first, 'draw as the river, not as the flood', is the one almost no Kindled can keep.",
+      "links": [
+        "iova",
+        "the-first-seven",
+        "the-kindled",
+        "the-opening-of-the-tomb",
+        "the-greywood",
+        "lowmarrow",
+        "the-child-tithe",
+        "ommerith",
+        "hollin-the-unspent",
+        "the-low-song"
+      ]
+    },
+    {
+      "id": "the-hum",
+      "name": "The Hum",
+      "page": "lore/the-hum.html",
+      "summary": "The sickness that comes on Vharen and Siavar who stay where the ground gives off more Source than a body can hold; rare in all of history, common since Sulvekh opened in 4990 AL.",
+      "links": [
+        "the-source",
+        "sulvekh",
+        "the-delving-bell",
+        "the-holding-of-the-rim",
+        "maelith",
+        "the-boils",
+        "the-swimmers-of-4961",
+        "the-vharen",
+        "the-siavar",
+        "ithrennal",
+        "the-kindled",
+        "candlehold"
+      ]
+    },
+    {
+      "id": "the-court-of-eldest",
+      "name": "The Court of Eldest",
+      "page": "lore/the-court-of-eldest.html",
+      "summary": "The ruling council of Elunmir: the oldest Siav of each of thirty-one houses, sitting in the Hall of Roots at Vaelsith and deciding only by agreement of every house sitting.",
+      "links": [
+        "vaelsith",
+        "the-siavar",
+        "house-severith",
+        "the-long-archive",
+        "the-unsealing",
+        "the-striking-of-the-unnamed-house",
+        "ithrennal",
+        "quelloran",
+        "ondriel",
+        "the-concord-of-the-seven",
+        "the-sealing-of-the-star-leaf",
+        "the-long-truce",
+        "the-admission-of-4795",
+        "the-quickening"
       ]
     }
   ],
@@ -891,7 +1732,8 @@
         "the-lantern",
         "hallowmere",
         "the-steward",
-        "the-first-felling"
+        "the-first-felling",
+        "the-bright-years"
       ]
     },
     {
@@ -921,7 +1763,8 @@
         "the-siavar",
         "the-vharen",
         "vaelsith",
-        "hadrow"
+        "hadrow",
+        "the-crossing-of-the-stones"
       ]
     },
     {
@@ -951,7 +1794,8 @@
         "the-siavar",
         "the-first-seven",
         "hallowmere",
-        "the-long-truce"
+        "the-long-truce",
+        "the-crossing-of-the-stones"
       ]
     },
     {
@@ -971,7 +1815,9 @@
         "ommerith",
         "hadrow",
         "imrisel",
-        "vaelsith"
+        "vaelsith",
+        "the-sealing-of-the-star-leaf",
+        "isquelle"
       ]
     },
     {
@@ -989,7 +1835,9 @@
         "the-ember-gate",
         "the-vharen",
         "daurekh",
-        "the-lantern"
+        "the-lantern",
+        "candlehold",
+        "the-three-heralds"
       ]
     },
     {
@@ -1008,7 +1856,8 @@
         "the-settling-wars",
         "the-listeners",
         "orrel",
-        "the-child-tithe"
+        "the-child-tithe",
+        "the-ears-ledger"
       ]
     },
     {
@@ -1043,7 +1892,8 @@
         "hallowmere",
         "the-listeners",
         "the-steward",
-        "tal-varre"
+        "tal-varre",
+        "callowgate"
       ]
     },
     {
@@ -1081,7 +1931,11 @@
         "erdry",
         "kharesse",
         "the-vigil-of-3000",
-        "veshra"
+        "veshra",
+        "candlehold",
+        "the-raising-of-4939",
+        "tobran-hask",
+        "callowgate"
       ]
     },
     {
@@ -1097,7 +1951,278 @@
         "house-severith",
         "founding-of-ostrenn",
         "the-first-felling",
+        "vaelsith",
+        "seluvrin",
+        "kestrin",
+        "the-raising-of-4939"
+      ]
+    },
+    {
+      "id": "the-opening-of-the-tomb",
+      "name": "The Opening of the Tomb",
+      "year": 744,
+      "approx": true,
+      "page": "events/the-opening-of-the-tomb.html",
+      "summary": "A Mere-lord opens Iova's tomb by night to carry her bones to war, comes out within the hour and has it resealed. What he saw is never told.",
+      "places": [
+        "hallowmere"
+      ],
+      "people": [
+        "iova"
+      ],
+      "links": [
+        "iova",
+        "the-first-seven",
+        "hallowmere",
+        "the-settling-wars",
+        "the-greywood",
+        "lowmarrow"
+      ]
+    },
+    {
+      "id": "the-spring-gathering",
+      "name": "The Spring Gathering of 4998",
+      "year": 4998,
+      "page": "events/the-spring-gathering.html",
+      "summary": "Nineteen clan-mothers meet in Ashkarn's Hall of Debts for nine days without the throne-holder, and come out with an oath-notch in every horn. The decision is not announced.",
+      "places": [
+        "ashkarn"
+      ],
+      "people": [
+        "kharesse"
+      ],
+      "links": [
+        "kharesse",
+        "daurekh",
+        "ashkarn",
+        "veshra",
+        "haruvekh",
+        "the-breath-song",
+        "ghessra",
+        "the-ember-gate",
+        "tavassa",
+        "ammurra",
+        "the-fume",
+        "ulvessa"
+      ]
+    },
+    {
+      "id": "the-theft-of-the-rolls",
+      "name": "The Theft of the Rolls",
+      "year": 4993,
+      "page": "events/the-theft-of-the-rolls.html",
+      "summary": "A tithe-finder deserts with a century of three provinces' tithe-rolls; within a year they are said to be read in Tal Varre, by House Pellisande (disputed).",
+      "links": [
+        "the-child-tithe",
+        "the-kindled",
+        "tal-varre",
+        "halvenna-ambreth",
+        "erdry",
+        "odrane-iii",
+        "candlehold",
+        "callowgate",
+        "harnesse"
+      ]
+    },
+    {
+      "id": "the-sealing-of-the-star-leaf",
+      "name": "The Sealing of the Star Leaf",
+      "year": 455,
+      "approx": true,
+      "page": "events/the-sealing-of-the-star-leaf.html",
+      "summary": "On Severith's motion, the Court of Eldest seals the Archive's record of the fallen star's voice and forbids any Siav to teach a human the Siavar tongue. Undone c. 4994 AL.",
+      "places": [
         "vaelsith"
+      ],
+      "links": [
+        "imrisel",
+        "vaelsith",
+        "the-striking-of-the-unnamed-house",
+        "house-severith",
+        "orrel",
+        "wenlo-tarrish",
+        "the-settling-wars",
+        "the-landing",
+        "the-long-truce",
+        "ysmarith",
+        "the-unsealing"
+      ]
+    },
+    {
+      "id": "the-crossing-of-the-stones",
+      "name": "The Crossing of the Stones",
+      "year": 432,
+      "approx": true,
+      "page": "events/the-crossing-of-the-stones.html",
+      "summary": "The spring after Orrel's death, the lord Ardath Venn takes axes past the northern Seven-stones and fells a Siavar grove; he says the saint's own household crossed first.",
+      "links": [
+        "orrel",
+        "the-concord-of-the-seven",
+        "the-settling-wars",
+        "lowmarrow",
+        "the-striking-of-the-unnamed-house",
+        "hadrow",
+        "hallowmere",
+        "quelloran"
+      ]
+    },
+    {
+      "id": "the-raising-of-4939",
+      "name": "The Raising of 4939",
+      "year": 4939,
+      "approx": true,
+      "page": "events/the-raising-of-4939.html",
+      "summary": "Daurekh of the Thurvan is raised to the Ember Throne and goes up to the Glass Mile to renew the truce; no human envoy comes. 'Then I keep it alone.'",
+      "places": [
+        "ashkarn",
+        "the-ember-gate"
+      ],
+      "people": [
+        "daurekh"
+      ],
+      "links": [
+        "daurekh",
+        "the-long-truce",
+        "the-ember-gate",
+        "kethrask",
+        "candlehold",
+        "the-muster-of-4996",
+        "the-spring-gathering",
+        "the-roof-law",
+        "odrane-iii",
+        "veshra",
+        "ashkarn"
+      ]
+    },
+    {
+      "id": "the-loss-at-ithrennal",
+      "name": "The Loss at Ithrennal",
+      "year": 4997,
+      "page": "events/the-loss-at-ithrennal.html",
+      "summary": "A Severith moor-watcher leaves his post, makes the pilgrimage to Ithrennal and vanishes at the warm wall; the keepers close the caves to all pilgrims the next spring.",
+      "places": [
+        "ithrennal"
+      ],
+      "links": [
+        "ithrennal",
+        "seluvrin",
+        "house-severith",
+        "isquelle",
+        "maelith",
+        "the-long-archive",
+        "the-elder-stone",
+        "the-wood-remembers",
+        "ondriel",
+        "the-court-of-eldest"
+      ]
+    },
+    {
+      "id": "the-unsealing",
+      "name": "The Unsealing",
+      "year": 4994,
+      "approx": true,
+      "page": "events/the-unsealing.html",
+      "summary": "After three years of standing sittings, the Court of Eldest breaks the seal of 455 AL on the Star Leaf at the Warden's asking, and lifts the teaching ban for one human.",
+      "places": [
+        "vaelsith"
+      ],
+      "people": [
+        "imrisel"
+      ],
+      "links": [
+        "imrisel",
+        "the-sealing-of-the-star-leaf",
+        "ysmarith",
+        "house-severith",
+        "isquelle",
+        "wenlo-tarrish",
+        "halvenna-ambreth",
+        "the-wood-remembers",
+        "vaelsith",
+        "lirrith",
+        "quelloran"
+      ]
+    },
+    {
+      "id": "the-holding-of-the-rim",
+      "name": "The Holding of the Rim",
+      "year": 4991,
+      "page": "events/the-holding-of-the-rim.html",
+      "summary": "Three hundred Kessaur draw together under the open sky to turn a flow of Sulvekh's mud into a wall before it reaches their halls; eleven die of the hum, and the Roof-Law is broken before the clan.",
+      "places": [
+        "sulvekh"
+      ],
+      "people": [
+        "kharesse"
+      ],
+      "links": [
+        "sulvekh",
+        "kharesse",
+        "the-roof-law",
+        "the-unmoving-star",
+        "kethrask",
+        "the-source",
+        "ashkarn",
+        "the-hum"
+      ]
+    },
+    {
+      "id": "the-admission-of-4795",
+      "name": "The Admission of 4795",
+      "year": 4795,
+      "approx": true,
+      "page": "events/the-admission-of-4795.html",
+      "summary": "On the Warden's word, the Court lets a Brelish Kindled into the keepers' trees at Lirrith to learn how the Seven lived long; he dies grey a year later, and the Court rules that humans cannot learn.",
+      "places": [
+        "lirrith"
+      ],
+      "links": [
+        "lirrith",
+        "imrisel",
+        "the-first-seven",
+        "the-kindled",
+        "ommerith",
+        "the-greywood",
+        "hollin-the-unspent",
+        "kestrin"
+      ]
+    },
+    {
+      "id": "the-swimmers-of-4961",
+      "name": "The Swimmers of 4961",
+      "year": 4961,
+      "page": "events/the-swimmers-of-4961.html",
+      "summary": "Three pilgrims swim past the Mere's marker-stones at midsummer and are pulled out alive at dawn; none speaks again, until the last of them does at Hessaly's niche in 4998 AL: 'It is not a lamp.'",
+      "places": [
+        "hallowmere"
+      ],
+      "links": [
+        "hallowmere",
+        "hessaly",
+        "the-keeping-halls",
+        "the-lantern",
+        "the-ring-and-dot",
+        "the-listeners"
+      ]
+    },
+    {
+      "id": "the-setting-of-the-songs",
+      "name": "The Setting of the Songs",
+      "year": 960,
+      "approx": true,
+      "page": "events/the-setting-of-the-songs.html",
+      "summary": "After the wars, the Hollow Choir calls every clan's singers to Haruvekh over a generation and fixes each clan's songs in one form; the Uskari and the Imrevh sea-songs are never set.",
+      "places": [
+        "haruvekh"
+      ],
+      "links": [
+        "haruvekh",
+        "the-long-truce",
+        "the-breath-song",
+        "vesk-hollow",
+        "tavassa",
+        "ammurra",
+        "ulvessa"
       ]
     }
   ],
