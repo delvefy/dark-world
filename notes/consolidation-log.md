@@ -142,3 +142,23 @@ Run automatically by `/expand 50` when the wiki reached 100 pages. Four read-onl
 - ummekh's ages and dates (c. 715, carried south c. 720) stand; the-warm-winter's thread has later files crossing.
 
 **Open questions:** added Saerin (a named Siav of ~140 alive behind Ithrennal's warm wall) as a possible clash with the book-3 lead. Updated three entries this run resolved (Lightbrand housing ×2, the Kettle on the map).
+
+## 2026-11-30 · full (during /expand 50, at article 41) · 300 pages
+**Structure**
+- 51 pages had only two loose threads; each got a third. lore/the-source and lore/the-siavar had four; two answered bullets merged on each (none deleted).
+- 54 world.json links had no matching link on the page; added to the pages' see-also lines.
+- Six core pages (the Lantern, the Steward, the Reckonings, the Ring and Dot, the Unmoving Star, the Landing) carried a "Truth" row in the facts aside; removed (Fixed decision: the ship/AI truth only in .truth boxes).
+- lore/drawing-together: a thread stated the Steward's relay as fact in main text; reworded as Marchland star-watchers' report.
+
+**Facts (winning source in brackets)**
+- the-raising-of-4972: Odrane "clerk of forty-nine" → thirty-eight; Eskel Morrane twenty-six → twenty-two [their own pages' birth years].
+- ardath-venn: daybook route reconciled with ilvane/founding: Ardath's riders took it, he sent it to the shrine, Ilvane carried it to the Hierarch's library [older pages].
+- abery-tolland (one Hierarch, not two); aubry-quist (physician since 4979, Domery's choosing); eddery-lusk (Tamsa eight years); tedric-venn (4,500 years); tamsa-coldry (thirteen years); lysse-orwen (4.5 centuries after 455); orrelites (ashes three nights after death; 4,500 years).
+- callowgate: Hask's answer is the seed sack [abery-tolland]. sallowford: "many" of Lusk's 140, not all.
+- Sedge Meadows a day and a half south of the Mere, half a day short of the gap; southern-rising and seven-stones matched [hadrow on the ring at two days].
+- Vharen: Ommeshe stayed away from the Spring Gathering [spring-gathering, thurvan]; Kessrakh's thread names Brakhul's aunt [brakhul]; Thurvan/Cracking "nineteen centuries"; the 13–6 Long Breath vote kept to truth boxes, main-text mentions made "said to/by report" [spring-gathering]; crossbows: Thurvan-made since 4960s, Kessaur Varrish since 4994 [orvekh]; ussara's husband's mirror moved off Thessaru's throat [black-strand]; ummekh "until the Pouring of 4996"; thoskar Ambreth ships fly no colours [ghessra]; brakhul "few of his street", "left for good"; pouring/second-descent allow for Varrukh inside the hall [swallowing-of-ummar]; rim-wall survivors moved to Kessrakh; raising-of-4939 adds the Ghurrim's oath; gate-bread Hurrasa c. 2961; Veshra's glass meetings removed from main text of naming-of-ishaun and the-glass-mile [veshra truth]; last-file "She" set the first stone; warm-winter cairn = file of c. 720; gate-market open all year; tauvrask "two Vharen"; hesshar got the chisel when Ishgrenne first refused it; second-descent "ten thousand years".
+- Siavar: Tharane's walk-out at the Striking moved into truth boxes (house-tharane, sireth, world.json) [ten-houses, striking]; Orsevel and Thessiel truth boxes matched to the Digging at Orsevel; Ondriel's departure (autumn, wood-road) fixed in turning-at-lisseren, lisseren, house-caelost; Ennisar died over thirty-six centuries; Saerin's lamp/feeding reconciled with the grey week; root-giving's Liandre dead taken back up; tavrel (south-east; nearly 660); merevan/house-caelost follow Saurane's "stay"; ysmarith chest left full (hethrel, night-at-quelloran); house-ivenne (struck house's quickening mother; "oldest lawful trade"); caldrisse's road crew is Seluvrin's; corvaith's crossing the only one; lisseren "since the spring after the Striking"; ovaline's second root-sleep broke custom; the struck eldest's name also lies in the Greywood; Ysmarith and Orsevel two days from Vaelsith, Night at Quelloran "a road that takes two"; Hungry Field: four hundred families (~2,000 people), 1,500+ lived.
+- Human: the-kindled (gift shows from about five) [aske-farrow, lead]; still-lamp's well is Duncarrow [vaults, dimming-of-4994]; dark-candle "a winter and a summer"; southern-rising "third year"; swimmers' hatch is a second hatch [listeners]; Odrane II "enlarged" the schools [ilvane]; ears-ledger dates 1352 in public; unmoving-star dimmed twice before 4994.
+- Leads: lore/the-mud-washing thread had the Vharen bride with child; reworded to a kinswoman's question [ruhanne, lead].
+
+**Open questions:** none resolved or added by this pass beyond those logged per article.
