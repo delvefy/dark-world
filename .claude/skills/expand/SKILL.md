@@ -35,12 +35,13 @@ Stop only if the build can't be made green or a choice would break a Fixed decis
    Follow any "next run" direction in `meta.author_notes` first. Keep the run balanced: mix places, people, events and lore, and mix human, Siavar and Vharen subjects; no three of the same kind in a row unless the threads demand it. Don't pull the same thread twice.
 3. **Read the source pages** the new article will touch. Re-read `~/work/writing/source/0meta.md` when the topic touches the series' core (wiki wins where it has gone further).
 4. **Decide the shape yourself:** the core twist (central secret, conflict or answer), which realms and species it pulls on, what the Source costs here, how it ties to the Steward, the Reckonings or the coming 5000th year, what humans believe versus what is true (`.truth` box), what stays *unknown*. Prefer the direction that creates tension with existing pages without contradicting them, and leave room for the main characters without inventing them.
-5. **Write the page** at `<folder>/<id>.html`, copying the structure of an existing page in the same folder (header, `kind` line, `facts` aside, `lede`, sections, optional `.truth` box, `Loose threads` with 2–4 bullets in `ul.threads`, `see-also`). Set the `<body>` theme class by subject (see Themes in `CLAUDE.md`). Follow every Fixed decision: dark-but-hopeful tone, encyclopedia voice, AL dates, fully original names, the in-world/truth split.
+5. **Write the page** at `<folder>/<id>.html`, copying the structure of an existing page in the same folder (header, `kind` line, `facts` aside, `lede`, sections, optional `.truth` box, `Loose threads` with exactly 3 bullets in `ul.threads`, `see-also`). Set the `<body>` theme class by subject (see Themes in `CLAUDE.md`). Follow every Fixed decision: dark-but-hopeful tone, encyclopedia voice, AL dates, fully original names, the in-world/truth split.
 6. **Register it in `world.json`**: id, name, page, summary, `links` (≥2 existing ids). Place → `type`, `realm`, `x`/`y` on land, off rivers, clear of labels (grow the canvas per CLAUDE.md rule 5 if needed). Event → integer `year` (`approx: true` if circa). New realm → `kind`, `species`, `label`.
 7. **Wire it in.**
    - Link from the new page to ≥2 existing pages.
    - Add a reverse link on ≥1 of them (inline in the text, or in `see-also`).
    - If a loose thread was pulled, edit that bullet on its source page so it links to the new page and reads as answered or narrowed (e.g. *"Answered in part: see [The Lamp-tithe]."*). Don't delete it outright.
+   - Also check the other open threads: any the new page answers, fully or in part, get the same edit (link to the new page, marked *Answered* or *Answered in part*). Other pages may link to the same thread or answer.
 8. **Build:** `python3 build.py`. Fix until it prints `ok`. Never move on with a failing build.
 9. **Log one line** and advance the task list:
    `k/N · <Name> (<kind>) · pulled from <source page / map spot>`

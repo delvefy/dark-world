@@ -28,7 +28,7 @@ Find and fix contradictions so the wiki reads as one canon. Focus = `$ARGUMENTS`
 - **Map vs text:** a page says "north of X" / "beyond the Cinderwall" / "a day's ride". Do the coordinates agree? Do realms match the region drawn?
 - **Fixed decisions:** fully original names (nothing real); dark-but-hopeful tone; neutral encyclopedia voice; dates in AL; medieval tech with relics only; the colony-ship/AI/DNA truth appears only inside `.truth` boxes, never in main text; no page invents, names or places the main characters; species lifespans hold against dates (a Siav lives ~700 years, a Vhar ~250); `meta.author_notes` respected.
 - **Themes:** each page's `<body>` theme matches its subject (human / siavar / vharen / none for world-level).
-- **Structure:** every page has 2–4 *Loose threads*; threads already answered by a later page are marked (*"Answered: see [X]"*); no two pages describe the same thing under different names; no page with zero inbound links.
+- **Structure:** every page has exactly 3 *Loose threads*; threads already answered by a later page are marked and link it (*"Answered: see [X]"*), never deleted; no two pages describe the same thing under different names; no page with zero inbound links.
 - **Open questions:** any `meta.open_questions` entry that the wiki now answers.
 
 ## 3. Fix

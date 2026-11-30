@@ -51,7 +51,7 @@ On the map, realm labels and capital markers take their species' colour from `re
 
 1. Read `world.json` (and the pages you'll touch) before writing.
 2. **Every new page links to at least 2 existing pages.** Add the reverse link on at least one of them.
-3. Every page ends with **Loose threads** (2–4 bullets). The next session pulls one.
+3. Every page ends with **Loose threads**: exactly **3 bullets**. The next session pulls one. When a page answers a thread (pulled on purpose or not), edit that bullet on its source page to link the answering page (*"Answered: see [X]."* or *"Answered in part: see [X]."*). Keep the bullet; don't delete it. Other pages may link to the same thread or answer.
 4. New place → coordinates in `world.json`. The canvas is `meta.map_viewbox` (`[0, 0, 2000, 1300]`). Land is roughly x 100–1880, y 70–1230. Elunmir y < 390; Khaurath y > 940 (south of the Cinderwall); Marchlands x < 640; Ostrenn x 640–1260; Varre x > 1260. Keep places on land, off rivers (Veyl, Orm, Ashrun) and the Mere, and clear of existing labels.
 5. **The map may grow** (e.g. islands or lands beyond the Girdling Sea). Enlarge `meta.map_viewbox` outward without rescaling. `build.py` syncs the svg viewBox, the canvas and sea rects, and the zoom box. Then draw the new terrain by hand in `index.html` and move the compass and cartouche to the corners.
 6. New event → integer `year` in AL. `page` may be `null` for minor events.
