@@ -80,7 +80,25 @@
       "the-going-out-of-the-hook-light: date c. 290 AL, the grey post and the gang stranded across the south-eastern sea are guesses; why the far light still burns is left open.",
       "ovessane: new site (x790,y105), the watch-fir notches and the going-out are invented; guessed that the steaming water is a new sea-floor vent. The paired notches of some forty winters are left open.",
       "orrels-last-leaf: guessed that the Ledger's first leaf is the daybook's last, with Orrel's drawing of the panel figures and the word 'fewer' on its pasted-down face (alternative: a leaf of a Bright Years book). Whether anyone lifts it is left open.",
-      "gurrath: birth year and her release before the Choir are guesses; guessed that her unpayable debt is to every judge back to Ummekh. What answered the pause on the last night is left open."
+      "gurrath: birth year and her release before the Choir are guesses; guessed that her unpayable debt is to every judge back to Ummekh. What answered the pause on the last night is left open.",
+      "the-second-letter: guessed that Elvasse sent Saule twelve lines of the matched leaf in Varrish spelling; the copyist, the factor and the chapel visit are invented. What the twelve lines say, and whether Saule tells Halvenna, is left open.",
+      "wynne-tallard: name, dates and descent are invented; guessed that 'leaning' means the shaft slants north-north-east toward Wardenhowe. Whether the two stores are joined is left open.",
+      "the-mothers-glass: guessed that the watch-floors are made of the returned mirrors and that mother-lines are scratched on their backs; the Kessaur mirror of 561 'given back to the clan' is invented. Whether Thessaru knows what the backs say is left open.",
+      "the-going-of-the-venns: Ottil Venn, the year c. 522 and the family penance are invented; guessed that the Venns left because Ardath had knowingly lied. Whether a Venn returns the letter to the Siavar is left open.",
+      "vessumakh: new site (x700,y1170), its pan-rings and name are invented; guessed that it is the hill the salt-mothers climbed in the last Wringing and the target of the Skerrun verse. Whether the Imrevh learn of it is left open.",
+      "aminde: name, age and the half-sister link (reconciling thessiel#1, a granddaughter of Thessiel, with nimarel#3, Nimarel's mother's sister) are guesses; guessed that 'thorn' means a slip of the Mother-Thorn. Where she bears is left open.",
+      "gapside: new farm (x870,y790), the Mallens and their second cup are invented; guessed that Neriss went out through the gap after Hadrow, heading toward the Ember Gate. Where she is going is left open.",
+      "the-count-of-the-shadows: the dawn-count custom is invented; guessed that the extra shadow of 4939 is Daurekh himself, counted on purpose by the keeper. What Veshra would do with the count is left open.",
+      "the-weighing-of-4998: the list of eighty-three names is invented; guessed that Ivenne means to shelter the coast's human families at Quelloran. Whether they come, and what the Court says, is left open.",
+      "harl-gennet: name, life and his writing of the countermand are guesses (the Chain Night page says only that it was written in the north tower); that the white weed is the Veyl draining like Hewlin's fields is a guess.",
+      "threefold: new site (x620,y750), the Carrans and the dormitory are invented, placing Eddery Lusk's three Mournay farms; whether a teacher of the first Rule or the finders reach the valley first is left open.",
+      "the-first-word: the raising custom and the second line's wording are guesses; guessed that the word is the refuge-word Vurrask repeated. Whether a Warden says it aloud is left open.",
+      "the-burning-of-the-jar: Ossarre, the date c. 1012 AL and the jar kept at Ghurrakh are invented; guessed that the extra mark is the elder refuge-sign copied from the Uncounted.",
+      "joss-haverel: name and life are invented, joining sallowford#1 (the finder who never stops a child) with merrit-hollow#1 (the finder's name on the book's first page) as one man; his finder's count of 212 is a guess.",
+      "the-leaning-hall: new ruin (x1490,y375); the root-plate's stain as the slab's printed bands and the white Orm pebbles are invented. Whether the print shows the centres' original form is left open.",
+      "the-kessaur-sign: guessed that the worn sign is the door's carving and the mother-line in mark form; the Imrevh's matching worn sign is left open.",
+      "the-lighting-of-4612: Aubren Marsh and his last words beyond 'keep holding' are invented; guessed that device parts carry a working pattern a drawer can hear, and that it is the instruction the three will be given.",
+      "ombelle: name, age and the measuring custom are invented; guessed that the cord is measured against the Mothers' Stretch and that the Owing may go to the Siavar as debtors. Whether they do is left open."
     ],
     "consolidated_at": 300
   },
@@ -2041,6 +2059,83 @@
         "the-pale-ones",
         "ossathe"
       ]
+    },
+    {
+      "id": "vessumakh",
+      "name": "Vessumakh",
+      "type": "site",
+      "realm": "khaurath",
+      "x": 700,
+      "y": 1170,
+      "label_pos": "left",
+      "page": "places/vessumakh.html",
+      "summary": "High bare headland on Khaurath's south-west coast, two days west of the Black Strand, with some forty salt-pan rings cut in its summit rock a thousand feet above the sea and no vent; no clan has lived there. In truth it is the hill of the Song of the Pale Ones: the salt-mothers of the shared cities lived through the last Wringing on its crown, and the Skerrun verse's 'look west' points to it.",
+      "links": [
+        "the-sea-songs",
+        "skerrun-cove",
+        "the-black-strand",
+        "ghessra",
+        "orrhine",
+        "the-pale-ones"
+      ]
+    },
+    {
+      "id": "gapside",
+      "name": "Gapside",
+      "type": "village",
+      "realm": "ostrenn",
+      "x": 870,
+      "y": 790,
+      "label_pos": "left",
+      "page": "places/gapside.html",
+      "summary": "The Mallen family's farm south-west of Hadrow, whose home field holds the last Seven-stone before the eight-mile gap; at midwinter they set one cup of milk at the stone and a second beyond it facing out. After midwinter 4997 the second cup was drunk and bare footprints went south into the gap. In truth the stone is the western post of the Concord's door, and Neriss went out through it.",
+      "links": [
+        "the-seven-stones",
+        "hadrow",
+        "neriss",
+        "the-concord-of-the-seven",
+        "callowgate"
+      ]
+    },
+    {
+      "id": "threefold",
+      "name": "Threefold",
+      "type": "village",
+      "realm": "mournay",
+      "x": 620,
+      "y": 750,
+      "label_pos": "right",
+      "page": "places/threefold.html",
+      "summary": "Three hill-farms in a closed valley of eastern Mournay, worked by the widow Ebba Carran and her sons, who take in 'foundlings' brought by a northern steward; about a hundred and forty, many small or white-haired young, some who warm their hands without fire. In truth they are the Grey Fair's unsold Kindled, kept for thirty years by Eddery Lusk; none has been taught the first Rule.",
+      "links": [
+        "eddery-lusk",
+        "morrowdene",
+        "lowmarrow",
+        "the-child-tithe",
+        "the-first-rules",
+        "wardenhowe"
+      ]
+    },
+    {
+      "id": "the-leaning-hall",
+      "name": "The Leaning Hall",
+      "type": "ruin",
+      "realm": "elunmir",
+      "x": 1490,
+      "y": 375,
+      "label_pos": "left",
+      "page": "places/the-leaning-hall.html",
+      "summary": "Dead silver tree-hall at the Greywood's southern edge that fell outward c. 4968 AL; its upright root-plate stands over the pit Hollin filled under the Low Song, marked with his white-pebble ring-and-dot cairn, and its underside is stained grey-green in inward bands. In truth the roots drank along the buried slab's carved bands for millennia and took its print; the pale centre is the broken-out centre.",
+      "links": [
+        "the-greywood",
+        "the-greywood-burying",
+        "hollin-the-unspent",
+        "the-elder-stone",
+        "the-low-song",
+        "aldrune",
+        "teshkarra",
+        "varrukhs-stone"
+      ]
     }
   ],
   "people": [
@@ -3655,6 +3750,81 @@
         "the-low-throat",
         "ummekh",
         "daurekh"
+      ]
+    },
+    {
+      "id": "wynne-tallard",
+      "name": "Wynne Tallard",
+      "page": "people/wynne-tallard.html",
+      "summary": "Orrelite copyist and mapper (c. 2268-2341 AL) who drew the order's map of Mournay's wells and c. 2310 went down Duncarrow's Dry Well on a rope with a plumb-line, then wrote only 'leaning' beside it. In truth below thirty fathoms the Steward's shaft slants straight toward the north-north-east, on a line that passes under Wardenhowe.",
+      "links": [
+        "duncarrow",
+        "lowmarrow",
+        "the-orrelites",
+        "the-still-lamp",
+        "wardenhowe",
+        "merrin-ambreth"
+      ]
+    },
+    {
+      "id": "aminde",
+      "name": "Aminde of Liandre",
+      "page": "people/aminde.html",
+      "summary": "Thessiel's granddaughter (b. c. 4790) and Nimarel's mother's half-sister, due to quicken in spring 4999 with Orsevel's mother-tree dead; she has refused Severith's roots, not answered Calvessin, and asked to bear in the dead roots, which her grandfather forbids. In truth the dead roots draw downward into the hollow; the word 'thorn' sent back from Ommerith means a slip of Ullavren's Mother-Thorn would root in Orsevel's dead root-hall.",
+      "links": [
+        "thessiel",
+        "nimarel",
+        "orsevel",
+        "the-quickening",
+        "the-digging-at-orsevel",
+        "ullavren",
+        "tavrel",
+        "calvessin",
+        "aunveth"
+      ]
+    },
+    {
+      "id": "harl-gennet",
+      "name": "Harl Gennet",
+      "page": "people/harl-gennet.html",
+      "summary": "Erdry-born winch-master and master of the Chain's north tower (b. c. 4931) who raised and lowered the Chain on the Chain Night of 4996 and showed the bargemen the Coldry countermand; pensioned in 4997 with a berth in Coldry's gallery of the Keeping Halls, the only Varrish-born man known to hold one. In truth he wrote the countermand at a Coldry steward's dictation, kept the emperor's rider a week, and saw the riverweed white at the root.",
+      "links": [
+        "the-chain-night",
+        "erdry",
+        "corvel-coldry",
+        "tamsa-coldry",
+        "the-keeping-halls",
+        "hallowmere",
+        "hewlin",
+        "the-hearth-tier"
+      ]
+    },
+    {
+      "id": "joss-haverel",
+      "name": "Joss Haverel",
+      "page": "people/joss-haverel.html",
+      "summary": "Tithe-finder of the northern plain (b. c. 4950), tithed himself and greyed early, who took Merrit Hollow's daughter in 4979 and is the first name in her book; at the Sallowford post since 4994, he has never stopped a child at the upper ford. In truth he feels every child cross and sits with his back to the window while the ferry-wife sits with him; he keeps a finder's count of the 212 children he found.",
+      "links": [
+        "sallowford",
+        "merrit-hollow",
+        "the-child-tithe",
+        "tamsa-coldry",
+        "wellstead",
+        "the-listeners"
+      ]
+    },
+    {
+      "id": "ombelle",
+      "name": "Ombelle the Owing",
+      "page": "people/ombelle.html",
+      "summary": "Eldest of Dessarakh (b. c. 4838), the clanless reed-town of the Unowed, who keeps the long cord with a knot for every Vhar of the town who died owing; in spring 4998 she measured it along her floor and told the Kessaur the Owing go where they owe, 'and it is not north'. In truth she measured it against the width of the ground-off Mothers' Stretch: long enough means the debt of shelter to the Siavar may now be paid in person.",
+      "links": [
+        "dessarakh",
+        "the-grinding",
+        "the-hall-of-debts",
+        "the-debt-law",
+        "kethrask",
+        "the-long-breath"
       ]
     }
   ],
@@ -5574,6 +5744,68 @@
         "seffra-wynde",
         "fennick-saule"
       ]
+    },
+    {
+      "id": "the-mothers-glass",
+      "name": "The Mothers' Glass",
+      "page": "lore/the-mothers-glass.html",
+      "summary": "The custom for a dead clan-mother's mirror: the Ashwardens take it unburned from the pyre at Kethrask and carry it to Ghurrakh, where the Ghurrim are said to grind it into the next mother's mirror. In truth the Ghurrim set every returned mirror face up into the floors of the watch-chambers; many mothers scratched their secret mother-lines on the backs, so the old clans' lines already lie side by side under the mirror-watch.",
+      "links": [
+        "clan-mothers",
+        "ghurrakh",
+        "kethrask",
+        "the-ashwardens",
+        "thessaru",
+        "the-grey-mirror",
+        "hood-mirrors",
+        "ghaliss"
+      ]
+    },
+    {
+      "id": "the-count-of-the-shadows",
+      "name": "The Count of the Shadows",
+      "page": "lore/the-count-of-the-shadows.html",
+      "summary": "The Orrakh keeper's dawn count of the shadows of the burned in the Glass Mile on the morning of each truce, held as a number in the song of the Glassing and unchanged since c. 905 AL until 4939, when the keeper counted one more after the night no human came. In truth she counted Daurekh, standing alone on the glass keeping the truce, among the Orrakh's dead; the count falls back when he is burned.",
+      "links": [
+        "the-glass-mile",
+        "the-raising-of-4939",
+        "daurekh",
+        "veshra",
+        "the-orrakh",
+        "the-glassing",
+        "the-long-truce",
+        "thessaru"
+      ]
+    },
+    {
+      "id": "the-first-word",
+      "name": "The First Word",
+      "page": "lore/the-first-word.html",
+      "summary": "The first line of the Long Archive's first leaf: one two-syllable word copied by sound from the carving over the last gallery's door at Ithrennal, read silently by every Warden at her raising and never spoken; Siavar say it names the dark their people slept in. In truth it is the elder peoples' word for the deep refuge, the root of the Vharen word for roof, and the next line says: when the breath goes out of the world, come back under.",
+      "links": [
+        "the-coming-out",
+        "the-long-archive",
+        "the-low-wing",
+        "ithrennal",
+        "the-roof-law",
+        "the-second-descent",
+        "the-shared-tongue"
+      ]
+    },
+    {
+      "id": "the-kessaur-sign",
+      "name": "The Kessaur Sign",
+      "page": "lore/the-kessaur-sign.html",
+      "summary": "The hand-wide sign worn smooth at the head of the Kessaur's stretch in the Hall of Debts, where every other clan's stretch begins with its first mother's name; every Kessaur clan-mother touches it before sitting. In truth it is the Sealed Door's carving cut small, the Kessaur mother-line 'while the door is warm, the south is held' made into a mark; Kharesse touched it in 4998 as a mother does before going against the line.",
+      "links": [
+        "the-hall-of-debts",
+        "the-sealed-door",
+        "clan-mothers",
+        "kharesse",
+        "kessrakh",
+        "the-first-raising",
+        "the-asking-in-the-tube"
+      ]
     }
   ],
   "events": [
@@ -7372,6 +7604,105 @@
         "the-girdling-sea",
         "the-dimming-of-4994",
         "halder-vantry"
+      ]
+    },
+    {
+      "id": "the-second-letter",
+      "name": "The Second Letter",
+      "year": 4998,
+      "page": "events/the-second-letter.html",
+      "summary": "Late autumn 4998 AL: an Ivenne courier brought the inn at Ambersett a second letter addressed in Siavar script to a name in Tal Varre; the Ambreth amber-factor carried it to Fennick Saule, whose servant read him a column of sounds set against the oldest prayers and one question. In truth Elvasse sent twelve lines of the matched leaf, asking whether the prayers, heard rightly, say what the star said.",
+      "places": [
+        "ambersett"
+      ],
+      "links": [
+        "ambersett",
+        "elvasse",
+        "fennick-saule",
+        "the-night-at-quelloran",
+        "the-siavar-tongue",
+        "tal-varre",
+        "haskurre"
+      ]
+    },
+    {
+      "id": "the-going-of-the-venns",
+      "name": "The Going of the Venns",
+      "year": 522,
+      "approx": true,
+      "page": "events/the-going-of-the-venns.html",
+      "summary": "c. 522 AL: Ottil Venn, Ardath Venn's granddaughter, sold the family's northern fields cheap, gave the Hallowmere house to the lords' treasury and went down the Veyl to the river-mouth landing, taking only Ardath's plough-sealed letter. In truth she had found Ardath's account that he knew from Orrel's daybook the Concord was unbroken; the Venns keep the letter as a confession, each heir told it is false.",
+      "places": [
+        "hallowmere",
+        "tal-varre"
+      ],
+      "links": [
+        "ardath-venn",
+        "tedric-venn",
+        "the-crossing-of-the-stones",
+        "the-settling-wars",
+        "hallowmere",
+        "tal-varre",
+        "the-charter-of-the-crews",
+        "the-hierarchy"
+      ]
+    },
+    {
+      "id": "the-weighing-of-4998",
+      "name": "The Weighing of 4998",
+      "year": 4998,
+      "page": "events/the-weighing-of-4998.html",
+      "summary": "Late summer 4998 AL: at the yearly amber-weighing at Ambersett, at the same price as since 1031, Elvasse of Ivenne, carried down in a litter, counted the carters' children as every eldest of Ivenne has and then had the clerk write down the names and villages of all eighty-three, a copy to go north. In truth it is the list of families Ivenne means to shelter under Quelloran's trees when the world breathes out.",
+      "places": [
+        "ambersett"
+      ],
+      "links": [
+        "the-first-weighing",
+        "ambersett",
+        "elvasse",
+        "tavrel",
+        "quelloran",
+        "house-ivenne",
+        "caldrisse"
+      ]
+    },
+    {
+      "id": "the-burning-of-the-jar",
+      "name": "The Burning of the Jar",
+      "year": 1012,
+      "approx": true,
+      "page": "events/the-burning-of-the-jar.html",
+      "summary": "c. 1012 AL: Ossarre of the Ghurrim, one of the two knappers of the Grinding, was burned at Kethrask with the jar of dust she had swept from the Hall of Debts; the Cutter stayed by the pyre, returned the jar unopened and cut a second mark beside her stroke, the only such mark on the Tally. In truth the dust is the debt of shelter to the long-lived, and the Cutter copied from the Uncounted the elder sign for the refuge.",
+      "places": [
+        "kethrask"
+      ],
+      "links": [
+        "the-grinding",
+        "ummekh",
+        "kethrask",
+        "the-ashwardens",
+        "the-hall-of-debts",
+        "ghurrakh",
+        "dessarakh",
+        "the-mothers-glass"
+      ]
+    },
+    {
+      "id": "the-lighting-of-4612",
+      "name": "The Lighting of 4612",
+      "year": 4612,
+      "page": "events/the-lighting-of-4612.html",
+      "summary": "Winter 4612 AL: Aubren Marsh, a Kindled clerk of the Vaults, held the Still Lamp while drawing to warm the cold room; it lit and would not let him go, and he died grey by morning, saying it had asked him to keep holding until the others came. The Lamp was walled up and forbidden. In truth the coupling cell carries the device's own instruction to the conduit: hold until the other two are drawing with you.",
+      "places": [
+        "tal-varre"
+      ],
+      "links": [
+        "the-still-lamp",
+        "the-vaults",
+        "tal-varre",
+        "merrin-ambreth",
+        "the-three-bloods",
+        "duncarrow"
       ]
     }
   ],
