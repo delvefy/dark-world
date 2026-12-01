@@ -162,3 +162,26 @@ Run automatically by `/expand 50` when the wiki reached 100 pages. Four read-onl
 - Leads: lore/the-mud-washing thread had the Vharen bride with child; reworded to a kinswoman's question [ruhanne, lead].
 
 **Open questions:** none resolved or added by this pass beyond those logged per article.
+
+## 2026-12-01 · full (during /expand 50, after article 31) · 400 pages
+**Structure**
+- world.json links missing on pages added to see-also: the-rim-children (the Reckonings), the-throne-foot (Orvekh), sabeth-orley (Odrane III), vellow (Ilunna). Threads all 3; no orphan pages; themes checked.
+- Answered threads now marked: quelloran (Pellisande's measurers → Quessil), harnesse truth (→ Quessil), the-second-keeping#1 (→ the Hung Cloak).
+
+**Fixed decisions**
+- the-bright-years truth: last tool spent at the Glassing, c. 530 [CLAUDE.md]. drawing-together truth: dropped "in place of part of" the device [ending runs it as built].
+- the-night-of-the-lit-panel: the empty chamber is the Steward's modelled outcome, not a foretold one [conduit's survival open].
+- BL dates: the-long-archive facts, the-coming-out header. gapside: "Bible" → prayer-book [no real-world names].
+- vellow: theme-human (its Siavar side is truth-box only).
+
+**Facts (winning source in brackets)**
+- Lore: first-word (matched leaf left with Ivenne) [house-ivenne]; ghessra-bows "war-daughters" → carters [clans-at-war]; leaf-of-ice kept since c. 700, ~4,300 lines [settling-wars]; calvessin/ovessane/ossathe "four thousand years"; hung-cloak (four thousand years; no "before it was warm"); bread-walk (inner door only first reached for the rule in 4994) [bringing-in]; sea-songs/dung-fire-song no longer both "the one" unjudged song; house-tharane lede softened to "copyists say"; pale-wood cuttings from the tree found standing [lisseren]; heat-passes for truce renewals go to the post [raising-of-4939]; thirty-second-place and hall-of-roots: "oldest rank, second from the Warden's root"; ten-houses Ivenne's grove felled the spring after the Seven died; gate-market ledger "more than two thousand years"; count-of-the-shadows witnesses at the Mile's edges [thessaru]; root-oaths "in all its leaves"; ring-and-dot truth: the Marchland gap-at-bottom is the Concord's sign, not a misread [seven-stones]; grey-mirror's ship mark has the gap at the top; callowgate-cages "since Odrane's raising".
+- People: tobin-pellisande "first Kindled heir of Pellisande" [merrin-ambreth]; hesshar/ishgrenne now admit Ommarr; aunveth (Seluvrin lately opened to Aldrune) [lethenne]; hollin (has taught Wenna Haig); sabeth-orley a carter's daughter [Fenwater's one mill is the Farrows']; bound-eldest (Severith takes Caelost's sons) [vaeloren]; wynne-tallard eighth century before the Vigil; harl-gennet "Varrish-born servant"; essaril's service four centuries; aldrune truth folds in Vaeloren's asking, four and a half thousand years [essaril]; ammurra both demands Odrane's (4979, 4994) [odrane-iii]; tedric-venn on Halvenna's purse since 4994; kesta-brann twelve years; ossevh Gharrenne three years on the throne; hethrel: Imrisel holds Tharane's seat with the Warden's root [walk-out].
+- Events: ambreth-entry/ward-entry "nearly four thousand years"; Ammerin Sef a passenger left over the sea, not of the gang and on no roll [last-crossing, halvenna]; ward-entry Haskurre since summer 4998; outer-cone is the first cone on the field's western side (3005 cones were east) [cracking-of-the-throne], hearing-of-4871 "nearly two centuries"; cording-of-candlehold Sulvekh north of the Boils [map]; admission-of-4795 "survives whole only"; recited-leaf order (Black Hall after the wars) and readings "when asked"; night-at-quelloran "not moved, no house seconding" [bare-sitting]; digging-at-orsevel two days of eleven; horned-guest record copied by the next captain [stairfoot torn page]; nine-day-standing "more than four thousand years"; horn-at-the-toll-house "nearly five thousand"; last-file/warm-winter: Ummekh's mother a child in the Warm Winter, not born in it [lifespans]; pit-sickness/digging-at-orsevel ten thousand years; turning-aside "that summer" [opening-of-the-tomb]; asking-from-the-south thread made a parallel, not an identification, with Vaeloren.
+- Places: quessil (stakes of 4996–97 followed the trunks, re-aimed on the Harnesse seam in 4998; four and a half thousand years); ullavren coast road is Ivenne's, watched by Severith [caldrisse]; Tauvrim graze "unasked and not refused" on karrovesh, the-black-strand, vessumakh; karrovesh now a day south-east of the cliff under the flow's last tongue [map]; distances fitted to the map: stennack four days from Candlehold, brandknowe a day east of Stennack, wellstead three days from Hallowmere, calvessin two to three days from Vaelsith, sedge-meadows summary a day and a half [page]; ambersett (Ivenne learned to read Varrish from the books); duncarrow "more than two and a half thousand years"; lisseren "nine and a half thousand"; saltry "three days' walk"; the-bringing-in "no tally of the debt" [ulvaresh].
+
+**Left as is**
+- corra-vell's "only stroke the Ashwardens will say is a human's" vs doram's hornless stroke: reconciled by "will say".
+- the-grey-mirror stays theme-vharen (its subject is the Ghurrim custom).
+
+**Open questions:** none resolved; none added beyond the per-article entries.
